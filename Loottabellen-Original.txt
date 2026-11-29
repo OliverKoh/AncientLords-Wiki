@@ -1,0 +1,368 @@
+Für Ancient Lords würde ich ein Beutesystem entwickeln, das sich an World of Warcraft orientiert, aber auf die wesentlich kürzeren Partien und die autonome Entwicklung deiner Helden zugeschnitten ist.
+
+Ein Held soll sich innerhalb einer Partie von 30–60 Minuten spürbar verbessern können. Gleichzeitig muss der Fund eines legendären Gegenstandes ein besonderes Ereignis bleiben und ein uraltes Artefakt das Potenzial haben, den Verlauf einer Partie zu verändern.
+
+Dabei würde ich grundsätzlich zwischen der Gefahrenstufe eines Monsters, seiner Monsterart und der Qualitätsstufe der Beute unterscheiden. Ein Skelett sollte beispielsweise andere Gegenstände hinterlassen als ein Schleim oder ein Vampir.
+1. Qualitätsstufen der Gegenstände
+Deine bereits festgelegten fünf Qualitätsstufen würde ich unverändert übernehmen.
+
+
+
+
+
+
+
+
+
+
+Normal – Grau
+
+Gewöhnliche Ausrüstung ohne besondere magische Eigenschaften.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Selten – Blau
+
+Verbesserte Grundwerte und ein zusätzlicher Bonus.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Episch – Lila
+
+Deutlich bessere Werte und mehrere besondere Eigenschaften.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Legendär – Gold
+
+Mächtige Ausrüstung mit besonderen, teilweise einzigartigen Effekten.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Uraltes Artefakt – Rot
+
+Extrem seltene Relikte aus dem Zeitalter der alten Götter mit einzigartigen Fähigkeiten.
+
+
+
+2. Grundlegende Loottabelle nach Gefahrenstufe
+Ich würde zunächst fünf Gefahrenstufen für neutrale Monster als Balancing-Grundlage ansetzen.
+
+Jedes besiegte Monster hinterlässt Gold. Zusätzlich wird einmal ausgewürfelt, ob das Monster einen Gegenstand hinterlässt. Die Spalte „Nur Gold“ bedeutet dementsprechend, dass keine zusätzliche Beute gefunden wurde.
+
+Alle Zeilen ergeben genau 100 %.
+Beute	Stufe I	Stufe II	Stufe III	Stufe IV	Stufe V
+Nur Gold	55 %	42 %	30 %	15 %	5 %
+Trank	20 %	22 %	20 %	15 %	10 %
+Normal	22 %	28 %	33 %	30 %	20 %
+Selten	2,8 %	7 %	13 %	28 %	35 %
+Episch	0,19 %	0,9 %	3,5 %	10 %	23 %
+Legendär	0,009 %	0,09 %	0,45 %	1,8 %	6 %
+Uraltes Artefakt	0,001 %	0,01 %	0,05 %	0,2 %	1 %
+
+Beuteverteilung nach Gefahrenstufe
+Stufe I
+55%
+
+20%
+
+22%
+
+
+
+
+
+
+
+
+Stufe II
+42%
+
+22%
+
+28%
+
+
+
+
+
+
+
+
+Stufe III
+30%
+
+20%
+
+33%
+
+13%
+
+
+
+
+
+
+
+Stufe IV
+15%
+
+15%
+
+30%
+
+28%
+
+
+
+
+
+
+
+Stufe V
+
+
+20%
+
+35%
+
+23%
+
+
+
+
+
+
+
+Nur Gold
+
+Trank
+
+Normal
+
+Selten
+
+Episch
+
+Legendär
+
+Uralt
+
+
+Damit besteht selbst bei einem sehr schwachen Gegner theoretisch die Möglichkeit, einen außergewöhnlichen Gegenstand zu finden. Allerdings lohnt es sich wesentlich mehr, mit einer Heldengruppe auf die Jagd nach gefährlichen Monstern zu gehen.
+3. Loottabelle für die einzelnen neutralen Monster
+Aus unseren bisherigen Modellentwürfen konnte ich die folgenden Monster rekonstruieren. Die vollständige Monsterliste konnte ich über GitHub leider nicht abrufen. Die Gefahrenstufen und Prozentwerte sind daher mein Balancing-Vorschlag und keine bereits festgelegten Spielregeln.
+
+Alle Angaben in Prozent, jeweils pro getötetem Monster.
+Monster	Gefahr	Nur Gold	Trank	Normal	Selten	Episch	Legendär	Uralt
+Schleim	I	64	20	14	1,9	0,09	0,009	0,001
+Zombie	I	55	15	27	2,8	0,19	0,009	0,001
+Skelett	I	50	12	34	3,7	0,29	0,009	0,001
+Goblin-Bogenschütze	II	35	22	34	8	0,9	0,09	0,01
+Orkschamane	III	24	35	24	13	3,5	0,45	0,05
+Oger	III	33	10	38	15	3,5	0,45	0,05
+Vampirin	IV	15	12	30	28	12	2,8	0,2
+Riese	IV	20	5	35	28	10	1,8	0,2
+Skelettriese	V	5	5	25	35	23	6	1
+
+Ich würde bewusst nicht jedem Monster derselben Gefahrenstufe identische Wahrscheinlichkeiten geben. Damit bekommen die Monsterarten auch aus wirtschaftlicher Sicht eine eigene Identität.
+4. Monsterspezifische Beute
+Sobald feststeht, dass ein Ausrüstungsgegenstand gefunden wurde, wird in einem zweiten Zufallswurf die Gegenstandsart ermittelt.
+Monster	Nahkampfwaffe	Fernkampfwaffe	Magische Waffe	Rüstung	Schild	Schmuck
+Schleim	15 %	10 %	10 %	20 %	5 %	40 %
+Zombie	30 %	10 %	5 %	40 %	10 %	5 %
+Skelett	35 %	15 %	5 %	25 %	15 %	5 %
+Goblin-Bogenschütze	15 %	45 %	5 %	25 %	0 %	10 %
+Orkschamane	5 %	0 %	50 %	20 %	0 %	25 %
+Oger	50 %	0 %	0 %	30 %	15 %	5 %
+Vampirin	25 %	0 %	25 %	20 %	0 %	30 %
+Riese	45 %	0 %	5 %	30 %	15 %	5 %
+Skelettriese	35 %	5 %	10 %	25 %	15 %	10 %
+
+Die Ausrüstung muss dabei nicht zwingend diejenige sein, die das Monster selbst getragen hat. Ein Schleim könnte beispielsweise den Ring eines zuvor verschlungenen Abenteurers hinterlassen.
+
+Schmuck und Schilde habe ich hier als zusätzliche Gegenstandskategorien vorgeschlagen. Sie lassen sich bei Bedarf auch später ergänzen.
+5. Loottabelle für Tränke
+Basierend auf deinen bereits vorgesehenen Trankarten aus dem Alchemiesystem:
+Trank	Wahrscheinlichkeit
+Heiltrank	40 %
+Manatrank	25 %
+Stärkungstrank	12 %
+Resistenztrank	10 %
+Schnelligkeitstrank	10 %
+Unsichtbarkeitstrank	3 %
+Gesamt	100 %
+
+Diese Wahrscheinlichkeiten gelten, nachdem ein Trankfund ausgewürfelt wurde, nicht pro getötetem Monster.
+6. Goldbelohnung
+Die Goldmenge sollte ebenfalls variieren. Dadurch enthält nicht jede Goldkiste dieselbe Menge.
+Monster	Minimum	Maximum	Durchschnitt
+Schleim	3	8	5,5
+Zombie	5	12	8,5
+Skelett	6	15	10,5
+Goblin-Bogenschütze	10	25	17,5
+Orkschamane	20	45	32,5
+Oger	25	55	40
+Vampirin	45	100	72,5
+Riese	60	120	90
+Skelettriese	120	250	185
+
+Diese Werte sind vorläufig, da sie noch mit den Preisen in Schmieden, Tavernen und anderen Geschäften abgestimmt werden müssen.
+7. Wie häufig findet man tatsächlich gute Gegenstände?
+Hier kannst du selbst ausprobieren, wie sich die Wahrscheinlichkeiten bei verschiedenen Monstern und der Anzahl der besiegten Gegner auswirken.
+Ancient Lords – Loot-Simulator
+MonsterartGoblin-Bogenschütze
+Besiegte Monster
+30
+
+1
+25
+50
+100
+
+
+
+
+
+Erwartete Ausrüstungsfunde12,9
+
+Erwartete Trankfunde6,6
+
+
+Durchschnittliche Anzahl an Funden
+Nur Gold
+
+
+
+10,5
+
+Tränke
+
+
+
+6,6
+
+Normal
+
+
+
+10,2
+
+Selten
+
+
+
+2,4
+
+Episch
+
+
+
+0,27
+
+Legendär
+
+
+
+0,027
+
+Uraltes Artefakt
+
+
+
+0,003
+
+
+Chance auf mindestens einen solchen Fund
+Selten91,8 %
+
+
+Episch23,76 %
+
+
+Legendär2,67 %
+
+
+Uraltes Artefakt0,3 %
+
+
+
+Statistische Erwartungswerte bei unabhängigen Zufallswürfen, keine garantierten Funde.
+8. Einzigartige monsterspezifische Gegenstände
+Was ich an WoW besonders reizvoll finde, sind Gegenstände, die man gezielt bei bestimmten Monstern finden kann. Das würde ich unbedingt auch in Ancient Lords übernehmen.
+Monster	Einzigartiger Gegenstand	Qualität	Besonderheit
+Schleim	Ring der Regeneration	Selten	Erhöhte Lebensregeneration
+Zombie	Amulett des Verwesenden	Episch	Resistenz gegen Gift
+Skelett	Knochenschild	Selten	Erhöhte Blockchance
+Goblin-Bogenschütze	Sehnenreißer	Episch	Erhöhte Angriffsgeschwindigkeit
+Orkschamane	Stab der Ahnenstimmen	Episch	Erhöhte Manaregeneration
+Oger	Schädelspalter	Episch	Chance auf Betäubung
+Vampirin	Herz der Nacht	Legendär	Lebensraub bei Angriffen
+Riese	Gürtel der Titanenkraft	Legendär	Massiver Stärkebonus
+Skelettriese	Klinge des vergessenen Gottes	Uraltes Artefakt	Verursacht zusätzlichen Todesschaden
+
+Diese Gegenstände würde ich innerhalb der bereits ausgewürfelten Qualitätsstufe mit einer eigenen Gewichtung hinterlegen, nicht als zusätzlichen unabhängigen Beutewurf. So bleiben die Gesamtwahrscheinlichkeiten stabil.
+9. Besondere Regeln für Ancient Lords
+Da sich deine Helden autonom entwickeln, würde ich noch einige Besonderheiten einbauen:
+- Ein Lootwurf pro Monster, nicht pro beteiligtem Helden. Eine fünfköpfige Heldengruppe darf nicht automatisch fünfmal so viele Gegenstände erhalten.
+- Bedarfsgerechte Beuteverteilung: Innerhalb einer Heldengruppe erhält bevorzugt derjenige den Gegenstand, der ihn verwenden kann und für den er eine Verbesserung darstellt.
+- Unpassende Ausrüstung: Helden können gefundene Gegenstände verkaufen. Dadurch entsteht ein natürlicher Wirtschaftskreislauf.
+- Legendäre Funde: Ein Eintrag im Heldenlogbuch und eine sichtbare Benachrichtigung für den Spieler.
+- Uralte Artefakte: Jeder konkrete Artefakttyp kann pro Partie nur einmal gefunden werden.
+- Kein automatisches Anpassen an die Heldenklasse: Ein Magier darf auch ein legendäres Schwert finden. Dadurch entstehen Möglichkeiten für Handel und Beuteverteilung.
+- Keine garantierte hochwertige Beute: Auch ein Riese darf einmal nur Gold hinterlassen. Das erhält die Spannung.
+10. Angestrebtes Balancing einer Partie
+Für eine durchschnittliche Partie von 30–60 Minuten würde ich folgende Zielwerte pro aktiv kämpfendem Helden anstreben:
+Qualität	Erwartete Funde pro Partie
+Tränke	4–10
+Normale Gegenstände	4–8
+Seltene Gegenstände	1–3
+Epische Gegenstände	0–1
+Legendäre Gegenstände	Gelegentlich
+Uralte Artefakte	Äußerst selten
+
+Diese Zielwerte müssen später anhand der tatsächlichen Anzahl der Kämpfe, Helden und Monsterspots überprüft werden.
+
+Besonders wichtig finde ich, dass normale Ausrüstung nicht wertlos wird. Ein Held, der sich eigenständig entwickelt, in die Schmiede geht, sich eine bessere Rüstung kauft und anschließend bei einem Abenteuer eine seltene Waffe findet, erzählt bereits eine kleine eigene Geschichte.
+
+Ein uraltes Artefakt dagegen sollte ein Ereignis sein, an das sich der Spieler auch nach der Partie noch erinnert. Genau darin liegt für mich der Reiz eines solchen Systems für Ancient Lords.
