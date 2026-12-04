@@ -18,6 +18,7 @@
     </div>
     <div class="nav-group">
       <div class="nav-title">Navigation</div>
+<<<<<<< Updated upstream
       <nav class="nav" aria-label="Kapitelnavigation">
 <a href="index.html"><span class="num">⌂</span><span>Hauptseite</span></a>
 <a href="gameplay.html"><span class="num">01</span><span>Gesamtüberblick</span></a>
@@ -38,15 +39,31 @@
 <a href="kartenwelt.html"><span class="num">16</span><span>Kartenwelt und Sichtbarkeit</span></a>
 <a href="neutrale-gegner.html"><span class="num">17</span><span>Neutrale Gegner</span></a>
 <a href="flusstal-spieltest.html"><span class="num">18</span><span>Flusstal-Spieltest</span></a>
-<a href="regelwerk.html"><span class="num">R</span><span>Regelwerk 0.1 &amp; Talente</span></a></nav>
+</nav>
+=======
+      <nav class="nav"><a class="" href="index.html"><span class="num">⌂</span><span>Hauptseite</span></a>
+<a class="" href="vision.html"><span class="num">01</span><span>Vision</span></a>
+<a class="" href="gameplay.html"><span class="num">02</span><span>Spielprinzip</span></a>
+<a class="" href="multiplayer.html"><span class="num">03</span><span>Spielmodi</span></a>
+<a class="" href="factions.html"><span class="num">04</span><span>Fraktionen</span></a>
+<a class="" href="economy.html"><span class="num">05</span><span>Gebäude & Wirtschaft</span></a>
+<a class="active" href="combat.html"><span class="num">06</span><span>Kampf</span></a>
+<a class="" href="alchemy.html"><span class="num">07</span><span>Alchemie</span></a>
+<a class="" href="runes.html"><span class="num">08</span><span>Runenwerkstatt</span></a>
+<a class="" href="magic.html"><span class="num">09</span><span>Zauberwerkstatt</span></a>
+<a class="" href="uiux.html"><span class="num">10</span><span>UI / UX</span></a>
+<a class="" href="technical.html"><span class="num">11</span><span>Technik</span></a>
+<a class="" href="open-points.html"><span class="num">12</span><span>Offene Punkte</span></a>
+<a class="" href="changelog.html"><span class="num">13</span><span>Änderungslog</span></a></nav>
+>>>>>>> Stashed changes
     </div>
     <div class="side-note">
       <strong>Dokumentationsprinzip</strong>
       Festlegungen, Konzepte und offene Punkte werden sichtbar getrennt. Mockups dienen als Zielbild für Stil, UX und Funktionsumfang.
     </div>
   </aside>
-  <main class="main"><section class="card pad" id="spieltest-196"><h2>29.11.2026 · Flucht, Beute und Monsterschaden</h2><p>Monster würfeln Rohschaden aus einer Spanne: ohne eigene Vorlagenwerte 75–125 Prozent, beim Bären 9–15 vor Abwehr. Basis-Kritchance 5 Prozent, Faktor 1,5; Positions-, Zustands-, Rüstungs- und Widerstandsregeln bleiben wirksam. Spanne und Kritwerte sind pro Monster konfigurierbar und im Monsterfenster sichtbar.</p><p>Vorläufiges Fluchtbalancing: Helden sprinten bei vorhandener Ausdauer 1,45-fach und verbrauchen zusätzlich vier AP pro Spielsekunde. Wütende Wölfe/Bären beschleunigen höchstens 1,15-fach. Nach zwölf Sekunden erfolgloser Verfolgung eines fliehenden Helden kehrt das Tier acht Sekunden zum Revier zurück; aktive Provokation verhindert den Abbruch.</p><p>Sichere nahe Beute wird vor einem neuen freiwilligen Kampf eingesammelt. NEED reserviert den Fund zunächst 20 Sekunden; danach dürfen andere Helden ihn aufnehmen. Nahe Feinde oder aktive Verfolger unterbrechen die zweisekündige Aufnahme. Entfernte passive Monster blockieren sie nicht pauschal.</p><p><a href="https://github.com/OliverKoh/AncientLords/issues/196">Prüfnachweise und fachliche Abnahme #196</a></p></section><section class="card pad"><h2>Kampfregeln 0.1</h2><p><strong>Regelstand 0.1 · 29.11.2026.</strong> Teil III konkretisiert Teil II; Teil II ersetzt ältere Kampf- und Fortschrittswerte. Der Talentkatalog ist die verbindliche Datengrundlage für Namen, Ränge, Kosten, Ziele und Abklingzeiten.</p>
-<p>Der Singleplayer-Regelumbau und das ausgefüllte Heldenportrait sind umgesetzt. <a href="https://github.com/OliverKoh/AncientLords/issues/195">Auftrag #195</a> dokumentiert 319 bestandene Regelprüfungen, Regressionen, Speichervergleich und Windows-Build. Katalogprüfungen ersetzen keinen erschöpfenden Verhaltenstest aller Talentkombinationen. <a href="assets/regelwerk/Umsetzung.md">Implementierung, Arbeitswerte und Prüfgrenzen</a>.</p><p><a href="regelwerk.html">Vollständiger Talent- und Fähigkeitenkatalog</a>.</p></section><section class="card pad"><h2>Trefferreihenfolge</h2><p>Trefferprüfung → Kritprüfung → vollständiges Ausweichen/Parieren/Arkanabwehr nur bei nichtkritischem Treffer → Rohschaden und Bonus → Kritfaktor → Rüstung oder Resistenz → Block → weitere Reduktionen → Absorption → LP-Verlust und Bedrohung.</p><p>Rüstung zieht absolute Punkte bei physischen Treffern ab, mindestens ein Punkt Schaden bleibt vor nachgelagerten Effekten. Magie- und Giftresistenzen wirken prozentual bis 75 %. Blutungen umgehen Rüstung. Block reduziert grundsätzlich um 40 %. Kritchance maximal 75 %, Grundfaktor 1,5. Schaden und Heilung über Zeit sind ohne ausdrückliche Ausnahme nicht kritisch.</p><p>Front ±45°, Rücken ab 135°, dazwischen Flanke. Flanke: 75 % Ausweichen und halbe Parade/Block, +2 Prozentpunkte Krit. Rücken: halbes Ausweichen, keine Parade/Block, +5 Prozentpunkte Krit. Sechs Schadensarten: physisch, elementar, Natur, Dunkel, Licht und Gift.</p></section><section class="card pad"><h2>Fähigkeiten, Zustände und Bedrohung</h2><p>Fähigkeiten prüfen Ziel, Entfernung, Sichtlinie, Zustand, Ausrüstung, Ressourcen sowie eigene und globale Abklingzeit. Globale Abklingzeit: eine Sekunde ab angenommenem Beginn. Zauber zahlen bei Abschluss, Kanäle bei Beginn. Unterbrochene Zauber verlieren Zeit und GCD, aber keine Ressourcen und keine reguläre Abklingzeit. Kanäle erstatten nichts. Erstes DoT-/HoT-Ticken nach einem vollständigen Intervall.</p><p>Flächen treffen keine Verbündeten; ab mehr als fünf Zielen gilt die weiche Grenze 5 / tatsächliche Zielzahl. Platzierte Flächen prüfen Ziele pro Impuls neu. Gleiche Kontrollkategorie binnen 15 Sekunden: volle, halbe, Vierteldauer, dann immun. Provokation zählt nicht zu dieser Abschwächung.</p><p>Jedes Monster führt seine eigene Bedrohungstabelle: tatsächlicher Schaden 1:1, wirksame Heilung und Absorption je 0,5, positive Unterstützung 5, negative Effekte 10. Zielwechsel ab 110 % im Nahkampf oder 130 % auf Distanz. Provokation setzt mindestens 110 % der höchsten Bedrohung und bindet das Ziel zuverlässig für die angegebene Dauer.</p></section><section class="card pad"><h2>Tod, Begleiter und Ausrüstung</h2><p>Helden hinterlassen nach Todesanimation und zwei Sekunden einen dauerhaften Grabstein. Wiederbelebung dauert grundsätzlich acht Sekunden und kostet bis 30 Sekunden nach Tod 40 % maximales Mana, danach bis 120 Sekunden 80 %. Später bleibt göttliche Wiederbelebung. Standardrückkehr: 25 % LP, 10 % MP, 25 % AP und 60 Sekunden Todesschwäche; Kampf-Wiederbelebung braucht eine ausdrückliche Fähigkeit.</p><p>Bestienmeister führen ein abgerichtetes Tier. Zähmen: acht Sekunden außerhalb des Kampfes; Tierhort-Ausbildung: 45 Sekunden und 15 Gold. Haustiere erhalten die XP ihres Besitzers ohne zusätzlichen Gruppenanteil. Tüftler nutzen permanente Zahnradspinnen sowie zeitbegrenzte Ballisten, Schutzautomaten und Sprengkörper mit getrennten Einsatzgrenzen.</p><p>Ausrüstung umfasst 13 Plätze, Klassenerlaubnis und Mindeststufe. Qualitätsfaktoren: 1 / 1,25 / 1,5 / 1,85 / 2,25. Konkrete unbestätigte Preise, Haltbarkeit und Langzeitbalancing bleiben Arbeitswerte. Gebäude erhalten Nahkampfschaden ×1, Fernkampf ×0,25, Magie ×0,5 und Belagerung ×2; Gift und Blutung wirken nicht.</p></section>
+  <main class="main">
+<<<<<<< Updated upstream
     <header class="page-head">
       <div>
         <h1>06 – Kampf</h1>
@@ -63,13 +80,29 @@
       <p>Wenn eine Figur stirbt, verliert der Alte Gott einen seiner Untertanen. Er kann einen Teil seiner eigenen Kraft opfern, um sie zurückzuholen. Er wägt ab, ob ihm ihre Rückkehr dieses Opfer wert ist.</p>
     </section>
 
-    
+    <section aria-labelledby="kampfauswertung">
+  <h2 id="kampfauswertung">Wie ein Angriff entschieden wird</h2>
+  <p>Erst entscheidet die Figur, ob sie kämpfen will. Ob ihr Angriff trifft und wie viel Schaden entsteht, entscheidet danach ein internes Würfelsystem. Die Detailvision nennt <em>Das Schwarze Auge</em> als Vergleich für die Abfolge von Angriff und Abwehr. Würfelgröße und Schwellenwerte sind noch offen.</p>
+  <ol>
+    <li><strong>Angriff zulassen.</strong> Bei 100&nbsp;% Müdigkeit kann ein Held nicht angreifen. Ein arkaner Angriff setzt außerdem voraus, dass der Held mindestens so viel Mana besitzt, wie der Zauber verlangt.</li>
+    <li><strong>Treffer prüfen.</strong> Im normalen Nah- und Fernkampf bestimmen Intuition und Fokus die Trefferchance. Bei einem arkanen Angriff sind Mystik und Intuition maßgeblich. Ein Fehlschlag verursacht keinen Schaden.</li>
+    <li><strong>Vollständige Abwehr prüfen.</strong> Einem normalen Treffer kann die Figur mit ihrem aus Intuition und Agilität bestimmten Ausweichwert entgehen. Gegen einen arkanen Treffer kann ihr Arkanwiderstand aus Glaube und Mystik die Wirkung vollständig verhindern.</li>
+    <li><strong>Schaden mindern.</strong> Durchdringt der Angriff die Abwehr, mindert der einschlägige Schutz den Schaden. Bei arkanem Schaden wirkt die Magieresistenz aus Glaube und Wut. Erst der verbleibende Schaden wird von den Lebenspunkten abgezogen. Welche Rolle die Rüstung bei einzelnen Schadensarten spielt, ist noch offen.</li>
+    <li><strong>Auf den Ausgang reagieren.</strong> Bleiben Lebenspunkte übrig, kann die Figur zum Gegenschlag ansetzen oder die Flucht versuchen. Bei null Lebenspunkten stirbt der Held an Ort und Stelle. Für die mögliche Rückkehr gilt das oben beschriebene Kraftopfer.</li>
+  </ol>
+  <p>Stärke und Wut beeinflussen den Schaden mit einer Nahkampfwaffe. Agilität und Intuition bestimmen die Zahl der Angriffe pro Sekunde. Die Standhaftigkeit aus Wut und Glaube wirkt sich darauf aus, ob ein Held gegen stärkere Feinde oder eine zahlenmäßig überlegene Gruppe standhält.</p>
+  <p><a class="btn" href="neutrale-gegner.html">Neutrale Gegner und ihre Herkunft</a></p>
+</section>
 <div class="footer">AncientLords Projekt-Wiki · Erstfassung mit modernem Layout, Bildteasern und Kapitelstruktur · 23.11.2026</div>
-  <section class="card pad" id="tod-und-beute-20261127"><h2>Tod, Beute und Siegesgesten · aktueller Prototyp</h2><p>Ein gefallener Held spielt zwei Sekunden lang seine Todesanimation. Die Leiche bleibt anschließend weitere zwei Sekunden liegen und wird dann zu einem Grabstein. Name, Klasse und Inventar bleiben für die Partie erhalten. Wiederbelebung ist nach Regelwerk 0.1 mit Zeitfenster, Ressourcen, Todesschwäche und begrenzter Kampfwiederbelebung integriert. Göttliche Kraftopfer bleiben ein späterer Ausbau.</p><p>Ein getötetes Monster wird nach zwei Sekunden Todesbewegung zur Beutetruhe. Ein Held kniet zwei Sekunden zum Plündern nieder; erst danach werden Gold und gegebenenfalls eine Waffe verbucht und die Truhe entfernt. Tod oder ein naher neuer Gegner unterbrechen das Plündern ohne Auszahlung. Noch ungeriggte Kreaturen verwenden vorläufig eine einfache Umkippbewegung.</p><p>Nach einem Sieg über ein Monster ab Klasse 3 jubeln die beteiligten überlebenden Helden zwei Sekunden, sobald kein weiteres bewegliches Monster in Kampfnähe ist. Ein neuer Gegner unterbricht den Jubel. Klasse und Beutetabellen sind im Inspector konfigurierbar. Höhere Klassen erhalten im Test höhere Goldmengen und bessere Waffenchancen. Rüstungen können nach den neuen Loottabellen gefunden und regelbasiert angelegt werden; sichtbare Rüstungsmodelle bleiben offen.</p><p><a href="https://github.com/OliverKoh/AncientLords/issues/183">Umsetzung und Prüfnachweise</a></p></section>
+=======
+        
+<div class="page-head"><div><h1>06 – Kampf</h1><p>Kampf soll spektakulär aussehen, aber in einer Strategiespiel-Perspektive stets lesbar bleiben. Das Brückenkampf-Mockup dient als Zielbild.</p></div><span class="badge fixed">Mockup vorhanden</span></div>
+<div class="cover"><img src="assets/img/combat-bridge.png" alt="Kampfszene"/></div>
+<div class="grid cols-2"><div class="card pad"><h2>Gezeigte Rollen</h2><ul class="clean"><li>Skelettgigant als markanter Gegner</li><li>Zwergenwächter mit Großschild als Blocker</li><li>Runenmagier für Fernzauber</li><li>Zwergenjäger / Fernkämpfer zur Unterstützung</li></ul></div><div class="card pad"><h2>UX-Lehren aus dem Mockup</h2><ul class="clean"><li>Angriffe müssen klar aus ihren Ursprüngen hervorgehen</li><li>Einheiten stehen nachvollziehbar im Raum</li><li>Ausgewählte Figuren erhalten rechts ein Datenpanel</li><li>Nicht aktive Menüs bleiben eingeklappt</li></ul></div></div>
 
-<section class="card pad" id="heldenleben-194"><h2>Heldenleben, Gruppen und Wegespuren · 29.11.2026</h2><p>Ein beschlossener Rückzug bleibt mindestens zwölf Spielsekunden verbindlich und wird nicht durch kurzen Sichtverlust zurückgesetzt. Zu starke Rudel bleiben mit Ort und Stärke 120 Sekunden im Gedächtnis. Allein meidet der Held diese Gegend, sucht gegebenenfalls Mitstreiter an der Taverne und erkundet andernfalls einen anderen Weg. Erkundungsziele bewerten unbekannte Fläche, Erreichbarkeit, Richtung, Kartenrand und zuletzt besuchte Ziele.</p><p>Einladung und Zu-/Absage werden sichtbar. Erst tatsächliche Zusagen bilden eine Gruppe. Kennfarbe, Nummer, Anführerstern und Rollen machen die Zugehörigkeit erkennbar. Die Gruppenübersicht zeigt Namen, Anführer, Vorhut, Ziel und Phase. Sammeln geht dem gemeinsamen Marsch voraus. Ein Tank übernimmt die Vorhut, DD folgen, der Heiler geht hinten; die Spezialisierung bestimmt die Rolle. Die Vorhut wartet auf Nachzügler und richtet das Tempo nach dem langsamsten Mitglied. Kampf und Rückzug werden gemeinsam entschieden; Erholung oder das Ende des Auftrags können die Gruppe wieder auflösen. Mitgliedschaft bleibt freiwillig.</p><p>Arbeiter erzeugen jetzt selbst Wegabnutzung auf allen tatsächlich gelaufenen Segmenten. Wiederholte Wege werden sichtbar hellbraun und breiter, mit weichen Rändern. Ab ausreichend Abnutzung gilt der bestehende 1,3-fache Tempobonus. Originalmaterialien bleiben erhalten.</p><p>Schadensblasen folgen dem Kopf des getroffenen Ziels. Sie zeigen den berechneten Endschaden nach Abzügen, auch bei wenig Restleben. So wird ein kritischer Treffer nicht mehr allein wegen 7 Rest-LP als „7!“ verkürzt. Im Profil sind Rohschaden, Kritfaktor, Schutzabzüge, Endschaden und tatsächlich verlorene LP getrennt nachvollziehbar.</p><p>Erinnerung, Erkundung, Wegespuren und Gruppenpläne werden gespeichert. Es handelt sich um eine lokale Entscheidungssimulation mit Wahrnehmung, Erinnerung und Bewertungen; vollständige Sims-Bedürfnisse und soziale Beziehungen bleiben weitere Ausbauschritte. <a href="https://github.com/OliverKoh/AncientLords/issues/194">Auftrag #194 und Prüfnachweise</a>.</p></section>
-</main>
+    <div class="footer">AncientLords Projekt-Wiki · Erstfassung mit modernem Layout, Bildteasern und Kapitelstruktur · 23.11.2026</div>
+>>>>>>> Stashed changes
+  </main>
 </div>
 </body>
 </html>
-

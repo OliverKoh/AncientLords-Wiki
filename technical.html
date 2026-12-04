@@ -3,7 +3,11 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
+<<<<<<< Updated upstream
 <title>10 – Technik · AncientLords Wiki</title>
+=======
+<title>11 – Technik · AncientLords Wiki</title>
+>>>>>>> Stashed changes
 <link rel="stylesheet" href="assets/style.css"/>
 </head>
 <body>
@@ -18,6 +22,7 @@
     </div>
     <div class="nav-group">
       <div class="nav-title">Navigation</div>
+<<<<<<< Updated upstream
       <nav class="nav" aria-label="Kapitelnavigation">
 <a href="index.html"><span class="num">⌂</span><span>Hauptseite</span></a>
 <a href="gameplay.html"><span class="num">01</span><span>Gesamtüberblick</span></a>
@@ -38,16 +43,32 @@
 <a href="kartenwelt.html"><span class="num">16</span><span>Kartenwelt und Sichtbarkeit</span></a>
 <a href="neutrale-gegner.html"><span class="num">17</span><span>Neutrale Gegner</span></a>
 <a href="flusstal-spieltest.html"><span class="num">18</span><span>Flusstal-Spieltest</span></a>
-<a href="regelwerk.html"><span class="num">R</span><span>Regelwerk 0.1 &amp; Talente</span></a></nav>
+</nav>
+=======
+      <nav class="nav"><a class="" href="index.html"><span class="num">⌂</span><span>Hauptseite</span></a>
+<a class="" href="vision.html"><span class="num">01</span><span>Vision</span></a>
+<a class="" href="gameplay.html"><span class="num">02</span><span>Spielprinzip</span></a>
+<a class="" href="multiplayer.html"><span class="num">03</span><span>Spielmodi</span></a>
+<a class="" href="factions.html"><span class="num">04</span><span>Fraktionen</span></a>
+<a class="" href="economy.html"><span class="num">05</span><span>Gebäude & Wirtschaft</span></a>
+<a class="" href="combat.html"><span class="num">06</span><span>Kampf</span></a>
+<a class="" href="alchemy.html"><span class="num">07</span><span>Alchemie</span></a>
+<a class="" href="runes.html"><span class="num">08</span><span>Runenwerkstatt</span></a>
+<a class="" href="magic.html"><span class="num">09</span><span>Zauberwerkstatt</span></a>
+<a class="" href="uiux.html"><span class="num">10</span><span>UI / UX</span></a>
+<a class="active" href="technical.html"><span class="num">11</span><span>Technik</span></a>
+<a class="" href="open-points.html"><span class="num">12</span><span>Offene Punkte</span></a>
+<a class="" href="changelog.html"><span class="num">13</span><span>Änderungslog</span></a></nav>
+>>>>>>> Stashed changes
     </div>
     <div class="side-note">
       <strong>Dokumentationsprinzip</strong>
       Festlegungen, Konzepte und offene Punkte werden sichtbar getrennt. Mockups dienen als Zielbild für Stil, UX und Funktionsumfang.
     </div>
   </aside>
-  <main class="main"><section class="card pad" id="spieltest-196"><h2>29.11.2026 · Persistente Spieltest-Korrekturen</h2><p>Erfolgreiche Gebäudeplatzierung räumt überlappende Bauminstanzen. Stabile Hierarchiekennungen speichern die Rodungen auch nach Gebäudezerstörung. Alte Spielstände räumen beim Laden bestehende Gebäudegrundflächen. Quelldateien und Materialien bleiben erhalten.</p><p>Anwerbegebäude speichern die Kennung ihres Helden. Nach dessen Tod wird nach zehn Spielsekunden Ersatz angeworben, sofern ein Bett frei ist. Der verwaiste erste Startplatz wird auch ohne Sippenhaus wiederbesetzt. Ersatz reist vom Kartenrand an und tritt erst am Haupthaus bei. Anreisende reservieren Betten, zählen aber noch nicht in der Kopfzeile. Dort erscheinen ausschließlich lebende beigetretene Helden einschließlich geschützter Innenaufenthalte.</p><p>Alle Gebäude verwenden den gestalteten Rahmen mit echtem Modellporträt, Gesundheit, Funktion und Bewohnern. Sortiment, Baufortschritt und Arbeiterausbildung bleiben erhalten.</p><p><a href="https://github.com/OliverKoh/AncientLords/issues/196">Prüfnachweise und fachliche Abnahme #196</a></p></section><section class="card pad"><h2>Regelwerksumbau 0.1 · 29.11.2026</h2><p><a href="regelwerk.html">Neue Regeln für Kampf, acht Klassen, 24 Spezialisierungen, Talentbäume, Heilung, Erfahrung und Gruppen</a>. Original-PDFs und kompletter durchsuchbarer Talentkatalog sind dort abgelegt. Umsetzung und Tests werden unter <a href="https://github.com/OliverKoh/AncientLords/issues/195">#195</a> nachgewiesen.</p></section><section class="card pad"><h2>Umsetzung und Nachweise · Regelwerk 0.1</h2><p>Die unveränderte JSON-Quelle lädt 32 Bäume mit 352 Talenten und 72 Standards. Getrennte explizite Effektprogramme beschreiben 184 aktive Fähigkeiten und 240 passive Talente. Katalogabdeckung ist kein Ersatz für einen Verhaltenstest. Kampf, Talententwicklung, Ausrüstung, Begleiter, Wirkungsflächen und Portrait sind eigene Teilklassen der bestehenden Singleplayer-Simulation.</p><p>Neuere Zustände verwenden stabile Figurenkennungen und den vorhandenen vollständigen Spielstand. Altstände erhalten ihr natürliches Attributbudget deterministisch; eine zweite Migration verändert sie nicht erneut. Hintergrundprüfungen in Unity benötigen keine Steuerung des Desktops. Protokolle und Arbeitswerte: <a href="assets/regelwerk/Umsetzung.md">Umsetzungsnachweis</a>; laufender Abgleich <a href="https://github.com/OliverKoh/AncientLords/issues/195">#195</a>. Der tatsächliche Windows-Build wird separat ausgewiesen.</p></section>
-<section class="card pad" id="menues-speichern-20261128"><h2>Singleplayer-Persistenz und Szenenstart · 28.11.2026</h2><p>Hauptmenue ist die erste Build-Szene; Kampagne erzeugt Flusstal aus dem Seed. SpielMenue verwaltet Pause und Menüs. Spielstaende schreibt atomar GZip-JSON mit Prüfsumme und Formatversion 1; FlusstalSpeichern rekonstruiert den expliziten Objektgraphen über stabile Prefab-Kennungen und gespeicherte Beziehungen.</p><p>Gespeichert werden Karte, Ressourcen, Heldenwerte und Ausrüstung, Anreise, Arbeiteraufträge und Ausbildung, Gebäude/Baufortschritt, Gruppen, Gegner/Höhlen, Geschosse, Beute, Todesfälle/Grabsteine, Tageszeit, Kamerazustand, Logbuch, Sichtnebel und ausgetretene Wege. Beschädigte Dateien werden vor dem Szenenwechsel abgewiesen. Neue Inhalte müssen den Prefab-Katalog und die Versionsregeln beachten. Noch keine Speicherformatmigration oder Multiplayer-Persistenz.</p><p>Neue 2027-Clanhalle und Sippenhaus ersetzen Haupthaus und Taverne mit sechs Bauphasen und vorhandenen Originaltexturen. Alte Testaufstellung entfernt; 44 nach Abhängigkeitsprüfung unbenutzte Assets (379 MB) gelöscht. Die Schmiede wartet auf ein neues Modell. Prüfnachweise: Pruefungen/Menue-Spielstaende; lokale Architektur: Doku/Menue-und-Spielstaende.md.</p><p><a href="https://github.com/OliverKoh/AncientLords/issues/186">Auftrag #186</a></p></section>
-    <header class="page-head"><div><h1>10 – Technik</h1><p>AncientLords wird als 3D-Strategiespiel für Windows-PCs entwickelt. Die erste spielbare Abnahme ist für einen einzelnen PC vorgesehen. Der Multiplayer-Ausbau soll dieselben Regeln für Zeit, Platzierung und Baufortschritt verwenden.</p></div></header><section class="card pad" id="rts-27nov"><h2>Implementierung und Prüfnachweise · 27.11.2026</h2><p>Neue Teilklassen der FlusstalPartie: Besetzung, Tageszeit, Anschleichen, Gruppen, Logbuch, Bauvorschau und Waffenbild. FlusstalSpielregeln bündelt die einstellbaren Prototypwerte und Waffenmodell-Referenzen. Aktuelle Arbeit: <a href="https://github.com/OliverKoh/AncientLords/issues/184">Issue #184</a>.</p><p>Unity-Editor-Prüfungen decken Normalstart, Arbeiterkosten und Limit, einmaligen Tavernenbeitritt, Nachtwerte, Mana, freiwillige Gruppe, Tankheilung, NEED, Handel, Tarnung, Waffenbindung und Kameraverfolgung ab. Nachweise liegen im Spielrepository unter Pruefungen/RTS-Gruppen. Kein Nachweis einer Multiplayer-Synchronisierung oder eines neuen Standalone-Builds.</p></section>
+  <main class="main">
+<<<<<<< Updated upstream
+    <header class="page-head"><div><h1>10 – Technik</h1><p>AncientLords wird als 3D-Strategiespiel für Windows-PCs entwickelt. Die erste spielbare Abnahme ist für einen einzelnen PC vorgesehen. Der Multiplayer-Ausbau soll dieselben Regeln für Zeit, Platzierung und Baufortschritt verwenden.</p></div></header>
     <section aria-labelledby="technik-im-projekt"><h2 id="technik-im-projekt">Im Projekt im Einsatz</h2>
       <div class="card pad table-wrap"><table><thead><tr><th>Bereich</th><th>Technik und Verwendung</th></tr></thead><tbody>
         <tr><th scope="row">Engine</th><td>Unity 6, Editor <strong>6000.5.8f1</strong> (Revision <code>5cb7df797b7d</code>). Hier werden Szenen, Kamera, Licht und Materialien bearbeitet. <a href="https://github.com/OliverKoh/AncientLords/blob/04f579cd7bce68af50d801a2b70c2b21cf5b4e58/Spiel/ProjectSettings/ProjectVersion.txt">Editorversion</a></td></tr>
@@ -63,8 +84,15 @@
 <section><h2>Erweiterbare Inhalte</h2><p>Das Spiel soll zusätzliche Inhalte und später weitere Karten, Dungeons, Ereignisse, Siegbedingungen und Produktionsabläufe aufnehmen können. Das Format und die Kompatibilitätsregeln für solche Erweiterungen stehen noch aus.</p></section>
 <section><h2>Arbeitsablauf und Prüfung</h2><p>KI-Agenten erstellen Code, Szenen und Konfigurationen. Aufgaben und zugehörige Git-Stände machen Änderungen nachvollziehbar. Vorgesehen sind Codeprüfungen, Regressionstests und spätere Spieltests, bei denen ein Agent den Windows-Build tatsächlich bedient. Ein Testbericht benennt den geprüften Stand und das beobachtete Ergebnis.</p><p>Gemeldete Spielfehler werden in einer Bugliste verfolgt und nach ihrer Korrektur erneut geprüft. Einen Eintrag in der Versionshistorie erhält erst ein tatsächlich ausgeliefertes Paket. <a href="bugs.html">Bekannte Bugs</a> · <a href="changelog.html">Entwicklungsstand und Auslieferungen</a></p></section>
 <div class="footer">AncientLords Projekt-Wiki · Erstfassung mit modernem Layout, Bildteasern und Kapitelstruktur · 23.11.2026</div>
-  <section class="card pad" id="technikstand-20261127"><h2>Technischer Stand · 27.11.2026</h2><p>Unity 6000.5.8f1; Singleplayer-Prototyp in Flusstal. Kartenbau und laufende Simulation verwenden getrennte Zufallsquellen. FlusstalKartenbau erzeugt den Plan aus ScriptableObject-Kartenteilen; Terrain und Collider werden vor Wegnetz, Sicht und Kamera eingerichtet. Quellen und vorhandene Materialanpassungen bleiben erhalten.</p><p>Wiederverwendbare Modelle, Höhlen, Waffen, Kartenteile, Arbeiter und Geschosse liegen als Prefabs vor. Die fünf gespeicherten Helden verwenden Prefab-Varianten mit ihren Szenenanpassungen; das Haupthaus ist ebenfalls als Prefab gesichert. Grabstein und Truhe sind getrennte FBX-Dateien mit gemeinsamer Textur und eigenen Prefabs. Todesfolgen und Beute werden durch die Simulation gesteuert, nicht durch Animationsevents. Einfache Jubel- und Kniegesten unterstützen Humanoid- und Teilrigs.</p><p>Lokale technische Dokumentation: PROJECT_CONTEXT.md, Doku/Architektur.md, Doku/Seedkarten.md und Doku/Monsterhoehlen-und-Tripoimport.md. Gezielte Prüfungen liegen in Pruefungen/Seedkarte, Pruefungen/Tripo-2026-11-27 und Pruefungen/Tod-und-Beute. Multiplayer, Wiederbelebung und sichtbarer modularer Ausrüstungswechsel bleiben eigene Aufgaben.</p></section>
-</main>
+=======
+        
+<div class="page-head"><div><h1>11 – Technik</h1><p>Dieses Kapitel hält die aktuell bekannte technische Basis des Projekts fest und dient später als Einstieg in die Umsetzungsarchitektur.</p></div><span class="badge progress">Startversion</span></div>
+<div class="card pad table-wrap"><table><thead><tr><th>Thema</th><th>Stand</th></tr></thead><tbody><tr><td>Engine</td><td>Unity</td></tr><tr><td>Multiplayer</td><td>Photon Engine – Fusion 2</td></tr><tr><td>Dokumentationsstil</td><td>Living Wiki mit Bildreferenzen und Kapitelstruktur</td></tr><tr><td>Asset-Referenzen</td><td>Mockups für UI, Spielwelt und Spezialsysteme vorhanden</td></tr></tbody></table></div>
+<div class="callout"><strong>Nächster Ausbauschritt</strong> Später sollten hier Projektstruktur, Netzwerkschnitt, Simulationsgrenzen, Asset-Pipeline und Anforderungen an KI-/Agentenunterstützung ergänzt werden.</div>
+
+    <div class="footer">AncientLords Projekt-Wiki · Erstfassung mit modernem Layout, Bildteasern und Kapitelstruktur · 23.11.2026</div>
+>>>>>>> Stashed changes
+  </main>
 </div>
 </body>
 </html>
