@@ -34,6 +34,23 @@ einleitung: Du blickst von außen auf deine Stadt. Du wählst Bauplätze und set
   <p class="muted">Der Infokasten ist eine Entwicklungsanzeige. Die gestaltete Oberfläche ersetzt ihn.</p>
 </section>
 
+<section id="heldenfenster">
+  <h2>Heldenfenster <span class="badge fixed">Im Spiel</span></h2>
+  <div class="grid cols-2">
+    <figure><img class="card-image" src="assets/img/spiel/heldenfenster-uebersicht.jpg" alt="Heldenfenster im Spiel, Übersicht: Büste des Zwergenkriegers Kargun Silberbart, Beiname der Pflichtbewusste, Balken für Leben, Mana und Ausdauer, fünf Fähigkeitsplätze"/><figcaption>Übersicht</figcaption></figure>
+    <figure><img class="card-image" src="assets/img/spiel/heldenfenster-persoenlichkeit.jpg" alt="Heldenfenster im Spiel, Unterseite Persönlichkeit: sechs Charakterzüge als Balken mit Prozentwerten"/><figcaption>Persönlichkeit</figcaption></figure>
+  </div>
+  <ul>
+    <li><strong>Öffnen:</strong> Held anklicken (nicht während ein Gebäude zum Bauen gewählt ist). Ein goldener Ring am Boden markiert ihn. <kbd>Esc</kbd>, ein Klick ins Leere oder das rote Kreuz schließen das Fenster; stirbt der Held, schließt es sich von selbst.</li>
+    <li><strong>Büste:</strong> das echte 3D-Modell des Helden mit seiner Ausrüstung, kein festes Bild.</li>
+    <li><strong>Name und Beiname:</strong> siehe <a href="helden.html#namen">Namen</a>.</li>
+    <li><strong>Übersicht:</strong> Leben, Mana (Zwergenkrieger und -jäger haben keines), Ausdauer (sinkt mit der Müdigkeit), fünf Fähigkeitsplätze (frei ab Stufe 5), aktuelle Handlung mit Grund, Gold, Waffe und Zuhause.</li>
+    <li><strong>Persönlichkeit:</strong> die sechs Charakterzüge.</li>
+    <li><strong>Werte:</strong> Stufe, Angriff, Treffer- und Kritchance, Abwehr, Tempo, Sichtweite und welche Handlungen der Held gerade noch erwägt.</li>
+  </ul>
+  <p>Noch offen: gebogene Verlaufsschrift für den Namen, Inventar und Ausrüstung (mit Beute, Schritt 3 des Fahrplans), Herkunft jedes Bonus.</p>
+</section>
+
 <section id="zielbild">
   <h2>Zielbild der Oberfläche <span class="badge open">Geplant</span></h2>
   <img class="card-image" src="assets/img/village-build.png" alt="Mockup: Dorfansicht mit Baumenü"/>
@@ -56,7 +73,7 @@ einleitung: Du blickst von außen auf deine Stadt. Du wählst Bauplätze und set
   <ul>
     <li><strong>Kopfzeile</strong> mit Vorräten, Tag und Uhrzeit, Alarm.</li>
     <li><strong>Baumenü</strong> am unteren Rand mit Bild und Preis je Gebäude, einklappbar, Kategorien Profan, Militär, Arkan, Alchemie, Reichtum. Bauschatten weiß für geeignet, rot für ungeeignet.</li>
-    <li><strong>Heldenportrait-Fenster</strong> beim Anklicken: Werte mit Herkunft jedes Bonus, Persönlichkeit, aktuelle Handlung mit Grund, Inventar und Ausrüstung. Ein Bodenring markiert den gewählten Helden.</li>
+    <li><strong>Heldenportrait-Fenster</strong>: Grundfassung im Spiel (siehe <a href="#heldenfenster">oben</a>); geplant sind Inventar, Ausrüstung und die Herkunft jedes Bonus.</li>
     <li><strong>Monsterportrait</strong> mit Lebenspunkten und möglicher Beute.</li>
     <li><strong>Aktionssymbol</strong> über dem Kopf: Bei einem Wechsel blendet es ein, bleibt drei Sekunden und blendet aus; danach nur noch am gewählten Helden sichtbar.</li>
     <li><strong>Fachfenster</strong> (Alchemie, Runen, Magie) zeichnen den Hintergrund weich, statt ihn zu überladen.</li>
