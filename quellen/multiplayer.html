@@ -1,0 +1,38 @@
+titel: 11 – Spielmodi
+einleitung: Bis zu vier Spieler sollen gegeneinander oder miteinander antreten. Der Einzelspieler kommt zuerst, das Zusammenspiel wird früh technisch abgesichert.
+---
+<section id="stand">
+  <h2>Aktueller Stand <span class="badge fixed">Im Spiel</span></h2>
+  <p>Gespielt wird im Einzelspieler auf einer Testkarte. Die Spiellogik ist von Anfang an so gebaut, dass sie sich über das Netz abgleichen lässt: Sie rechnet in festen Schritten von 20 pro Sekunde und erzielt mit demselben Startwert immer dasselbe Ergebnis.</p>
+</section>
+
+<section id="modi">
+  <h2>Vorgesehene Modi <span class="badge open">Geplant</span></h2>
+  <img class="card-image" src="assets/img/multiplayer.png" alt="Mockup: Spiel beitreten"/>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Modus</th><th scope="col">Beschreibung</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Kampagne</th><td>Story-Missionen allein</td></tr>
+      <tr><th scope="row">Koop-Kampagne</th><td>Die Kampagne zu zweit; fällt eines der Haupthäuser, scheiden beide aus</td></tr>
+      <tr><th scope="row">Gewertet 1 gegen 1</th><td>Einzelspieler gegeneinander, mit Rangliste</td></tr>
+      <tr><th scope="row">Gewertet 2 gegen 2</th><td>Zweierteams; fällt ein Haupthaus, verliert das Team gemeinsam</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Ziele für die Menüs</h3>
+  <ul>
+    <li>Der gewählte Modus ist sofort erkennbar.</li>
+    <li>Freundesliste und Einladung direkt im Beitreten-Bildschirm.</li>
+    <li>Öffentliche Spielsuche oder Lobbycode.</li>
+    <li>Klare Trennung zwischen Solo- und Teamkontext.</li>
+  </ul>
+</section>
+
+<section id="rangliste">
+  <h2>Rangliste <span class="badge concept">Konzept</span></h2>
+  <p>Gewertete Partien (1 gegen 1 und 2 gegen 2) fließen in eine Rangliste ein. Regeln für Punkte, Platzierungen und Gleichstände stehen noch aus.</p>
+</section>
+
+<section id="technik">
+  <h2>Technik</h2>
+  <p>Vorgesehen ist Photon Fusion 2; das SDK liegt im Projekt. Bevor Menüs und Spielsuche entstehen, soll ein früher Test zeigen, dass zwei Spieler dieselbe Partie teilen können (siehe <a href="changelog.html#fahrplan">Fahrplan</a>). Die Teamfolge bei Glaubensverlust ist offen.</p>
+</section>

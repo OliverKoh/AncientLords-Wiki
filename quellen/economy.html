@@ -1,0 +1,83 @@
+titel: 02 – Stadt und Bauen
+einleitung: Du bestimmst, was wo gebaut wird. Deine Arbeiter führen es aus. Jedes Gebäude entsteht sichtbar in sechs Phasen.
+---
+<section id="stadt">
+  <h2>Die Stadt <span class="badge fixed">Im Spiel</span></h2>
+  <p>Deine Stadt hat einen Mittelpunkt, ein <strong>Stadtgebiet</strong> (in der Testszene 14 m Radius, am Boden als blauer Ring markiert) und einen <strong>Rastplatz</strong> unter freiem Himmel. Dringt ein Feind ins Stadtgebiet ein, wird der Ring rot und es herrscht <strong>Alarm</strong>: Alle Helden hören ihn, auch wenn sie den Feind nicht sehen, und eilen je nach Persönlichkeit zur Verteidigung. Der Alarm endet fünf Sekunden nach dem letzten Feind im Stadtgebiet.</p>
+</section>
+
+<section id="bauen">
+  <h2>So wird gebaut <span class="badge fixed">Im Spiel</span></h2>
+  <ol>
+    <li><strong>Gebäude wählen</strong> und an der Maus über die Karte führen. Eine Vorschau zeigt, ob der Platz frei ist.</li>
+    <li><strong>Platz prüfen:</strong> Zwischen den Grundflächen zweier Gebäude müssen mindestens <strong>3 m</strong> frei bleiben, damit Wege entstehen. Auf dem Platz darf niemand stehen. Die Vorräte müssen für den vollen Preis reichen.</li>
+    <li><strong>Setzen:</strong> Beim Platzieren wird der <strong>volle Preis</strong> bezahlt. Ab jetzt ist die Baustelle ein Hindernis, um das alle herumlaufen.</li>
+    <li><strong>Errichten:</strong> Arbeiter gehen von selbst zur Baustelle. Jede der sechs Phasen dauert mit einem Arbeiter <strong>10 Sekunden</strong>. Bis zu <strong>drei Arbeiter</strong> können an einer Baustelle helfen; jeder weitere verkürzt die Zeit im gleichen Maß. Gibt es mehrere Baustellen, bekommt zuerst jede einen Arbeiter, dann kommen Helfer dazu.</li>
+    <li><strong>Fertig:</strong> Nach der sechsten Phase steht das Gebäude und erfüllt seine Aufgabe.</li>
+  </ol>
+  <p class="muted">Abweichung von Version 0.1.1: Dort wurde je Phase bezahlt und der Bau ruhte bei Materialmangel. Im Neuaufbau wird beim Platzieren alles bezahlt (Entscheidung aus Aufgabe #189).</p>
+</section>
+
+<section id="bauphasen">
+  <h2>Die sechs Bauphasen <span class="badge fixed">Im Spiel</span></h2>
+  <p>Am Beispiel des Sippenhauses: Bodenplatte, Fundament, Mauern, Rohbau, Dach, fertiges Gebäude. Ein Balken über der Baustelle zeigt den Fortschritt.</p>
+  <div class="grid cols-3">
+    <figure class="card"><img class="card-image" src="assets/img/spiel/bauphase-1.jpg" alt="Phase 1: Bodenplatte"/><div class="card-body"><strong>Phase 1</strong> · Bodenplatte</div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/bauphase-2.jpg" alt="Phase 2: Fundament"/><div class="card-body"><strong>Phase 2</strong> · Fundament</div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/bauphase-3.jpg" alt="Phase 3: Mauern"/><div class="card-body"><strong>Phase 3 und 4</strong> · Mauern (beide Phasen nutzen dasselbe Modell)</div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/bauphase-5.jpg" alt="Phase 5: Dachstuhl"/><div class="card-body"><strong>Phase 5</strong> · Dachstuhl</div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/bauphase-6.jpg" alt="Phase 6: fertiges Sippenhaus"/><div class="card-body"><strong>Phase 6</strong> · fertiges Sippenhaus</div></figure>
+  </div>
+</section>
+
+<section id="arbeiter">
+  <h2>Arbeiter <span class="badge fixed">Im Spiel</span></h2>
+  <figure class="card" style="max-width:240px;float:right;margin:0 0 12px 18px"><img class="card-image" src="assets/img/spiel/einheit-zwergenarbeiter.jpg" alt="Zwergenarbeiter"/></figure>
+  <p>Jede Partie beginnt mit <strong>drei Arbeitern</strong>. Sie bauen, haben keine Heldenwerte und kämpfen nicht. Monster können sie angreifen. Ob sie sich in höchster Not wehren, ist offen.</p>
+  <p><span class="badge open">Geplant</span> Rohstoffe ernten (Holz, Stein) und Material von einem Lager zur Baustelle tragen.</p>
+</section>
+
+<section id="gebaeude">
+  <h2>Die Gebäude der Tiefenschmiede</h2>
+  <p>Alle Gebäude haben 500 Lebenspunkte (Haupthaus 1.000) und können von Monstern beschädigt und zerstört werden. Wer in einem zerstörten Gebäude war, steht danach wieder draußen. Preise gelten für das ganze Gebäude.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Gebäude</th><th scope="col">Gold</th><th scope="col">Holz</th><th scope="col">Stein</th><th scope="col">Aufgabe</th><th scope="col">Stand</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Haupthaus</th><td colspan="3">steht zu Beginn</td><td>Herz der Stadt; sein Fall beendet die Partie. Hier erscheint der Steuereintreiber und liefert das Gold ab.</td><td><span class="badge fixed">Im Spiel</span></td></tr>
+      <tr><th scope="row">Sippenhaus</th><td>120</td><td>30</td><td>12</td><td>Zwei Betten. Nur wer ein Bett hat, kann in der Stadt bleiben; Helden rasten dort und zahlen täglich ihre Abgabe.</td><td><span class="badge fixed">Im Spiel</span></td></tr>
+      <tr><th scope="row">Taverne</th><td>120</td><td>30</td><td>12</td><td>Rast gegen Gold mit doppelter Heilung, Treffpunkt für Gesellige, Aushang für neue Helden.</td><td><span class="badge fixed">Im Spiel</span></td></tr>
+      <tr><th scope="row">Schmiede</th><td>180</td><td>42</td><td>30</td><td>Verkauft bessere Waffen und zieht Krieger an.</td><td><span class="badge fixed">Im Spiel</span></td></tr>
+      <tr><th scope="row">Jägerhalle</th><td>120</td><td>30</td><td>12</td><td>Zieht Jäger an. Eigene Waren folgen.</td><td><span class="badge fixed">Im Spiel</span> teilweise</td></tr>
+      <tr><th scope="row">Wachturm</th><td>120</td><td>30</td><td>12</td><td>Schießt auf Monster in Reichweite (wie in 0.1.1).</td><td><span class="badge open">Geplant</span></td></tr>
+      <tr><th scope="row">Clanhalle</th><td>180</td><td>30</td><td>12</td><td>Aufgabe noch offen.</td><td><span class="badge open">Geplant</span></td></tr>
+      <tr><th scope="row">Zwergentempel</th><td>120</td><td>30</td><td>12</td><td>Aufgabe noch offen.</td><td><span class="badge open">Geplant</span></td></tr>
+      <tr><th scope="row">Runenschmiede-Gilde</th><td>120</td><td>30</td><td>12</td><td>Aufgabe noch offen.</td><td><span class="badge open">Geplant</span></td></tr>
+      <tr><th scope="row">Tüftlerhütte</th><td>120</td><td>30</td><td>12</td><td>Aufgabe noch offen.</td><td><span class="badge open">Geplant</span></td></tr>
+      <tr><th scope="row">Diebesgilde</th><td>120</td><td>30</td><td>12</td><td>Aufgabe noch offen.</td><td><span class="badge open">Geplant</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Die geplanten Gebäude lassen sich schon bauen, haben aber noch keine eigene Aufgabe. Welche Klassen sie anziehen, wird mit den weiteren Heldenklassen festgelegt. Preise sind Arbeitswerte aus Version 0.1.1.</p>
+  <div class="grid cols-3">
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-haupthaus.jpg" alt="Haupthaus"/><div class="card-body"><strong>Haupthaus</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-sippenhaus.jpg" alt="Sippenhaus"/><div class="card-body"><strong>Sippenhaus</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-taverne.jpg" alt="Taverne"/><div class="card-body"><strong>Taverne</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-schmiede.jpg" alt="Schmiede"/><div class="card-body"><strong>Schmiede</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-jaegerhalle.jpg" alt="Jägerhalle"/><div class="card-body"><strong>Jägerhalle</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-wachturm.jpg" alt="Wachturm"/><div class="card-body"><strong>Wachturm</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-clanhalle.jpg" alt="Clanhalle"/><div class="card-body"><strong>Clanhalle</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-zwergentempel.jpg" alt="Zwergentempel"/><div class="card-body"><strong>Zwergentempel</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-runenschmiede.jpg" alt="Runenschmiede-Gilde"/><div class="card-body"><strong>Runenschmiede-Gilde</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-tueftlerhuette.jpg" alt="Tüftlerhütte"/><div class="card-body"><strong>Tüftlerhütte</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-diebesgilde.jpg" alt="Diebesgilde"/><div class="card-body"><strong>Diebesgilde</strong></div></figure>
+  </div>
+</section>
+
+<section id="ausblick">
+  <h2>Ausblick</h2>
+  <ul>
+    <li><span class="badge open">Geplant</span> Ein Bauplatz muss beim Setzen aktuell sichtbar sein; im Kriegsnebel ist Bauen gesperrt (kommt mit dem Kriegsnebel).</li>
+    <li><span class="badge open">Geplant</span> Gestaltetes Baumenü mit Kategorien Profan, Militär, Arkan, Alchemie und Reichtum.</li>
+    <li><span class="badge open">Geplant</span> Reparatur beschädigter Gebäude durch Arbeiter.</li>
+    <li><span class="badge concept">Konzept</span> Ausbaustufen, etwa Schmiede Stufe 2 (200 Gold, 60 Holz, 40 Stein) und Stufe 3 (350 Gold, 100 Holz, 80 Stein) mit besserer Ware.</li>
+  </ul>
+</section>

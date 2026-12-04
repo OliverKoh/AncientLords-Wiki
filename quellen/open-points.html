@@ -1,0 +1,55 @@
+titel: 13 – Entscheidungen
+einleitung: Was entschieden ist, wer es entschieden hat, und welche Fragen noch offen sind. Spielregeln ändern sich nur mit Olivers Zustimmung; reine Zahlenwerte werden im Spieltest abgestimmt.
+---
+<section id="grundsaetze">
+  <h2>Grundsätze</h2>
+  <ul>
+    <li>Der Spieler steuert indirekt. Er startet keine Ausbildung und wirbt keine Helden an; Gebäude und Gold sind seine Hebel. Helden wählen ihre Entwicklung selbst.</li>
+    <li>Die Spiellogik entscheidet, die Darstellung zeigt. Schaden erscheint erst beim sichtbaren Treffer.</li>
+    <li>1 Unity-Einheit ist 1 Meter. Zwerg 1,35 m, Mensch 1,8 m, Ghul 1,05 m, Riesenkröte 2,5 m.</li>
+  </ul>
+</section>
+
+<section id="entschieden">
+  <h2>Entschieden</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Datum</th><th scope="col">Entscheidung</th><th scope="col">Von</th></tr></thead>
+    <tbody>
+      <tr><td>24.11.2026</td><td>Keine aktive Ausbildung durch den Spieler; Gebäude begünstigen den Zuwachs.</td><td>Oliver</td></tr>
+      <tr><td>24.11.2026</td><td>Elf Startattribute je 0 bis 6; erster Überbevölkerungsmalus ab dem 31. Helden.</td><td>Oliver</td></tr>
+      <tr><td>24.11.2026</td><td>Bauen braucht aktuelle Sicht; eine Vision darf den letzten Glaubenspunkt nicht verbrauchen.</td><td>Oliver</td></tr>
+      <tr><td>24.11.2026</td><td>Koop: Fällt ein Haupthaus, scheiden beide aus. 2 gegen 2: Das Team verliert gemeinsam. Furcht und Magieherrschaft sind keine eigenen Siegwege.</td><td>Oliver</td></tr>
+      <tr><td>24.11.2026</td><td>Aktionssymbol: einblenden, drei Sekunden stehen, ausblenden; danach nur bei Auswahl sichtbar.</td><td>Oliver</td></tr>
+      <tr><td>04.12.2026</td><td>Neuaufbau des Spielkerns auf eigenem Branch; <code>main</code> bleibt spielbarer Stand.</td><td>Oliver</td></tr>
+      <tr><td>04.12.2026</td><td>Heldenzuzug statt Anwerben: Der Held wählt die Stadt; Hebel sind Gebäude, Betten und ein bezahlter Aushang in der Taverne.</td><td>Oliver</td></tr>
+      <tr><td>04.12.2026</td><td>Helden mit Startwaffe (Krieger Hammer, Jäger Bogen), auch sichtbar. Ghul halb so groß, Riesenkröte und Lich als Zwischengegner.</td><td>Oliver</td></tr>
+      <tr><td>04.12.2026</td><td>Fernkampf nur mit Sichtlinie, Bogenreichweite 12 m.</td><td>Oliver</td></tr>
+      <tr><td>04.12.2026</td><td>Fahrplan in elf Schritten (siehe <a href="changelog.html#fahrplan">Fahrplan</a>), mit frühem Mehrspieler-Test.</td><td>Oliver</td></tr>
+      <tr><td>04.12.2026</td><td>Freigegebene Pakete: AI Navigation, UI Toolkit, MCP for Unity (Editor-Anbindung), Shader Graph (für eigene Effekt-Shader).</td><td>Oliver</td></tr>
+      <tr><td>04.12.2026</td><td>Bauen: voller Preis beim Platzieren, sechs Phasen à 10 s, bis zu drei Arbeiter je Baustelle, 3 m Abstand.</td><td>Claude</td></tr>
+      <tr><td>04.12.2026</td><td>Stadtleben: Tavernenrast 15 Gold, tägliche Abgabe 10 %, Handelsanteil 20 %, Waffenstufen 60/150/300/600 Gold.</td><td>Claude</td></tr>
+      <tr><td>04.12.2026</td><td>Monster sehen nur mit Sichtlinie, jagen 10 s ihren Angreifer, greifen Gebäude in Sicht an; Wildtiere lassen Fliehende nach 12 s ziehen.</td><td>Claude</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Die vollständige Liste mit allen technischen Entscheidungen steht im Spiel-Repository unter <code>Doku/Neuaufbau.md</code>.</p>
+</section>
+
+<section id="offen">
+  <h2>Offene Fragen</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Thema</th><th scope="col">Frage</th><th scope="col">Wann</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Heldenzuzug</th><td>Kann ein Held die Stadt wieder verlassen, wenn sie ihm nicht mehr gefällt? Wird ein Bauer über die Kaserne zum Helden?</td><td>mit Meilenstein 2</td></tr>
+      <tr><th scope="row">Beute</th><td>Wer erhält das Gold bei einer Gruppenleistung? Wie teilen Gruppen Gegenstände?</td><td>mit Beute und Ausrüstung</td></tr>
+      <tr><th scope="row">Attribute</th><td>Wie gewichtet die Klasse den Startwurf? Was passiert mit Aufstiegspunkten, wenn passende Attribute schon bei 10 liegen?</td><td>mit Stufe 5 und Talenten</td></tr>
+      <tr><th scope="row">Überbevölkerung</th><td>Wird der Malus vor oder nach den festen Boni angewendet?</td><td>mit den Attributen</td></tr>
+      <tr><th scope="row">Kampf</th><td>Wann verbraucht ein verfehlter Zauber Mana, wie sinkt Müdigkeit im Kampf, in welchem Zustand kehrt ein wiederbelebter Held zurück?</td><td>mit Magie und Fähigkeiten</td></tr>
+      <tr><th scope="row">Glaube</th><td>Bedeutet Glaube null im Zweierteam das Ausscheiden des Einzelnen oder des Teams?</td><td>mit dem Mehrspieler</td></tr>
+      <tr><th scope="row">Wirtschaft</th><td>Gibt es ein passives Einkommen der Schatzkammer? Verkauft die Akademie fertige Zauber oder das Lernen?</td><td>offen</td></tr>
+      <tr><th scope="row">Handwerk</th><td>Bringt ein Held Zutaten zum Alchemisten oder opfert er sie dem Gott? Wer stellt Tränke und Runen her?</td><td>mit den arkanen Systemen</td></tr>
+      <tr><th scope="row">Fraktionen</th><td>Schreibweise „Namenloser Schrecken“ oder „Namenlose Schrecken“; Biomwirkungen.</td><td>offen</td></tr>
+      <tr><th scope="row">Gegnerdruck</th><td>Wann und bis zu welcher Grenze steigt der Nachschub aus Höhlen im Einzelspiel?</td><td>mit dem Balancing</td></tr>
+      <tr><th scope="row">Grafik</th><td>Wechsel auf die Universal Render Pipeline (URP) für Licht, Schatten und Atmosphäre?</td><td>vor dem Optik-Block, Olivers Freigabe nötig</td></tr>
+    </tbody>
+  </table></div>
+</section>

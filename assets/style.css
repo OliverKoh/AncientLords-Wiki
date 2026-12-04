@@ -126,7 +126,6 @@ ul.clean li::before{content:"✦";position:absolute;left:0;color:#ffcc84}
   .hero-content{padding:34px}
   .grid.cols-3,.grid.cols-2,.metric-list{grid-template-columns:1fr}
 }
-<<<<<<< Updated upstream
 @media (max-width: 600px) {
   .layout, .grid.cols-3, .grid.cols-2, .metric-list {
     grid-template-columns: minmax(0, 1fr);
@@ -161,10 +160,19 @@ ul.clean li::before{content:"✦";position:absolute;left:0;color:#ffcc84}
 }
 
 .detailseite > section {margin: 1.5rem 0;}
-.detailseite table {overflow-wrap: anywhere;}
+.detailseite table {overflow-wrap: break-word;}
+.detailseite thead th {white-space: nowrap;}
 @media (max-width: 600px) {
   .detailseite th, .detailseite td {padding: 6px;}
   .detailseite table {font-size: .9rem;}
 }
-=======
->>>>>>> Stashed changes
+
+/* Bilder aus dem Spiel: quadratisch, vollständig sichtbar */
+figure.card {margin:0}
+img.card-image {display:block;width:100%;height:auto;object-fit:contain;background:var(--panel)}
+img.card-image[src*="/spiel/"] {aspect-ratio:1/1}
+a.card {color:inherit;text-decoration:none;display:block}
+a.card:hover {border-color:rgba(240,178,79,.35)}
+.card.pad {padding:18px}
+pre {background:var(--bg-soft);border:1px solid var(--line);border-radius:12px;padding:14px;overflow:auto}
+.side-note .badge {display:inline-block;margin:4px 0}

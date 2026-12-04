@@ -1,0 +1,56 @@
+titel: 12 – Fahrplan und Stand
+einleitung: Was fertig ist, woran gerade gearbeitet wird und in welcher Reihenfolge es weitergeht.
+---
+<section id="stand">
+  <h2>Wo das Spiel steht</h2>
+  <p>Seit Dezember 2026 wird der Spielkern neu aufgebaut (Branch <code>neuaufbau</code>). Version 0.1.1 auf <code>main</code> hat gezeigt, dass die Spielidee trägt, fühlte sich aber nicht stimmig an: Schaden erschien vor dem sichtbaren Schlag, Kämpfer standen ineinander, Größen passten nicht, Helden wirkten geskriptet und verteidigten die Stadt nicht. Der Neuaufbau trennt Spiellogik und Darstellung sauber und prüft die Logik mit automatischen Tests (siehe <a href="technical.html">Technik</a>).</p>
+  <p>Gespielt wird zurzeit in der Testszene „Neuaufbau-Kampfprobe“. Eine ausgelieferte Spielversion gibt es noch nicht.</p>
+</section>
+
+<section id="meilenstein-1">
+  <h2>Meilenstein 1 · Neuer Kern</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Paket</th><th scope="col">Inhalt</th><th scope="col">Stand</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1.1 Grundgerüst</th><td>Simulation in festen Schritten, Weltzustand, Ereignisse, Zufall mit Startwert</td><td><span class="status fixed">fertig</span></td></tr>
+      <tr><th scope="row">1.2 Einheiten und Kampf</th><td>Einheitentypen als Daten, Körpermaße, Angriffsphasen, Trefferregeln aus dem Regelwerk 0.1</td><td><span class="status fixed">fertig</span></td></tr>
+      <tr><th scope="row">1.3 Darstellung</th><td>Modelle im Maßstab, Animation im Takt der Treffer, Waffen in der Hand, Wegfindung</td><td><span class="status fixed">fertig</span></td></tr>
+      <tr><th scope="row">1.4 Helden-KI</th><td>Persönlichkeit, Handlungen, Stadtverteidigung bei Alarm, Sprechblasen</td><td><span class="status fixed">fertig</span></td></tr>
+      <tr><th scope="row">1.5 Stadt</th><td>Bauen, Stadtleben (Betten, Rast, Steuern, Taverne, Einkauf), Heldenzuzug mit Aushang</td><td><span class="status progress">fast fertig</span> · offen: Taverne als Gruppenbörse</td></tr>
+      <tr><th scope="row">1.6 Gegner</th><td>Monster-KI mit Sichtlinie, Höhlen, Angriffe auf Gebäude, Niederlage</td><td><span class="status progress">in Arbeit</span> · offen: Wachturm, Feindfestung, Gefahr im Zuzug</td></tr>
+      <tr><th scope="row">1.7 Oberfläche</th><td>Kopfzeile und Heldenfenster als Grundfassung</td><td><span class="status planned">geplant</span></td></tr>
+    </tbody>
+  </table></div>
+  <p>91 automatische Prüfungen bestehen (Stand 05.12.2026).</p>
+</section>
+
+<section id="fahrplan">
+  <h2>Fahrplan</h2>
+  <p>Reihenfolge vom 04.12.2026, abgestimmt mit Oliver:</p>
+  <ol>
+    <li><strong>Wiki und Board aufräumen</strong> mit aktuellen Bildern aus dem Spiel. <span class="status progress">in Arbeit</span></li>
+    <li><strong>Meilenstein 1 abschließen:</strong> Rest von 1.6 und die Oberfläche als Grundfassung (1.7).</li>
+    <li><strong>Beute und Ausrüstung:</strong> Loottabellen überarbeiten, Beute am Boden, Kadaver verschwinden nach einer Weile, Waffen und Rüstungen anlegen (sichtbar am Modell), Inventar im Heldenfenster, Weitergabe unter Helden je nach Persönlichkeit.</li>
+    <li><strong>Mehrspieler-Test:</strong> zwei Spieler in derselben Partie, ohne Menüs. Früh, damit sich Fehler in der Architektur nicht durch alle späteren Inhalte ziehen.</li>
+    <li><strong>Optik:</strong> Heldenportrait-Fenster, Baumenü, Kopfzeile, Tag und Nacht mit Sonne, Mond und Schatten (nachts stärkere Untote), Kamera folgt Helden, Effekte mit Partikelsystem (Schläge, Treffer, Feuer, Zauber).</li>
+    <li><strong>Stufe 5:</strong> Klassenquest, Spezialisierung, Talente, ein bis zwei aktive Fähigkeiten je Klasse.</li>
+    <li><strong>Instanzen:</strong> Beuteziele für erfahrene Gruppen, die keine Monster aussenden.</li>
+    <li><strong>Karte:</strong> lebendiger und abwechslungsreicher, ohne sichtbare Ränder.</li>
+    <li><strong>Leveldesign und Story</strong> für die Kampagne.</li>
+    <li><strong>Mehrspieler vollständig:</strong> Menüs, Spielsuche, Koop-Kampagne, PvP 1 gegen 1 und 2 gegen 2.</li>
+    <li><strong>Neuer Editor</strong> mit Änderungsfunktion.</li>
+  </ol>
+</section>
+
+<section id="version-011">
+  <h2>Rückblick: Version 0.1.1</h2>
+  <p>Version 0.1.1 lief auf der Geländeszene „Flusstal“. Aus ihrem Spieltest stammen Regeln, die der Neuaufbau übernimmt oder noch übernehmen wird:</p>
+  <ul>
+    <li>Drei Arbeiter zu Beginn, Gebäudepreise (Taverne 120/30/12, Schmiede 180/42/30), Startvorrat 1.000/260/180 – übernommen.</li>
+    <li>Lebensbalken nur unter 100 % Gesundheit – übernommen.</li>
+    <li>Drei Sichtzustände (schwarz, grau, sichtbar), Bauen nur auf sichtbarem Gelände – geplant mit dem Kriegsnebel.</li>
+    <li>Aktionssymbol mit drei Sekunden Einblendung, Bodenring für den gewählten Helden, Heldenprofil nach Olivers Vorlage – geplant mit der Oberfläche.</li>
+    <li>Schmiedestufen mit Qualitätsfarben, Beute am Boden, die nur der Sammler erhält, Monsterporträt mit Loottabelle – geplant mit Beute und Ausrüstung.</li>
+  </ul>
+  <p>Offene Fehlermeldungen aus 0.1.1 (etwa der weiße Fluss im Flusstal) betreffen den alten Stand und werden im Neuaufbau nicht weiterverfolgt.</p>
+</section>

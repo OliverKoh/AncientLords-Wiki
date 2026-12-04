@@ -1,0 +1,141 @@
+titel: 04 – Helden
+einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stadt, sie wählen ihre Handlungen, und sie sagen dir, warum.
+---
+<section id="klassen">
+  <h2>Heldenklassen <span class="badge fixed">Im Spiel</span></h2>
+  <p>Im aktuellen Stand gibt es zwei Klassen der Tiefenschmiede. Beide starten mit ihrer Grundwaffe.</p>
+  <div class="grid cols-2">
+    <div class="card"><img class="card-image" src="assets/img/spiel/einheit-zwergenkrieger.jpg" alt="Zwergenkrieger"/><div class="card-body"><h3>Zwergenkrieger</h3><p>Nahkämpfer mit Hammer. 100 Lebenspunkte, 40–60 Schaden alle 2,5 s auf 1,2 m Reichweite, Rüstung 2, kann parieren und blocken. Sichtweite 15 m. Angezogen von der <strong>Schmiede</strong>.</p></div></div>
+    <div class="card"><img class="card-image" src="assets/img/spiel/einheit-zwergenjaeger.jpg" alt="Zwergenjäger"/><div class="card-body"><h3>Zwergenjäger</h3><p>Fernkämpfer mit Bogen. 75 Lebenspunkte, 24–36 Schaden alle 1,5 s auf 12 m, nur mit freier Sichtlinie. Sichtweite 20 m. Angezogen von der <strong>Jägerhalle</strong>.</p></div></div>
+  </div>
+  <p><span class="badge open">Geplant</span> Weitere Klassen, für die Modelle schon vorliegen: Barde, Berserker, Hüter, Magier, Paladin, Priester, Schurke und Tüftler.</p>
+</section>
+
+<section id="zuzug">
+  <h2>Heldenzuzug <span class="badge fixed">Im Spiel</span></h2>
+  <p><strong>Nicht du wählst den Helden, der Held wählt die Stadt.</strong> Es gibt kein Anwerben und keine Einladung bestimmter Helden. Abenteurer ziehen durchs Land, sehen sich deine Stadt an und entscheiden selbst, ob sie bleiben. Du beeinflusst die Richtung, nie die einzelne Person.</p>
+  <h3>So läuft es ab</h3>
+  <ol>
+    <li>Sobald dein Haupthaus steht, kommt alle <strong>60 Sekunden</strong> ein Abenteurer vom Kartenrand (der erste nach 30 s). Klasse und Persönlichkeit sind zufällig. Unterwegs kämpft er nicht.</li>
+    <li>Am Haupthaus bewertet er die Stadt und sagt in einer Sprechblase, warum er bleibt oder geht, etwa „Eine Schmiede, genau das Richtige für mich. Ich bleibe!“ oder „Schon 4 Zwergenkrieger hier, mich braucht keiner. Ich ziehe weiter.“</li>
+    <li>Er bleibt, wenn seine Bewertung mindestens <strong>0,5</strong> erreicht <strong>und</strong> ein Bett frei ist. Dann bezieht er ein Bett im Sippenhaus. Sonst läuft er zurück und verschwindet.</li>
+  </ol>
+  <h3>Was ein Abenteurer bewertet</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Gesichtspunkt</th><th scope="col">Wirkung auf die Bewertung</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Grundreiz</th><td>0,3 für jede Stadt mit Haupthaus</td></tr>
+      <tr><th scope="row">Angebot</th><td>+0,2 je Gebäude, das seine Klasse anzieht (höchstens zwei): Schmiede → Krieger, Jägerhalle → Jäger</td></tr>
+      <tr><th scope="row">Bedarf</th><td>+0,15, wenn es seine Klasse noch nicht gibt; −0,06 je Held derselben Klasse. So entsteht ohne Auswahl eine gemischte Truppe.</td></tr>
+      <tr><th scope="row">Wohlstand</th><td>bis +0,1 bei 1.000 Gold in der Stadtkasse</td></tr>
+      <tr><th scope="row">Gefahr</th><td>bei Alarm ±0,2 × (Mut − Umsicht): Mutige reizt die Gefahr, Vorsichtige schreckt sie ab</td></tr>
+      <tr><th scope="row">Geselligkeit</th><td>Taverne +0,15 × Geselligkeit, ohne Taverne ebenso viel Abzug</td></tr>
+      <tr><th scope="row">Aushang</th><td>+0,3 für die gesuchte Klasse</td></tr>
+      <tr><th scope="row">Laune</th><td>zufällig ±0,1</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Deine Hebel</h3>
+  <ul>
+    <li><strong>Gebäude</strong> bestimmen, wen die Stadt anzieht. Eine Schmiede erhöht die Chance auf Krieger, garantiert aber keine.</li>
+    <li><strong>Aushang in der Taverne:</strong> Ein Gesuch wie „Gesucht: Zwergenjäger“ kostet 50 Gold und gilt einen Spieltag (480 s). Es erhöht die Anziehung, holt aber keine bestimmte Person. Ohne fertige Taverne gibt es keinen Aushang.</li>
+    <li><strong>Betten</strong> begrenzen, wie viele Helden in der Stadt leben. Sie bestimmen nicht, welche.</li>
+  </ul>
+  <p class="muted">Ein Held, der geblieben ist, verlässt die Stadt vorerst nicht wieder. Ob er später gehen kann, wenn ihm die Stadt nicht mehr gefällt, ist offen.</p>
+</section>
+
+<section id="persoenlichkeit">
+  <h2>Persönlichkeit <span class="badge fixed">Im Spiel</span></h2>
+  <p>Jeder Held hat sechs Charakterzüge zwischen 0 und 1. Sie werden beim Eintreffen gewürfelt, häufen sich um die Mitte und ändern sich nicht.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Zug</th><th scope="col">Wirkung</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Mut</th><td>kämpft auch verletzt weiter, flieht später, sucht Höhlen auf</td></tr>
+      <tr><th scope="row">Umsicht</th><td>zieht sich bei Verletzung und Übermacht früher zurück</td></tr>
+      <tr><th scope="row">Neugier</th><td>erkundet öfter und weiter</td></tr>
+      <tr><th scope="row">Heimattreue</th><td>bleibt nah an der Stadt, eilt bei Alarm zurück</td></tr>
+      <tr><th scope="row">Geselligkeit</th><td>rastet lieber in der Taverne, mag Städte mit Taverne</td></tr>
+      <tr><th scope="row">Loyalität</th><td>Pflichtgefühl: verteidigt die Stadt bereitwilliger</td></tr>
+    </tbody>
+  </table></div>
+  <p><span class="badge open">Geplant</span> Mit dem Regelwerk werden die Charakterzüge aus den elf Attributen abgeleitet (etwa Mut aus dem Attribut Mut).</p>
+</section>
+
+<section id="handlungen">
+  <h2>Wie ein Held entscheidet <span class="badge fixed">Im Spiel</span></h2>
+  <p>Zweimal pro Sekunde bewertet jeder Held, was er gerade am liebsten täte, und wählt die beste Handlung. Damit er nicht ständig hin- und herspringt, bekommt die laufende Handlung einen kleinen Bonus und muss mindestens zwei Sekunden dauern. <strong>Fliehen</strong> und <strong>Verteidigen</strong> sind dringend und unterbrechen alles sofort.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Handlung</th><th scope="col">Wann</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Kämpfen</th><td>Ein Feind ist in Sicht. Mut steigert, Verletzung und Übermacht senken die Lust. Bleibt beim gewählten Gegner, solange er sichtbar ist. Ohne Feind in Sicht reizt auch eine sichtbare Monsterhöhle, vor allem Mutige.</td></tr>
+      <tr><th scope="row">Fliehen</th><td>Schwer verletzt oder deutlich unterlegen, mit Feinden in der Nähe. Der Held merkt sich den Ort zwei Minuten lang als gefährlich.</td></tr>
+      <tr><th scope="row">Verteidigen</th><td>Alarm in der Stadt. Heimattreue und Loyalität treiben, Verletzung bremst.</td></tr>
+      <tr><th scope="row">Ruhen</th><td>Verletzt oder müde. Rastet zu Hause (mit Bett), in der Taverne oder am Rastplatz. Eine begonnene Rast führt er zu Ende, bis er fast geheilt und ausgeruht ist.</td></tr>
+      <tr><th scope="row">Einkaufen</th><td>Genug Gold für die nächste Waffenstufe und eine Schmiede in der Stadt.</td></tr>
+      <tr><th scope="row">Erkunden</th><td>Neugier treibt ihn zu Orten, an denen er noch nicht war; Heimattreue bremst.</td></tr>
+      <tr><th scope="row">Bummeln</th><td>Nichts anderes ist dringend: Er schlendert durch die Stadt.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Helden <strong>sehen nur, was in Sichtweite liegt und nicht verdeckt ist</strong>: Felsen und Häuser versperren die Sicht. Feinde näher als 4 m bemerken sie immer. Den Stadtalarm hören sie überall.</p>
+  <p>Beim Wechsel sagt ein Held oft etwas, das zu Handlung und Charakter passt, etwa „Für den Clan!“. Für die Fehlersuche führt jeder Held seinen Entscheidungsgrund und die drei nächstbesten Möglichkeiten mit.</p>
+</section>
+
+<section id="rast">
+  <h2>Rast, Müdigkeit und Heilung <span class="badge fixed">Im Spiel</span></h2>
+  <ul>
+    <li>Müdigkeit steigt außerhalb der Rast stetig an; nach etwa fünf Minuten ist ein Held erschöpft. Beim Rasten baut sie sich in rund 30 Sekunden ab.</li>
+    <li>Rast heilt 2 % der Lebenspunkte pro Sekunde (Arbeitswert), in der Taverne doppelt so viel.</li>
+    <li>Wer drinnen rastet (Sippenhaus, Taverne), ist unsichtbar und unangreifbar und bekommt von draußen nur den Alarm mit.</li>
+    <li>Die erste Einkehr des Tages zu Hause kostet die tägliche Abgabe, die erste Tavernenrast des Tages 15 Gold (siehe <a href="resources.html#geldfluss">Wirtschaft</a>).</li>
+  </ul>
+</section>
+
+<section id="attribute">
+  <h2>Attribute und abgeleitete Werte <span class="badge open">Geplant</span></h2>
+  <p>Mit dem Regelwerk bekommt jeder Held elf Attribute: <strong>Stärke, Konstitution, Intuition, Wissen, Mut, Charisma, Agilität, Glaube, Mystik, Fokus und Wut</strong>. Beim Eintritt verteilt er selbst 30 Punkte, jedes Attribut liegt zwischen 0 und 6, Referenzwert 3. Darunter gibt es Abzüge, darüber Boni auf die abgeleiteten Werte. Einen ungünstigen Wurf kannst du nicht ablehnen.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Wert</th><th scope="col">Attribute</th><th scope="col">Wirkung</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Gesundheit</th><td>Konstitution + Stärke</td><td>maximale Lebenspunkte</td></tr>
+      <tr><th scope="row">Lebensregeneration</th><td>Konstitution + Fokus</td><td>Heilung pro Sekunde</td></tr>
+      <tr><th scope="row">Mana</th><td>Wissen + Mystik</td><td>Manavorrat</td></tr>
+      <tr><th scope="row">Mana-Regeneration</th><td>Mystik + Fokus</td><td>Manazuwachs pro Sekunde</td></tr>
+      <tr><th scope="row">Sichtweite</th><td>Intuition + Wissen</td><td>Radius der Wahrnehmung</td></tr>
+      <tr><th scope="row">Loyalität</th><td>Fokus + Glaube</td><td>Bereitschaft, Aufträgen zu folgen und bei der Truppe zu bleiben</td></tr>
+      <tr><th scope="row">Angriffsschaden</th><td>Stärke + Wut</td><td>Schaden mit Nahkampfwaffen</td></tr>
+      <tr><th scope="row">Angriffsgeschwindigkeit</th><td>Agilität + Intuition</td><td>Angriffe pro Sekunde</td></tr>
+      <tr><th scope="row">Trefferchance</th><td>Intuition + Fokus</td><td>normale Nah- und Fernkampfangriffe</td></tr>
+      <tr><th scope="row">Arkantrefferchance</th><td>Mystik + Intuition</td><td>arkane Angriffe</td></tr>
+      <tr><th scope="row">Ausweichen</th><td>Intuition + Agilität</td><td>normalen Treffern entgehen</td></tr>
+      <tr><th scope="row">Arkanwiderstand</th><td>Glaube + Mystik</td><td>arkanen Treffern vollständig entgehen</td></tr>
+      <tr><th scope="row">Magieresistenz</th><td>Glaube + Wut</td><td>arkanen Schaden verringern</td></tr>
+      <tr><th scope="row">Standhaftigkeit</th><td>Wut + Glaube</td><td>Übermacht standhalten</td></tr>
+      <tr><th scope="row">Führung</th><td>Glaube + Charisma</td><td>Gruppen führen, andere beeinflussen</td></tr>
+      <tr><th scope="row">Lernen</th><td>Mystik + Wissen</td><td>Zauber lernen</td></tr>
+      <tr><th scope="row">Lauftempo</th><td>Agilität + Konstitution</td><td>Bewegungsgeschwindigkeit</td></tr>
+    </tbody>
+  </table></div>
+  <p>Zum Grundwert kommen feste Boni und Mali aus Ausrüstung, Zaubern und Tränken. Die Heldenübersicht soll jeden Beitrag einzeln zeigen. Faktoren, Rundung und Obergrenzen legt das Regelwerk fest (<a href="technical.html#regelwerk">Regelwerk 0.1</a>).</p>
+</section>
+
+<section id="aufstieg">
+  <h2>Erfahrung, Stufen und Talente <span class="badge open">Geplant</span></h2>
+  <ul>
+    <li>Erfahrung gibt es für besiegte Monster und gegnerische Helden, erkundete Orte sowie zerstörte Gebäude und Höhlen.</li>
+    <li>Je Stufe verteilt der Held drei Attributpunkte selbst (höchstens 10 je Attribut) und erhält einen Talentpunkt. Höchststufe 20, einstellbar.</li>
+    <li>Pro Klasse drei Talentbäume.</li>
+    <li><strong>Stufe 5:</strong> Eine Klassenquest öffnet die Spezialisierung. Der Held entscheidet selbst, wann er sie angeht.</li>
+    <li>Ein bis zwei aktive Fähigkeiten je Klasse, etwa Ansturm und Schildblock für Krieger, Gruppenstärkung für Hüter, Durchdringender Schuss für Jäger.</li>
+  </ul>
+</section>
+
+<section id="gruppen">
+  <h2>Gruppen und Ausrüstung <span class="badge open">Geplant</span></h2>
+  <p>Helden schließen sich zu Gruppen zusammen; die Taverne wird zur Gruppenbörse. Gruppen ziehen gemeinsam in Instanzen, teilen Beute und geben einander Ausrüstung: verteilen, verschenken oder verkaufen, je nach Persönlichkeit. Siehe <a href="resources.html#beute">Beute und Ausrüstung</a>.</p>
+</section>
+
+<section id="tod">
+  <h2>Tod und Bevölkerung</h2>
+  <p><span class="badge fixed">Im Spiel</span> Fällt ein Held auf null Lebenspunkte, stirbt er an Ort und Stelle. Sein Bett wird frei.</p>
+  <p><span class="badge concept">Konzept</span> Der Gott kann einen Teil seiner Kraft opfern, um einen gefallenen Helden zurückzuholen. In welchem Zustand er zurückkehrt, ist offen.</p>
+  <p><span class="badge open">Geplant</span> Ab dem 31. Helden sinken die Werte aller Helden um 5 %, alle weiteren fünf Helden um weitere 5 % (Überbevölkerung). Die Reihenfolge mit festen Boni ist offen.</p>
+</section>

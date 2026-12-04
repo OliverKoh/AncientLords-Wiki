@@ -1,0 +1,57 @@
+titel: 05 – Kampf
+einleitung: Helden und Monster kämpfen eigenständig. Wann ein Schlag landet und wie viel er anrichtet, regelt ein festes Würfelsystem, das jeder Treffer Schritt für Schritt durchläuft.
+---
+<section id="ablauf">
+  <h2>Ablauf eines Angriffs <span class="badge fixed">Im Spiel</span></h2>
+  <p>Jeder Angriff hat drei Phasen. Die Animation ist so getaktet, dass der Schlag genau dann sichtbar trifft, wenn er im Spiel ausgewertet wird.</p>
+  <ol>
+    <li><strong>Heranlaufen:</strong> Ist das Ziel außer Reichweite, läuft der Angreifer heran. Reichweite wird von Körperkante zu Körperkante gemessen, nicht von Mitte zu Mitte.</li>
+    <li><strong>Ausholen:</strong> In Reichweite dreht er sich zum Ziel und holt aus. Er steht dabei still. Am Ende des Ausholens fällt der Treffer (Nahkampf) oder das Geschoss fliegt los (Fernkampf). Ist das Ziel inzwischen um mehr als einen halben Meter aus der Reichweite gelaufen, geht der Schlag ins Leere.</li>
+    <li><strong>Erholen:</strong> Danach braucht er eine Erholzeit bis zum nächsten Angriff. Ausholzeit plus Erholzeit ergeben das Angriffsintervall; das Ausholen nimmt dabei 40 % ein.</li>
+  </ol>
+  <p>Stirbt das Ziel während des Ausholens oder wechselt der Angreifer sein Ziel, bricht der Angriff ab und kostet keine Erholzeit. Treffen sich zwei Kämpfer im selben Moment tödlich, fallen beide.</p>
+</section>
+
+<section id="treffer">
+  <h2>So wird ein Treffer ausgewürfelt <span class="badge fixed">Im Spiel</span></h2>
+  <p>Grundlage ist das <a href="technical.html#regelwerk">Regelwerk 0.1</a>. Jeder Treffer durchläuft diese Stufen der Reihe nach; scheitert er an einer, entsteht kein Schaden.</p>
+  <ol>
+    <li><strong>Trifft er?</strong> Trefferchance des Angriffs, je Stufe Unterschied ±2 Prozentpunkte (höchstens ±40), mindestens 5 %.</li>
+    <li><strong>Kritisch?</strong> Kritchance des Angriffs, von der Seite +2, von hinten +5 Prozentpunkte, höchstens 75 %. Ein kritischer Treffer richtet den Kritfaktor an Schaden an (meist 1,5-fach) und lässt sich weder ausweichen noch parieren.</li>
+    <li><strong>Ausgewichen?</strong> Ausweichchance des Ziels, von der Seite drei Viertel, von hinten die Hälfte. Gegen Magie zählt stattdessen die Arkanabwehr, unabhängig von der Richtung.</li>
+    <li><strong>Pariert?</strong> Nur im Nahkampf gegen nichtmagische Angriffe und nicht von hinten; von der Seite halb so wirksam.</li>
+    <li><strong>Rüstung:</strong> Körperlicher Schaden wird gemindert: Schaden × 100 / (100 + Rüstung). Rüstung 100 halbiert also den Schaden.</li>
+    <li><strong>Resistenz:</strong> Magischer Schaden (Feuer, Frost, Dunkel und so weiter) wird um die Resistenz des Ziels gemindert, höchstens 75 %.</li>
+    <li><strong>Block:</strong> Mit Schild blockt das Ziel mit seiner Blockchance (von der Seite halb, von hinten gar nicht) und mindert den Schaden um seinen Blockanteil.</li>
+    <li><strong>Rest:</strong> Weitere Minderungen und Schutzschilde, dann wird gerundet und von den Lebenspunkten abgezogen.</li>
+  </ol>
+  <p><strong>Richtung zählt:</strong> Liegt der Angreifer bis 60° vor der Blickrichtung des Ziels, gilt der Angriff als frontal, ab 120° als von hinten, dazwischen als seitlich. Wer umzingelt wird, ist verwundbarer.</p>
+  <p>Über den Köpfen erscheinen Schadenszahlen, kritische Treffer größer; Fehlschläge, Ausweichen und Paraden werden als Text angezeigt. Verletzte Figuren zeigen einen Lebensbalken.</p>
+</section>
+
+<section id="fernkampf">
+  <h2>Fernkampf und Sichtlinie <span class="badge fixed">Im Spiel</span></h2>
+  <p>Fernkämpfer schießen nur mit <strong>freier Sichtlinie</strong>. Gebäude, Höhlen und Felsen versperren sie. Steht etwas im Weg, läuft der Schütze um das Hindernis herum, bis er freies Schussfeld hat. Pfeile fliegen sichtbar und treffen nach ihrer Flugzeit. Die Bogenreichweite beträgt 12 m.</p>
+</section>
+
+<section id="gebaeude">
+  <h2>Kampf gegen Gebäude und Höhlen <span class="badge fixed">Im Spiel</span></h2>
+  <p>Monster greifen Gebäude an, Helden greifen Monsterhöhlen an. Gebäude weichen nicht aus und haben vorerst keine Rüstung; jeder Schlag richtet seinen ausgewürfelten Schaden an. Bei null Lebenspunkten stürzt das Gebäude ein. Fällt das Haupthaus, ist die Partie verloren. Fernkämpfer treffen Gebäude vorerst ohne sichtbares Geschoss.</p>
+</section>
+
+<section id="beute">
+  <h2>Beute <span class="badge fixed">Im Spiel</span></h2>
+  <p>Wer den tödlichen Schlag setzt, bekommt das Beutegold des Monsters (siehe <a href="neutrale-gegner.html#werte">Monsterwerte</a>). Gegenstände als Beute folgen (siehe <a href="resources.html#beute">Beute und Ausrüstung</a>).</p>
+</section>
+
+<section id="ausblick">
+  <h2>Ausblick</h2>
+  <img class="card-image" src="assets/img/combat-bridge.png" alt="Mockup: Brückenkampf gegen einen Skelettgiganten"/>
+  <p class="muted">Zielbild: lesbare Fern-, Magie- und Verteidigungsaktionen mit Effekten.</p>
+  <ul>
+    <li><span class="badge open">Geplant</span> Werte aus den elf Attributen: Trefferchance aus Intuition und Fokus, Ausweichen aus Intuition und Agilität, Schaden aus Stärke und Wut und so weiter (siehe <a href="helden.html#attribute">Attribute</a>).</li>
+    <li><span class="badge open">Geplant</span> Mana für arkane Angriffe; bei völliger Erschöpfung kann ein Held nicht angreifen.</li>
+    <li><span class="badge open">Geplant</span> Aktive Fähigkeiten ab Stufe 5, etwa Ansturm, Schildblock, Durchdringender Schuss.</li>
+    <li><span class="badge concept">Konzept</span> Standhaftigkeit (Wut und Glaube) entscheidet, ob ein Held gegen Übermacht standhält; im Extremfall läuft er über.</li>
+  </ul>
+</section>

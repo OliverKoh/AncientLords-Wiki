@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>05 – Ressourcen · AncientLords Wiki</title>
+<title>03 – Wirtschaft · Ancient Lords Wiki</title>
 <link rel="stylesheet" href="assets/style.css"/>
 </head>
 <body>
@@ -12,74 +12,118 @@
     <div class="brand">
       <div class="brand-mark">AL</div>
       <div>
-        <h1>AncientLords Wiki</h1>
-        <small>Living Design Document</small>
+        <h1>Ancient Lords</h1>
+        <small>Anleitung und Regelwerk</small>
       </div>
     </div>
     <div class="nav-group">
-      <div class="nav-title">Navigation</div>
-      <nav class="nav" aria-label="Kapitelnavigation">
+<div class="nav-title">Anleitung</div>
+<nav class="nav" aria-label="Anleitung">
 <a href="index.html"><span class="num">⌂</span><span>Hauptseite</span></a>
-<a href="gameplay.html"><span class="num">01</span><span>Gesamtüberblick</span></a>
-<a href="vision.html"><span class="num">02</span><span>Vision</span></a>
-<a href="factions.html"><span class="num">03</span><span>Fraktionen</span></a>
-<a href="economy.html"><span class="num">04</span><span>Aufbau</span></a>
-<a class="active" aria-current="page" href="resources.html"><span class="num">05</span><span>Ressourcen</span></a>
-<a href="combat.html"><span class="num">06</span><span>Kampf</span></a>
-<a href="alchemy.html"><span class="num">07</span><span>Alchemie</span></a>
-<a href="magic.html"><span class="num">08</span><span>Zauberkunst</span></a>
-<a href="ranking.html"><span class="num">09</span><span>Rangliste</span></a>
-<a href="technical.html"><span class="num">10</span><span>Technik</span></a>
-<a href="uiux.html"><span class="num">11</span><span>UI / UX</span></a>
-<a href="changelog.html"><span class="num">12</span><span>Entwicklungsstand</span></a>
-<a href="open-points.html"><span class="num">13</span><span>Offene Punkte</span></a>
-<a href="bugs.html"><span class="num">14</span><span>Bekannte Bugs</span></a>
-<a href="helden.html"><span class="num">15</span><span>Helden</span></a>
-<a href="kartenwelt.html"><span class="num">16</span><span>Kartenwelt und Sichtbarkeit</span></a>
-<a href="neutrale-gegner.html"><span class="num">17</span><span>Neutrale Gegner</span></a>
-<a href="flusstal-spieltest.html"><span class="num">18</span><span>Flusstal-Spieltest</span></a>
+<a href="gameplay.html"><span class="num">01</span><span>Spielprinzip</span></a>
+<a href="economy.html"><span class="num">02</span><span>Stadt und Bauen</span></a>
+<a class="active" aria-current="page" href="resources.html"><span class="num">03</span><span>Wirtschaft</span></a>
+<a href="helden.html"><span class="num">04</span><span>Helden</span></a>
+<a href="combat.html"><span class="num">05</span><span>Kampf</span></a>
+<a href="neutrale-gegner.html"><span class="num">06</span><span>Monster und Höhlen</span></a>
+<a href="uiux.html"><span class="num">07</span><span>Bedienung</span></a>
+</nav>
+<div class="nav-title">Welt und Konzepte</div>
+<nav class="nav" aria-label="Welt und Konzepte">
+<a href="factions.html"><span class="num">08</span><span>Fraktionen</span></a>
+<a href="kartenwelt.html"><span class="num">09</span><span>Kartenwelt</span></a>
+<a href="magic.html"><span class="num">10</span><span>Magie, Alchemie, Runen</span></a>
+<a href="multiplayer.html"><span class="num">11</span><span>Spielmodi</span></a>
+</nav>
+<div class="nav-title">Projekt</div>
+<nav class="nav" aria-label="Projekt">
+<a href="changelog.html"><span class="num">12</span><span>Fahrplan und Stand</span></a>
+<a href="open-points.html"><span class="num">13</span><span>Entscheidungen</span></a>
+<a href="technical.html"><span class="num">14</span><span>Technik</span></a>
 </nav>
     </div>
     <div class="side-note">
-      <strong>Dokumentationsprinzip</strong>
-      Festlegungen, Konzepte und offene Punkte werden sichtbar getrennt. Mockups dienen als Zielbild für Stil, UX und Funktionsumfang.
+      <strong>Kennzeichnung</strong>
+      <span class="badge fixed">Im Spiel</span> umgesetzt und prüfbar ·
+      <span class="badge open">Geplant</span> beschlossen, noch nicht gebaut ·
+      <span class="badge concept">Konzept</span> Idee, noch nicht entschieden
     </div>
   </aside>
-  <main class="main ressourcenseite">
-<header class="page-head"><div><h1>05 – Ressourcen</h1><p>Ressourcen bilden den Kern der Wirtschaft von AncientLords. Ohne Vorräte können die Völker weder Gebäude errichten noch Untertanen anheuern. Ob ein Volk seine strategischen Ziele erreichen kann, hängt davon ab, welche Vorräte es zur rechten Zeit bereitstellen kann.</p></div></header>
-<section aria-labelledby="allgemeine-ressourcen">
-  <h2 id="allgemeine-ressourcen">Allgemeine Ressourcen</h2>
-  <div class="ressourcenraster"><article class="card ressourcenkarte">
-  <img src="assets/img/ressource-holz.jpg" alt="Gestapelte Holzstämme" />
-  <div class="card-body"><h3>Holz</h3><p>Ein gefällter Baum liefert Balken für Gerüste, Wände und Dachstühle. Mit seinem Holzvorrat schafft ein Volk Platz für neue Untertanen und Werkstätten.</p></div>
-</article>
-<article class="card ressourcenkarte">
-  <img src="assets/img/ressource-steine.jpg" alt="Behauene Steinquader" />
-  <div class="card-body"><h3>Steine</h3><p>Steine tragen die Fundamente und Mauern einer Siedlung. Wo eine Halle oder eine Befestigung wachsen soll, braucht der nächste Bauabschnitt verlässlich Nachschub aus dem Steinlager.</p></div>
-</article>
-<article class="card ressourcenkarte">
-  <img src="assets/img/ressource-nahrung.jpg" alt="Brot, Getreideähren und Äpfel" />
-  <div class="card-body"><h3>Nahrung</h3><p>Nahrung versorgt die Untertanen, während sie bauen, arbeiten oder in den Kampf ziehen. Wer weitere Untertanen anheuern möchte, muss auch ihre Versorgung einplanen.</p></div>
-</article>
-<article class="card ressourcenkarte">
-  <img src="assets/img/ressource-gold.jpg" alt="Goldmünzen" />
-  <div class="card-body"><h3>Gold</h3><p>Mit Gold kann der Ancient Lord Untertanen anheuern und Vorhaben finanzieren. Jeder ausgegebene Goldbetrag fehlt an anderer Stelle, etwa wenn für den nächsten Ausbau noch Mittel gebraucht werden.</p></div>
-</article></div>
+  <main class="main detailseite">
+<header class="page-head"><div><h1>03 – Wirtschaft</h1><p>Zwei Kassen bestimmen das Spiel: die Vorräte deiner Stadt und das Gold deiner Helden. Was die Helden ausgeben, fließt zum Teil zu dir zurück.</p></div></header>
+<section id="vorraete">
+  <h2>Vorräte der Stadt <span class="badge fixed">Im Spiel</span></h2>
+  <p>Mit den Vorräten bezahlst du Gebäude und Aushänge. Du startest mit:</p>
+  <div class="metric-list">
+    <div class="metric"><strong>1.000</strong><span>Gold</span></div>
+    <div class="metric"><strong>260</strong><span>Holz</span></div>
+    <div class="metric"><strong>180</strong><span>Stein</span></div>
+    <div class="metric"><strong>480 s</strong><span>ein Spieltag</span></div>
+  </div>
+  <p>Gold kommt über Steuern und Handel wieder herein. Holz und Stein gibt es im aktuellen Stand nur als Startvorrat; das Ernten folgt.</p>
 </section>
-<section aria-labelledby="fraktionsmaterial">
-  <h2 id="fraktionsmaterial">Fraktionsspezifische Materialien</h2>
-  <article class="card ressourcenkarte">
-  <img src="assets/img/ressource-metall.jpg" alt="Graue Metallbarren" />
-  <div class="card-body"><h3>Metall</h3><p>Für die Tiefenschmiede und die Goldene Ordnung ist Metall ein eigener Werkstoff. In der Schmiede nimmt es die Form von Werkzeugen, Beschlägen oder Waffen an und ergänzt so die vier allgemeinen Ressourcen.</p></div>
-</article>
+
+<section id="geldfluss">
+  <h2>Wie Gold fließt <span class="badge fixed">Im Spiel</span></h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Quelle</th><th scope="col">Regel</th><th scope="col">An die Stadt</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Beute</th><td>Wer einem Monster den tödlichen Schlag versetzt, erhält dessen Beutegold. Wer eine Höhle zerstört, bekommt 50 Gold.</td><td>–</td></tr>
+      <tr><th scope="row">Tägliche Abgabe</th><td>Kehrt ein Held an einem Spieltag zum ersten Mal in sein Sippenhaus ein, gibt er 10 % seines Goldes ab. Es landet im Steuerkasten des Hauses.</td><td>über den Steuereintreiber</td></tr>
+      <tr><th scope="row">Tavernenrast</th><td>Wer in der Taverne rastet, zahlt einmal am Tag 15 Gold und heilt doppelt so schnell.</td><td>20 % (3 Gold)</td></tr>
+      <tr><th scope="row">Waffenkauf</th><td>Helden kaufen in der Schmiede die nächstbessere Waffe, sobald sie genug Gold haben.</td><td>20 % des Preises</td></tr>
+      <tr><th scope="row">Aushang</th><td>Du bezahlst 50 Gold für ein Gesuch in der Taverne (siehe <a href="helden.html#zuzug">Heldenzuzug</a>).</td><td>kostet die Stadt</td></tr>
+    </tbody>
+  </table></div>
+  <p>Jeder neue Held bringt 50 Gold mit.</p>
 </section>
-<section class="callout" aria-labelledby="alchemie-ressourcen">
-  <h2 id="alchemie-ressourcen">Alchemie-Ressourcen</h2>
-  <p>Für die Erforschung und das Brauen von Tränken benötigen Alchemisten besondere Zutaten. Wie sie diese kombinieren und die Wirkung eines Tranks erproben, beschreibt das Kapitel <a href="alchemy.html">07 – Alchemie</a>.</p>
+
+<section id="steuereintreiber">
+  <h2>Der Steuereintreiber <span class="badge fixed">Im Spiel</span></h2>
+  <figure class="card" style="max-width:240px;float:right;margin:0 0 12px 18px"><img class="card-image" src="assets/img/spiel/einheit-zwergenarbeiter.jpg" alt="Steuereintreiber (vorläufig mit dem Arbeitermodell)"/></figure>
+  <p>Sobald das Haupthaus steht, erscheint davor der Steuereintreiber. Er läuft von Haus zu Haus, leert die Steuerkästen und bringt das Gold zum Haupthaus. Erst dort landet es in der Stadtkasse.</p>
+  <p>Er hat 80 Lebenspunkte und kämpft nicht. Fällt er, ist das Gold verloren, das er gerade trägt, und ein Nachfolger kommt erst nach einem Spieltag. Monster greifen ihn an, sobald sie ihn sehen. Schutz für deinen Steuereintreiber ist also bares Gold wert.</p>
+  <p class="muted">Vorläufig nutzt er das Modell des Arbeiters.</p>
 </section>
-    <section class="card pad" id="schatzkammer-und-heldengold"><h2>Schatzkammer und Heldengold</h2><p>Jeder Spieler startet mit 1.000 Goldmünzen. Die Schatzkammer seines Hauptgebäudes erwirtschaftet während der Partie ein passives Grundeinkommen. Dessen Höhe und Zeitabstand sind noch offen. Auf der Karte gesammelte Ressourcen stehen für Bauvorhaben zur Verfügung.</p><p>Helden können selbst Gold verdienen, wenn sie Monster oder Gegner töten oder Gebäude zerstören. Die Detailvision nennt bei Gebäuden „generische oder neutrale Gebäude“. Ob mit „generische“ gegnerische Gebäude gemeint sind, ist noch zu klären. Auch die Aufteilung der Beute bei gemeinsamen Erfolgen ist offen.</p><h3>Handel im eigenen Volk</h3><ul><li>Die Schmiede verkauft begrenzte Bestände bis zur für ihre Ausbaustufe zugelassenen Warenqualität.</li><li>Beim Alchemisten sind erforschte Tränke erhältlich.</li><li>Zauberakademien verkaufen Zauber.</li></ul><p>Bei jedem solchen Verkauf fließt ein Anteil des Kaufpreises in die Schatzkammer. Preise, Höhe des Anteils und Verwendung des Restbetrags sind noch offen. Wie der Erwerb eines Zaubers mit Forschung und Lernen zusammenhängt, bleibt ebenfalls zu entscheiden.</p></section>
-<section class="card pad" id="schmiede-qualitaet"><h2>Schmiede und Beute</h2><p>Einzigartige und legendäre Gegenstände können nur als Beute gefunden werden. <a href="flusstal-spieltest.html#schmiede">Ausbaustufen, Qualitätsfarben und Preisvorschläge</a></p></section>
-<div class="footer">AncientLords Projekt-Wiki · Erstfassung mit modernem Layout, Bildteasern und Kapitelstruktur · 23.11.2026</div>
+
+<section id="waffen">
+  <h2>Waffen aus der Schmiede <span class="badge fixed">Im Spiel</span></h2>
+  <p>Helden starten mit ihrer Grundwaffe (Krieger: Hammer, Jäger: Bogen). In der Schmiede kaufen sie Stufe für Stufe bessere Waffen. Jede Stufe erhöht den Schaden pro Sekunde um einen festen Wert.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Waffenstufe</th><th scope="col">Preis</th><th scope="col">Zusätzlicher Schaden pro Sekunde</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1</th><td>60 Gold</td><td>+2</td></tr>
+      <tr><th scope="row">2</th><td>150 Gold</td><td>+6</td></tr>
+      <tr><th scope="row">3</th><td>300 Gold</td><td>+14</td></tr>
+      <tr><th scope="row">4</th><td>600 Gold</td><td>+30</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Arbeitswerte. Der Zusatzschaden folgt der freigegebenen Ausrüstungsbalance vom 03.12.2026; die Preise sind neu im Neuaufbau.</p>
+</section>
+
+<section id="beute">
+  <h2>Beute und Ausrüstung <span class="badge open">Geplant</span></h2>
+  <p>Als nächster großer Inhalt kommen echte Gegenstände (siehe <a href="changelog.html#fahrplan">Fahrplan</a>):</p>
+  <ul>
+    <li>Monster hinterlassen Beute nach Loottabellen. Kadaver verschwinden nach einiger Zeit.</li>
+    <li>Gold und Gegenstände bleiben am Boden liegen, bis ein Held sie aufhebt; nur er erhält sie.</li>
+    <li>Helden legen Waffen und Rüstungen an, wenn sie sie tragen können, und führen ein Inventar, das du einsehen kannst.</li>
+    <li>In Gruppen verteilen, verschenken oder verkaufen Helden Ausrüstung untereinander, je nach Persönlichkeit.</li>
+    <li>Qualitätsstufen: <strong>normal</strong> (grau), <strong>selten</strong> (blau), <strong>episch</strong> (lila) aus der Schmiede; <strong>einzigartig</strong> (gold) und <strong>legendär</strong> (rot) nur als Beute.</li>
+  </ul>
+</section>
+
+<section id="weitere-ressourcen">
+  <h2>Weitere Ressourcen <span class="badge concept">Konzept</span></h2>
+  <div class="ressourcenraster">
+    <div class="card ressourcenkarte"><img src="assets/img/ressource-holz.jpg" alt="Holz"/><div class="card-body"><strong>Holz</strong><p>Balken für Gerüste, Wände und Dachstühle. Ernte durch Arbeiter geplant.</p></div></div>
+    <div class="card ressourcenkarte"><img src="assets/img/ressource-steine.jpg" alt="Stein"/><div class="card-body"><strong>Stein</strong><p>Fundamente und Mauern. Ernte durch Arbeiter geplant.</p></div></div>
+    <div class="card ressourcenkarte"><img src="assets/img/ressource-nahrung.jpg" alt="Nahrung"/><div class="card-body"><strong>Nahrung</strong><p>Versorgung der Bewohner. Ob Nahrung eine eigene Ressource wird, ist offen.</p></div></div>
+    <div class="card ressourcenkarte"><img src="assets/img/ressource-metall.jpg" alt="Metall"/><div class="card-body"><strong>Metall</strong><p>Werkstoff der Tiefenschmiede und der Goldenen Ordnung für Waffen und Beschläge.</p></div></div>
+  </div>
+  <p>Außerdem vorgesehen: <strong>Glaube</strong> als göttliche Ressource für Visionen und Magie, seltene <strong>Zutaten</strong> für die Alchemie und ein passives Grundeinkommen der Schatzkammer im Haupthaus.</p>
+</section>
+<p class="footer">Stand 05.12.2026 · Neuaufbau</p>
   </main>
 </div>
 </body>

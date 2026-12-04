@@ -1,0 +1,57 @@
+titel: 07 – Bedienung
+einleitung: Du blickst von außen auf deine Stadt. Du wählst Bauplätze und setzt Anreize; was die Figuren daraus machen, entscheiden sie selbst.
+---
+<section id="steuerung">
+  <h2>Steuerung in der Testszene <span class="badge fixed">Im Spiel</span></h2>
+  <p>Die aktuelle Testszene heißt „Neuaufbau-Kampfprobe“ (im Unity-Editor: Menü <em>Ancient Lords → Neuaufbau → Kampfprobe-Szene erstellen</em>, dann Play).</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Eingabe</th><th scope="col">Wirkung</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Rechte Maustaste ziehen</th><td>Kamera drehen und neigen</td></tr>
+      <tr><th scope="row">Mausrad</th><td>Zoomen</td></tr>
+      <tr><th scope="row">W A S D</th><td>Kamera verschieben</td></tr>
+      <tr><th scope="row">B</th><td>Nächstes Gebäude zum Bauen wählen</td></tr>
+      <tr><th scope="row">Linksklick</th><td>Gewähltes Gebäude setzen (wenn der Platz frei ist)</td></tr>
+      <tr><th scope="row">Q / E</th><td>Bauvorschau drehen</td></tr>
+      <tr><th scope="row">Rechtsklick oder Esc</th><td>Bauen abbrechen</td></tr>
+      <tr><th scope="row">F1, F2</th><td>Aushang in der Taverne: Zwergenkrieger bzw. Zwergenjäger gesucht (50 Gold)</td></tr>
+      <tr><th scope="row">Leertaste</th><td>Pause</td></tr>
+      <tr><th scope="row">1 – 4</th><td>Spieltempo</td></tr>
+      <tr><th scope="row">R</th><td>Szene neu starten</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="anzeigen">
+  <h2>Anzeigen <span class="badge fixed">Im Spiel</span></h2>
+  <ul>
+    <li><strong>Infokasten oben links:</strong> Vorräte, Tempo und Alarm; Helden mit und ohne Bett, Heldengold, Steuereintreiber; nächster Abenteurer, Aushang und die letzte Zuzugsentscheidung; Bauauswahl mit Preis und Platzprüfung.</li>
+    <li><strong>Stadtgebiet:</strong> blauer Ring am Boden, bei Alarm rot. Der Rastplatz ist als Fläche markiert.</li>
+    <li><strong>Lebensbalken</strong> über verletzten Figuren und beschädigten Gebäuden; über Baustellen der Baufortschritt.</li>
+    <li><strong>Schadenszahlen</strong> über Getroffenen, magischer Schaden farbig.</li>
+    <li><strong>Sprechblasen:</strong> Helden sagen, was sie vorhaben, und Abenteurer, warum sie bleiben oder gehen.</li>
+  </ul>
+  <p class="muted">Der Infokasten ist eine Entwicklungsanzeige. Die gestaltete Oberfläche ersetzt ihn.</p>
+</section>
+
+<section id="zielbild">
+  <h2>Zielbild der Oberfläche <span class="badge open">Geplant</span></h2>
+  <img class="card-image" src="assets/img/village-build.png" alt="Mockup: Dorfansicht mit Baumenü"/>
+  <ul>
+    <li><strong>Kopfzeile</strong> mit Vorräten, Tag und Uhrzeit, Alarm.</li>
+    <li><strong>Baumenü</strong> am unteren Rand mit Bild und Preis je Gebäude, einklappbar, Kategorien Profan, Militär, Arkan, Alchemie, Reichtum. Bauschatten weiß für geeignet, rot für ungeeignet.</li>
+    <li><strong>Heldenportrait-Fenster</strong> beim Anklicken: Werte mit Herkunft jedes Bonus, Persönlichkeit, aktuelle Handlung mit Grund, Inventar und Ausrüstung. Ein Bodenring markiert den gewählten Helden.</li>
+    <li><strong>Monsterportrait</strong> mit Lebenspunkten und möglicher Beute.</li>
+    <li><strong>Aktionssymbol</strong> über dem Kopf: Bei einem Wechsel blendet es ein, bleibt drei Sekunden und blendet aus; danach nur noch am gewählten Helden sichtbar.</li>
+    <li><strong>Fachfenster</strong> (Alchemie, Runen, Magie) zeichnen den Hintergrund weich, statt ihn zu überladen.</li>
+    <li>Materialmix aus Stein, Holz, Bronze und Glutlicht; Lichtakzente heben die nächste mögliche Handlung hervor.</li>
+  </ul>
+  <h3>Kamera und Atmosphäre <span class="badge open">Geplant</span></h3>
+  <ul>
+    <li>Kamera, die einem Helden folgen kann, und Zoom vom Kartenüberblick bis auf Augenhöhe.</li>
+    <li>Tag und Nacht mit Sonne, Mond und Schattenwurf.</li>
+    <li>Effekte mit Partikelsystem: Schwerthiebe, Treffer, Feuer, Zauber, Feueratem.</li>
+    <li>Keine erkennbaren Kartenränder: Das Gefühl, mitten in einer Welt zu sein (siehe <a href="kartenwelt.html">Kartenwelt</a>).</li>
+  </ul>
+  <p>Die Oberfläche ist für Deutsch und Englisch vorgesehen, mit Deutsch als Standard.</p>
+</section>

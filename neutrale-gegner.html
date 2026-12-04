@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Neutrale Gegner · AncientLords Wiki</title>
+<title>06 – Monster und Höhlen · Ancient Lords Wiki</title>
 <link rel="stylesheet" href="assets/style.css"/>
 </head>
 <body>
@@ -12,56 +12,130 @@
     <div class="brand">
       <div class="brand-mark">AL</div>
       <div>
-        <h1>AncientLords Wiki</h1>
-        <small>Living Design Document</small>
+        <h1>Ancient Lords</h1>
+        <small>Anleitung und Regelwerk</small>
       </div>
     </div>
     <div class="nav-group">
-      <div class="nav-title">Navigation</div>
-      <nav class="nav" aria-label="Kapitelnavigation">
+<div class="nav-title">Anleitung</div>
+<nav class="nav" aria-label="Anleitung">
 <a href="index.html"><span class="num">⌂</span><span>Hauptseite</span></a>
-<a href="gameplay.html"><span class="num">01</span><span>Gesamtüberblick</span></a>
-<a href="vision.html"><span class="num">02</span><span>Vision</span></a>
-<a href="factions.html"><span class="num">03</span><span>Fraktionen</span></a>
-<a href="economy.html"><span class="num">04</span><span>Aufbau</span></a>
-<a href="resources.html"><span class="num">05</span><span>Ressourcen</span></a>
-<a href="combat.html"><span class="num">06</span><span>Kampf</span></a>
-<a href="alchemy.html"><span class="num">07</span><span>Alchemie</span></a>
-<a href="magic.html"><span class="num">08</span><span>Zauberkunst</span></a>
-<a href="ranking.html"><span class="num">09</span><span>Rangliste</span></a>
-<a href="technical.html"><span class="num">10</span><span>Technik</span></a>
-<a href="uiux.html"><span class="num">11</span><span>UI / UX</span></a>
-<a href="changelog.html"><span class="num">12</span><span>Entwicklungsstand</span></a>
-<a href="open-points.html"><span class="num">13</span><span>Offene Punkte</span></a>
-<a href="bugs.html"><span class="num">14</span><span>Bekannte Bugs</span></a>
-<a href="helden.html"><span class="num">15</span><span>Helden</span></a>
-<a href="kartenwelt.html"><span class="num">16</span><span>Kartenwelt und Sichtbarkeit</span></a>
-<a class="active" aria-current="page" href="neutrale-gegner.html"><span class="num">17</span><span>Neutrale Gegner</span></a>
-<a href="flusstal-spieltest.html"><span class="num">18</span><span>Flusstal-Spieltest</span></a>
+<a href="gameplay.html"><span class="num">01</span><span>Spielprinzip</span></a>
+<a href="economy.html"><span class="num">02</span><span>Stadt und Bauen</span></a>
+<a href="resources.html"><span class="num">03</span><span>Wirtschaft</span></a>
+<a href="helden.html"><span class="num">04</span><span>Helden</span></a>
+<a href="combat.html"><span class="num">05</span><span>Kampf</span></a>
+<a class="active" aria-current="page" href="neutrale-gegner.html"><span class="num">06</span><span>Monster und Höhlen</span></a>
+<a href="uiux.html"><span class="num">07</span><span>Bedienung</span></a>
+</nav>
+<div class="nav-title">Welt und Konzepte</div>
+<nav class="nav" aria-label="Welt und Konzepte">
+<a href="factions.html"><span class="num">08</span><span>Fraktionen</span></a>
+<a href="kartenwelt.html"><span class="num">09</span><span>Kartenwelt</span></a>
+<a href="magic.html"><span class="num">10</span><span>Magie, Alchemie, Runen</span></a>
+<a href="multiplayer.html"><span class="num">11</span><span>Spielmodi</span></a>
+</nav>
+<div class="nav-title">Projekt</div>
+<nav class="nav" aria-label="Projekt">
+<a href="changelog.html"><span class="num">12</span><span>Fahrplan und Stand</span></a>
+<a href="open-points.html"><span class="num">13</span><span>Entscheidungen</span></a>
+<a href="technical.html"><span class="num">14</span><span>Technik</span></a>
 </nav>
     </div>
     <div class="side-note">
-      <strong>Dokumentationsprinzip</strong>
-      Festlegungen, Konzepte und offene Punkte werden sichtbar getrennt. Mockups dienen als Zielbild für Stil, UX und Funktionsumfang.
+      <strong>Kennzeichnung</strong>
+      <span class="badge fixed">Im Spiel</span> umgesetzt und prüfbar ·
+      <span class="badge open">Geplant</span> beschlossen, noch nicht gebaut ·
+      <span class="badge concept">Konzept</span> Idee, noch nicht entschieden
     </div>
   </aside>
   <main class="main detailseite">
-<header class="page-head"><div><h1>17 – Neutrale Gegner</h1><p>Auf dem Weg zur nächsten Ruine kann ein Held auf ein Wolfsrudel treffen, vor einer Höhle auf einen Troll. Wo und wann ein Gegner auftaucht, hat eine nachvollziehbare Ursache in der Spielwelt.</p></div></header>
-<section aria-labelledby="herkunft"><h2 id="herkunft">Wo Gegner ins Spiel kommen</h2>
-<p>Neutrale Gegner betreten die Karte über ihren Rand oder stammen aus einem Nest oder einer Höhle. Für diese Quellen sind unterschiedliche Zeiten vorgesehen. Einige bringen in regelmäßigen Abständen Gegner hervor, andere werden nur nachts oder während eines bestimmten Ereignisses aktiv. Welche Quellen und Kreaturen zu welcher Zeit zusammengehören, ist eine offene Designentscheidung.</p></section>
-<section aria-labelledby="gegnerklassen"><h2 id="gegnerklassen">Fünf Schwierigkeitsklassen</h2>
-<p>Die Stufen ordnen Begegnungen von leichter bis schwerer. Die folgenden Kreaturen sind Vorschläge aus der Detailvision. Welche davon zuerst im Spiel auftreten und woran wir die Schwierigkeit einer Begegnung messen, ist noch offen.</p>
-<table><thead><tr><th scope="col">Stufe</th><th scope="col">Vorgeschlagene Gegner</th></tr></thead><tbody>
-<tr><th scope="row">1</th><td>Spinne, Wolf, Goblin, Fledermaus, Skelett</td></tr>
-<tr><th scope="row">2</th><td>Ork, Slime, Löwe, Bär, Zombie</td></tr>
-<tr><th scope="row">3</th><td>Vampir, Werwolf, Medusa, Troll</td></tr>
-<tr><th scope="row">4</th><td>Ungetüm, Mantikor, Geist, Todessucher</td></tr>
-<tr><th scope="row">5</th><td>Drache, Dämon, Riese</td></tr>
-</tbody></table></section>
-<section aria-labelledby="solodruck"><h2 id="solodruck">Steigender Gegnerdruck im Singleplayer</h2><p>Je länger eine Solopartie dauert, desto stärker wird der Nachschub aus Nestern und Höhlen. Die Detailvision lässt zwei Möglichkeiten offen. Eine Quelle kann mehr Gegner auf einmal hervorbringen oder die Zeit bis zur nächsten Gruppe verkürzen. Beginn, Verlauf und Obergrenze dieser Steigerung sind noch zu bestimmen.</p></section>
-<p><a class="btn" href="combat.html">Zurück zum Kampf</a></p>
-<section class="card pad" id="monsterbeute"><h2>Porträt und Beute</h2><p>Verwundete Monster zeigen einen Lebensbalken. Die Porträtansicht liest die tatsächlich verwendete Loottabelle der ausgewählten Monsterart. <a href="flusstal-spieltest.html#monsterprofil">Monsterporträt und mögliche Funde</a></p></section>
-<p class="footer">Spielkonzept · Detailvision · 24.11.2026</p></main>
+<header class="page-head"><div><h1>06 – Monster und Höhlen</h1><p>Monster hausen in Höhlen, streifen durch ihr Revier und greifen an, was sie sehen – Helden, Arbeiter, den Steuereintreiber und deine Gebäude.</p></div></header>
+<section id="verhalten">
+  <h2>Wie Monster handeln <span class="badge fixed">Im Spiel</span></h2>
+  <p>Jedes Monster entscheidet mehrmals pro Sekunde nach dieser Reihenfolge:</p>
+  <ol>
+    <li><strong>Rache:</strong> Wer es angegriffen hat, wird zehn Sekunden lang vorrangig verfolgt, auch wenn ein anderer Feind näher steht.</li>
+    <li><strong>Feind in Sicht:</strong> Sonst greift es den nächsten Feind an, den es sieht: Helden, Arbeiter, Steuereintreiber oder durchreisende Abenteurer.</li>
+    <li><strong>Gebäude in Sicht:</strong> Sieht es keinen Feind, aber ein Gebäude deiner Stadt, greift es das Gebäude an.</li>
+    <li><strong>Marsch zur Stadt:</strong> Angriffswellen ziehen zum Haupthaus und nehmen unterwegs mit, was ihnen begegnet.</li>
+    <li><strong>Streifen:</strong> Ohne Ziel streift es im Umkreis von 18 m um sein Revier und verweilt immer wieder.</li>
+  </ol>
+  <p>Monster sehen wie Helden nur, was in ihrer Sichtweite liegt und nicht von Felsen, Häusern oder Höhlen verdeckt ist. Was näher als 4 m herankommt, bemerken sie immer.</p>
+  <p><strong>Wildtiere</strong> (Braunbär, Wolf, Krokodil, Riesenkröte) verfolgen einen fliehenden Helden höchstens zwölf Sekunden. Dann lassen sie ab und kehren für acht Sekunden in ihr Revier zurück.</p>
+</section>
+
+<section id="hoehlen">
+  <h2>Monsterhöhlen <span class="badge fixed">Im Spiel</span></h2>
+  <ul>
+    <li>Jede Höhle bringt alle <strong>30 Sekunden</strong> einen Bewohner an ihrem Ausgang hervor, bis die Höchstzahl lebt. Angesparte Wellen gibt es nicht.</li>
+    <li>Die Bewohner streifen um den Höhlenausgang.</li>
+    <li>Wird eine Höhle angegriffen, stürmen sofort bis zu <strong>vier</strong> weitere Bewohner heraus (bis zur Höchstzahl), und alle Bewohner gehen auf den Angreifer los.</li>
+    <li>Eine Höhle hat <strong>350 Lebenspunkte</strong>. Wer sie zerstört, erhält <strong>50 Gold</strong>. Danach kommt nichts mehr nach.</li>
+    <li>Helden greifen Höhlen an, die sie sehen, wenn kein Feind in der Nähe ist. Mutige tun das eher als Vorsichtige.</li>
+  </ul>
+  <div class="grid cols-3">
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-wolfshoehle.jpg" alt="Wolfshöhle"/><div class="card-body"><strong>Wolfshöhle</strong><p class="muted">bis zu 4 Wölfe</p></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-baerenhoehle.jpg" alt="Bärenhöhle"/><div class="card-body"><strong>Bärenhöhle</strong><p class="muted">bis zu 2 Braunbären</p></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-gruft.jpg" alt="Gruft"/><div class="card-body"><strong>Gruft</strong><p class="muted">bis zu 4 Skelette</p></div></figure>
+  </div>
+  <p class="muted">Werte aus Version 0.1.1; die Bärenhöhle mit nur zwei Bären ist ein Arbeitswert.</p>
+</section>
+
+<section id="werte">
+  <h2>Die Monster <span class="badge fixed">Im Spiel</span></h2>
+  <p>Alle Monster sehen 22 m weit. Schaden gilt je Angriff, das Intervall ist die Zeit zwischen zwei Angriffen.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Monster</th><th scope="col">Stufe</th><th scope="col">LP</th><th scope="col">Angriff</th><th scope="col">Schaden</th><th scope="col">Intervall</th><th scope="col">Reichweite</th><th scope="col">Tempo</th><th scope="col">Beute</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Wolf</th><td>1</td><td>90</td><td>Biss</td><td>5–9</td><td>1,8 s</td><td>0,9 m</td><td>4,5 m/s</td><td>10 Gold</td></tr>
+      <tr><th scope="row">Worg</th><td>1</td><td>90</td><td>Biss</td><td>5–9</td><td>1,8 s</td><td>1,0 m</td><td>4,5 m/s</td><td>10 Gold</td></tr>
+      <tr><th scope="row">Skelett</th><td>1</td><td>90</td><td>Hieb</td><td>5–9</td><td>1,8 s</td><td>1,1 m</td><td>3,3 m/s</td><td>10 Gold</td></tr>
+      <tr><th scope="row">Ghul</th><td>1</td><td>90</td><td>Klauen</td><td>5–9</td><td>1,8 s</td><td>1,0 m</td><td>3,3 m/s</td><td>10 Gold</td></tr>
+      <tr><th scope="row">Krokodil</th><td>1</td><td>90</td><td>Biss</td><td>5–9</td><td>1,8 s</td><td>1,2 m</td><td>2,5 m/s</td><td>10 Gold</td></tr>
+      <tr><th scope="row">Braunbär</th><td>1</td><td>130</td><td>Prankenhieb</td><td>9–15</td><td>1,8 s</td><td>1,3 m</td><td>3,3 m/s</td><td>25 Gold</td></tr>
+      <tr><th scope="row">Riesenkröte</th><td>3</td><td>600</td><td>Zunge</td><td>15–25</td><td>2,2 s</td><td>1,8 m</td><td>2,5 m/s</td><td>100 Gold</td></tr>
+      <tr><th scope="row">Lich</th><td>3</td><td>600</td><td>Schattenblitz (Magie)</td><td>35–50</td><td>2,5 s</td><td>15 m</td><td>3,3 m/s</td><td>100 Gold</td></tr>
+    </tbody>
+  </table></div>
+  <p>Riesenkröte und Lich sind <strong>Zwischengegner</strong>: Die Kröte hält viel aus, der Lich ist genauso zäh, richtet aber mit seiner Dunkelmagie aus der Ferne schweren Schaden an.</p>
+  <div class="grid cols-3">
+    <figure class="card"><img class="card-image" src="assets/img/spiel/einheit-wolf.jpg" alt="Wolf"/><div class="card-body"><strong>Wolf</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/einheit-worg.jpg" alt="Worg"/><div class="card-body"><strong>Worg</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/einheit-skelett.jpg" alt="Skelett"/><div class="card-body"><strong>Skelett</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/einheit-ghul.jpg" alt="Ghul"/><div class="card-body"><strong>Ghul</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/einheit-krokodil.jpg" alt="Krokodil"/><div class="card-body"><strong>Krokodil</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/einheit-braunbaer.jpg" alt="Braunbär"/><div class="card-body"><strong>Braunbär</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/einheit-kroete.jpg" alt="Riesenkröte"/><div class="card-body"><strong>Riesenkröte</strong></div></figure>
+    <figure class="card"><img class="card-image" src="assets/img/spiel/einheit-lich.jpg" alt="Lich"/><div class="card-body"><strong>Lich</strong></div></figure>
+  </div>
+</section>
+
+<section id="ausblick">
+  <h2>Ausblick</h2>
+  <ul>
+    <li><span class="badge open">Geplant</span> <strong>Feindfestung und Feldzüge:</strong> Eine ferne Festung schickt in festen Abständen Angriffe auf die Stadt (aus 0.1.1).</li>
+    <li><span class="badge open">Geplant</span> <strong>Gefahr der Umgebung:</strong> Höhlen in der Nähe der Stadt fließen in den <a href="helden.html#zuzug">Heldenzuzug</a> ein; Mutige reizt das, Vorsichtige schreckt es ab.</li>
+    <li><span class="badge open">Geplant</span> <strong>Beute:</strong> Loottabellen je Monsterart; ein Monsterporträt zeigt die mögliche Beute.</li>
+    <li><span class="badge open">Geplant</span> <strong>Nacht:</strong> Nachts kommen mehr Untote oder sie sind stärker.</li>
+    <li><span class="badge open">Geplant</span> <strong>Instanzen:</strong> Anders als Höhlen schicken sie keine Monster aus, sondern sind lohnende Ziele für erfahrene Gruppen.</li>
+    <li><span class="badge concept">Konzept</span> <strong>Steigender Druck</strong> im Einzelspiel: Höhlen bringen mit der Zeit mehr oder schneller Bewohner hervor; ein Nest kündigt einen starken Ausfall vorher an.</li>
+  </ul>
+  <h3>Schwierigkeitsklassen <span class="badge concept">Konzept</span></h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Klasse</th><th scope="col">Vorgeschlagene Gegner</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1</th><td>Spinne, Wolf, Goblin, Fledermaus, Skelett</td></tr>
+      <tr><th scope="row">2</th><td>Ork, Schleim, Löwe, Bär, Zombie</td></tr>
+      <tr><th scope="row">3</th><td>Vampir, Werwolf, Medusa, Troll</td></tr>
+      <tr><th scope="row">4</th><td>Ungetüm, Mantikor, Geist, Todessucher</td></tr>
+      <tr><th scope="row">5</th><td>Drache, Dämon, Riese</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Für weitere Höhlen liegen schon Modelle vor: Goblinlager und -versteck, Orklager und -festung, Schleimhöhle, Zombiegruft sowie Skelett-, Todesritter- und Vampirfestung.</p>
+</section>
+<p class="footer">Stand 05.12.2026 · Neuaufbau</p>
+  </main>
 </div>
 </body>
 </html>

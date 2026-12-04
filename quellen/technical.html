@@ -1,0 +1,67 @@
+titel: 14 – Technik
+einleitung: Ancient Lords ist ein 3D-Strategiespiel für Windows-PCs, gebaut mit Unity. Die Spiellogik läuft getrennt von der Darstellung und wird automatisch geprüft.
+---
+<section id="werkzeuge">
+  <h2>Werkzeuge</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Bereich</th><th scope="col">Technik</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Engine</th><td>Unity 6, Editor 6000.5.8f1, Built-in-Renderpipeline</td></tr>
+      <tr><th scope="row">Sprache</th><td>C# (Sprachstand 9), deutsche Namen und Kommentare, Methoden in lowerCamelCase</td></tr>
+      <tr><th scope="row">Pakete</th><td>AI Navigation (Wegfindung), UI Toolkit (Oberfläche), Cinemachine, MCP for Unity (Editor-Anbindung für Claude); freigegeben: Shader Graph</td></tr>
+      <tr><th scope="row">Mehrspieler</th><td>Photon Fusion 2 (SDK im Projekt, noch nicht angebunden)</td></tr>
+      <tr><th scope="row">Plattform</th><td>Windows-PC, 64 Bit, Maus und Tastatur, schräge RTS-Draufsicht</td></tr>
+      <tr><th scope="row">Projektarbeit</th><td>Git und GitHub, Aufgaben auf GitHub Projects, dieses Wiki als HTML-Seiten</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="architektur">
+  <h2>Architektur des Neuaufbaus</h2>
+  <pre><code>Spiel/Assets/
+  Kern/          Spiellogik in reinem C#, ohne Unity
+    Simulation/    20 Schritte pro Sekunde, Weltzustand, Ereignisse, Zufall mit Startwert
+    Einheiten/     Typen, Körpermaße, Bewegung
+    Kampf/         Angriffsphasen, Trefferregeln, Geschosse, Sichtlinie
+    KI/            Helden-KI, Monster-KI, Höhlen
+    Stadt/         Gebäude, Bauen, Stadtleben, Heldenzuzug
+  Daten/         Einheiten- und Gebäudetypen als ScriptableObjects
+  Darstellung/   Modelle, Animation, Lebensbalken, Kampftext, Werkzeuge der Testszene
+  Editor/        Werkzeuge: Datenübernahme, Testszene, Wiki-Bilder
+Pruefungen/Kern/ automatische Prüfungen des Kerns (laufen ohne Unity)</code></pre>
+  <ul>
+    <li><strong>Der Kern entscheidet, die Darstellung zeigt.</strong> Der Kern kennt keine Unity-Objekte. Die Darstellung liest seinen Zustand und reagiert auf Ereignisse wie „Angriff beginnt“ oder „Treffer“.</li>
+    <li><strong>Deterministisch:</strong> Feste Schritte und ein Zufallsgenerator mit Startwert (PCG32) liefern bei gleichen Eingaben dieselbe Partie. Das ist die Grundlage für den Mehrspieler.</li>
+    <li><strong>Bewegung:</strong> Der Kern bewegt alle Figuren selbst; das NavMesh liefert nur Wege, begehbare Punkte und Sichtlinien.</li>
+    <li><strong>Daten statt Code:</strong> Neue Einheiten und Gebäude entstehen als Datensätze im Editor.</li>
+  </ul>
+</section>
+
+<section id="pruefung">
+  <h2>Prüfung</h2>
+  <p>Die Spiellogik hat 91 automatische Prüfungen (Stand 05.12.2026). Sie laufen ohne Unity mit dem .NET-8-SDK:</p>
+  <pre><code>dotnet run --project Pruefungen/Kern</code></pre>
+  <p>Alles Sichtbare prüft Claude über die Editor-Anbindung im laufenden Spiel und mit Bildern; die fachliche Abnahme macht Oliver.</p>
+</section>
+
+<section id="regelwerk">
+  <h2>Regelwerk 0.1</h2>
+  <p>Die Kampf- und Heldenregeln beruhen auf dem Regelwerk 0.1:</p>
+  <ul>
+    <li><a href="assets/regelwerk/Ancient_Lords_Regelwerk_Teil_I_v0.1.pdf">Regelwerk Teil I</a></li>
+    <li><a href="assets/regelwerk/Ancient_Lords_Regelwerk_Teil_II_v0.1.pdf">Regelwerk Teil II</a></li>
+    <li><a href="assets/regelwerk/Ancient_Lords_Regelwerk_Teil_III_v0.1.pdf">Regelwerk Teil III</a></li>
+    <li><a href="assets/regelwerk/Ancient_Lords_Talentkatalog_v0.1.json">Talentkatalog 0.1</a> (JSON)</li>
+    <li><a href="assets/regelwerk/Umsetzung.md">Umsetzungsnotizen</a> aus Version 0.1.1</li>
+    <li><a href="assets/quellen/Loottabellen-Original.txt">Loottabellen (Original)</a> als Grundlage für die Überarbeitung</li>
+  </ul>
+</section>
+
+<section id="wiki-pflege">
+  <h2>Pflege dieses Wikis</h2>
+  <ul>
+    <li>Die Seiteninhalte liegen in <code>quellen/</code>. Navigation und Rahmen erzeugt <code>python3 werkzeuge/baue.py</code>; das Skript prüft auch alle internen Links und Bilder.</li>
+    <li>Bilder von Einheiten und Gebäuden erzeugt der Unity-Editor über <em>Ancient Lords → Neuaufbau → Wiki-Bilder rendern</em> (Ausgabe in <code>Spiel/Temp/WikiBilder</code>). Sie liegen im Wiki unter <code>assets/img/spiel/</code>.</li>
+    <li>Jeder Abschnitt trägt eine Kennzeichnung: Im Spiel, Geplant oder Konzept.</li>
+  </ul>
+</section>
