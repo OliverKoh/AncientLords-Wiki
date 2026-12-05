@@ -18,7 +18,7 @@ einleitung: Zwei Kassen bestimmen das Spiel: die Vorräte deiner Stadt und das G
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Quelle</th><th scope="col">Regel</th><th scope="col">An die Stadt</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Beute</th><td>Wer einem Monster den tödlichen Schlag versetzt, erhält dessen Beutegold. Wer eine Höhle zerstört, bekommt 50 Gold.</td><td>–</td></tr>
+      <tr><th scope="row">Beute</th><td>Das Beutegold eines Monsters bleibt am Boden liegen, bis ein Held es aufhebt (siehe <a href="#beute">Beute</a>). Wer eine Höhle zerstört, bekommt 50 Gold.</td><td>–</td></tr>
       <tr><th scope="row">Tägliche Abgabe</th><td>Kehrt ein Held an einem Spieltag zum ersten Mal in sein Sippenhaus ein, gibt er 10 % seines Goldes ab. Es landet im Steuerkasten des Hauses.</td><td>über den Steuereintreiber</td></tr>
       <tr><th scope="row">Tavernenrast</th><td>Wer in der Taverne rastet, zahlt einmal am Tag 15 Gold und heilt doppelt so schnell.</td><td>20 % (3 Gold)</td></tr>
       <tr><th scope="row">Waffenkauf</th><td>Helden kaufen in der Schmiede die nächstbessere Waffe, sobald sie genug Gold haben.</td><td>20 % des Preises</td></tr>
@@ -52,13 +52,28 @@ einleitung: Zwei Kassen bestimmen das Spiel: die Vorräte deiner Stadt und das G
 </section>
 
 <section id="beute">
-  <h2>Beute und Ausrüstung <span class="badge open">Geplant</span></h2>
-  <p>Als nächster großer Inhalt kommen echte Gegenstände (siehe <a href="changelog.html#fahrplan">Fahrplan</a>):</p>
+  <h2>Beute und Ausrüstung <span class="badge fixed">Im Spiel</span></h2>
+  <p class="muted">Stand 05.12.2026: Regeln umgesetzt und automatisch geprüft, im Editor noch nicht angesehen.</p>
   <ul>
-    <li>Monster hinterlassen Beute nach Loottabellen. Kadaver verschwinden nach einiger Zeit.</li>
-    <li>Gold und Gegenstände bleiben am Boden liegen, bis ein Held sie aufhebt; nur er erhält sie.</li>
-    <li>Helden legen Waffen und Rüstungen an, wenn sie sie tragen können, und führen ein Inventar, das du einsehen kannst.</li>
-    <li>In Gruppen verteilen, verschenken oder verkaufen Helden Ausrüstung untereinander, je nach Persönlichkeit.</li>
+    <li><strong>Fallen lassen:</strong> Ein getötetes Monster hinterlässt sein Beutegold und würfelt auf die Loottabelle seiner Art (Werte aus 0.1.1): meist nichts, oft ein Trank, seltener eine Waffe, ein Rüstungsteil, ein Schild oder Schmuck. Monsterarten ohne eigene Tabelle nutzen die allgemeine Tabelle ihrer Stufe.</li>
+    <li><strong>Am Boden:</strong> Beute bleibt liegen, bis ein Held sie aufhebt; nur er erhält sie. Wer den tödlichen Schlag gesetzt hat, hat 20 Sekunden lang Vorrecht. Ein farbiger Ring zeigt die Qualität, Waffen und Schilde liegen als Modell da.</li>
+    <li><strong>Aufheben:</strong> Helden sammeln Beute in Sicht ein, wenn kein Feind näher als 10 m steht. Je wertvoller, desto verlockender; Verletzte und Müde sind weniger erpicht.</li>
+    <li><strong>Ausrüsten:</strong> Ist ein Fund besser als das Getragene und darf die Klasse ihn tragen, legt der Held ihn sofort an; das Alte kommt in den Rucksack (10 Plätze). Fundwaffen sieht man in der Hand.</li>
+    <li><strong>Kadaver</strong> toter Monster verschwinden nach 30 Sekunden. Gefallene Helden bleiben liegen.</li>
+  </ul>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Was</th><th scope="col">Regel</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Waffe</th><td>zählt wie eine Schmiedestufe: normal = Grundwaffe, selten = Stufe 1, episch = 2, einzigartig = 3, legendär = 4. Kauft der Held danach eine bessere Waffe, kommt die Fundwaffe in den Rucksack.</td></tr>
+      <tr><th scope="row">Rüstung</th><td>sechs Plätze (Kopf, Schultern, Brust, Hände, Beine, Füße). Schutz je Teil: Material (Stoff 1, Leder 2, Kette 3, Platte 4) plus Qualität (0, 1, 3, 7, 15).</td></tr>
+      <tr><th scope="row">Schild</th><td>+5 % Block, je Qualitätsstufe 2,5 Punkte mehr. Nicht mit Zweihandwaffen.</td></tr>
+      <tr><th scope="row">Zwergenkrieger</th><td>Schwert, Axt, Hammer, Dolch und Zweihänder; Leder, Kette, Platte; Schild</td></tr>
+      <tr><th scope="row">Zwergenjäger</th><td>Bogen und Armbrust; Stoff, Leder, Kette</td></tr>
+      <tr><th scope="row">Heiltrank</th><td>unter 40 % Leben trinkt der Held ihn und heilt 40 %; danach 8 Sekunden Pause</td></tr>
+    </tbody>
+  </table></div>
+  <p>Arbeitswerte. Noch ohne Wirkung: Schmuck, die übrigen Tränke und die Besonderheiten einzigartiger Gegenstände. <span class="badge open">Geplant</span> In Gruppen verteilen, verschenken oder verkaufen Helden Ausrüstung untereinander, je nach Persönlichkeit.</p>
+  <ul>
     <li>Qualitätsstufen: <strong>normal</strong> (grau), <strong>selten</strong> (blau), <strong>episch</strong> (lila) aus der Schmiede; <strong>einzigartig</strong> (gold) und <strong>legendär</strong> (rot) nur als Beute.</li>
   </ul>
 </section>
