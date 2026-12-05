@@ -53,5 +53,6 @@ einleitung: Bis zu vier Spieler sollen gegeneinander oder miteinander antreten. 
 
 <section id="technik">
   <h2>Technik</h2>
-  <p>Vorgesehen ist Photon Fusion 2; das SDK liegt im Projekt. Bevor Menüs und Spielsuche entstehen, soll ein früher Test zeigen, dass zwei Spieler dieselbe Partie teilen können (siehe <a href="changelog.html#fahrplan">Fahrplan</a>). Die Teamfolge bei Glaubensverlust ist offen.</p>
+  <p>Photon Fusion 2 verbindet die Rechner (kostenloser Plan bis 100 gleichzeitige Spieler). Das Verfahren heißt Lockstep: Jeder Rechner rechnet die ganze Partie selbst, über das Netz gehen nur die Befehle der Spieler (Bauen, Aushang) und die Freigabe der Takte. Der Host legt fest, in welchem Takt ein Befehl wirkt, und gibt Takte erst frei, wenn alle Befehle bis dahin verteilt sind. Alle fünf Sekunden vergleichen die Rechner einen Fingerabdruck der Welt; weicht er ab, meldet das Spiel „asynchron“. <span class="badge open">In Arbeit</span></p>
+  <p>Erster Test ohne Menüs (siehe <a href="changelog.html#fahrplan">Fahrplan</a>): In der Testszene startet F9 als Host, F10 tritt bei. Die Teamfolge bei Glaubensverlust ist offen.</p>
 </section>
