@@ -35,20 +35,33 @@ einleitung: Du blickst von außen auf deine Stadt. Du wählst Bauplätze und set
 </section>
 
 <section id="heldenfenster">
-  <h2>Heldenfenster <span class="badge fixed">Im Spiel</span></h2>
+  <h2>Heldenauswahl und Heldenfenster <span class="badge fixed">Im Spiel</span></h2>
   <div class="grid cols-2">
-    <figure><img class="card-image" src="assets/img/spiel/heldenfenster-uebersicht.jpg" alt="Heldenfenster im Spiel, Übersicht: Büste des Zwergenkriegers Kargun Silberbart, Beiname der Pflichtbewusste, Balken für Leben, Mana und Ausdauer, fünf Fähigkeitsplätze"/><figcaption>Übersicht</figcaption></figure>
-    <figure><img class="card-image" src="assets/img/spiel/heldenfenster-persoenlichkeit.jpg" alt="Heldenfenster im Spiel, Unterseite Persönlichkeit: sechs Charakterzüge als Balken mit Prozentwerten"/><figcaption>Persönlichkeit</figcaption></figure>
+    <figure><img class="card-image" src="assets/img/spiel/kurzportrait.jpg" alt="Kurzportrait über dem Kopf des Zwergenjägers Drok Pfeilhagel: runde Büste, Name, Beiname der Gesellige, Stufe 1, Balken für Leben, Mana und Ausdauer"/><figcaption>Kurzportrait</figcaption></figure>
+    <figure><img class="card-image" src="assets/img/spiel/heldenfenster-uebersicht.jpg" alt="Großes Heldenfenster des Zwergenkriegers Balgrim Hammerzorn: Büste über dem Rahmen, Name in Gold, Balken, fünf Fähigkeitsplätze"/><figcaption>Heldenfenster</figcaption></figure>
   </div>
   <ul>
-    <li><strong>Öffnen:</strong> Held anklicken (nicht während ein Gebäude zum Bauen gewählt ist). Ein goldener Ring am Boden markiert ihn. <kbd>Esc</kbd>, ein Klick ins Leere oder das rote Kreuz schließen das Fenster; stirbt der Held, schließt es sich von selbst.</li>
-    <li><strong>Büste:</strong> das echte 3D-Modell des Helden mit seiner Ausrüstung, kein festes Bild.</li>
-    <li><strong>Name und Beiname:</strong> siehe <a href="helden.html#namen">Namen</a>.</li>
-    <li><strong>Übersicht:</strong> Leben, Mana (Zwergenkrieger und -jäger haben keines), Ausdauer (sinkt mit der Müdigkeit), fünf Fähigkeitsplätze (frei ab Stufe 5), aktuelle Handlung mit Grund, Gold, Waffe und Zuhause.</li>
-    <li><strong>Persönlichkeit:</strong> die sechs Charakterzüge.</li>
-    <li><strong>Werte:</strong> Stufe, Angriff, Treffer- und Kritchance, Abwehr, Tempo, Sichtweite und welche Handlungen der Held gerade noch erwägt.</li>
+    <li><strong>Klick auf einen Helden</strong> wählt ihn: Ein goldener Ring markiert ihn, über seinem Kopf erscheint das <strong>Kurzportrait</strong> mit Büste, Name, Beiname, Stufe und den Balken für Leben, Mana und Ausdauer.</li>
+    <li><strong>Doppelklick</strong> auf den Helden oder <strong>Klick aufs Kurzportrait</strong> öffnet das große <strong>Heldenfenster</strong> oben rechts: Büste über dem Rahmen, Name in Gold, Beiname, drei Reiter (Übersicht, Persönlichkeit, Ausrüstung und Werte), Fähigkeitsplätze ab Stufe 5.</li>
+    <li><kbd>Esc</kbd> schließt erst das Fenster, dann die Auswahl; ein Klick ins Leere hebt beides auf. Stirbt der Held, schließt sich alles.</li>
+    <li><strong>Namen:</strong> siehe <a href="helden.html#namen">Namen</a>.</li>
   </ul>
-  <p>Noch offen: gebogene Verlaufsschrift für den Namen, Inventar und Ausrüstung (mit Beute, Schritt 3 des Fahrplans), Herkunft jedes Bonus.</p>
+</section>
+
+<section id="kampfzahlen">
+  <h2>Kampfzahlen und Lebensbalken <span class="badge fixed">Im Spiel</span></h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Was</th><th scope="col">Darstellung</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Schaden deiner Leute</th><td>cremeweiß (körperlich) oder violett (Magie)</td></tr>
+      <tr><th scope="row">Kritischer Treffer</th><td>1,6-mal so groß, mit „!“ und kurzem Hüpfer</td></tr>
+      <tr><th scope="row">Schaden an deinen Leuten</th><td>rot mit „−“ über Held, Arbeiter oder Gebäude</td></tr>
+      <tr><th scope="row">Abwehr</th><td>grau und klein: Verfehlt, Ausgewichen, Pariert, Geblockt, Widerstanden</td></tr>
+      <tr><th scope="row">Heilung</th><td>grün mit „+“</td></tr>
+      <tr><th scope="row">Beute</th><td>„+12 Gold“ in Gold, Fundstücke im Namen ihrer Qualitätsfarbe</td></tr>
+    </tbody>
+  </table></div>
+  <p>Die Zahlen steigen wie Seifenblasen auf: Sie poppen kurz auf, wackeln leicht seitlich und blenden nach gut einer Sekunde aus. <strong>Lebensbalken</strong> über Einheiten erscheinen nur, wenn sie verletzt sind und in den letzten sechs Sekunden gekämpft haben; Gebäude zeigen ihren Balken, solange sie beschädigt sind oder gebaut werden. Mana und Ausdauer stehen nur im Kurzportrait und im Heldenfenster.</p>
 </section>
 
 <section id="zielbild">
@@ -71,8 +84,9 @@ einleitung: Du blickst von außen auf deine Stadt. Du wählst Bauplätze und set
     </div>
   </div>
   <ul>
-    <li><strong>Kopfzeile</strong> <span class="badge fixed">Im Spiel</span> oben mittig im Stil des Heldenfensters: Gold, Holz und Stein links; in der Mitte ein Medaillon mit Sonne oder Mond, darunter Tag und Uhrzeit (ein Spieltag beginnt um 6 Uhr); rechts Helden und Betten, das Alarmhorn (pulsiert bei Alarm) und die Sanduhr mit dem Spieltempo (Klick: Pause). Stand 05.12.2026, im Editor geprüft.</li>
-    <li><strong>Baumenü</strong> <span class="badge fixed">Im Spiel</span> unten mittig: je Gebäude eine kleine Karte im Stil des Heldenfensters mit Bild, Namen und Preis. Was du dir nicht leisten kannst, ist blass und hat einen roten Preis. Klick wählt, ein zweiter Klick hebt die Wahl auf; Taste B schaltet weiter durch. Stand 05.12.2026, im Editor geprüft. <span class="badge open">Geplant</span> einklappbar, Kategorien Profan, Militär, Arkan, Alchemie, Reichtum; Bauschatten weiß für geeignet, rot für ungeeignet.</li>
+    <li><strong>Statusleiste</strong> <span class="badge fixed">Im Spiel</span> unten rechts neben dem Baumenü (ersetzt die frühere Kopfzeile): Tageskuppel, in der Sonne oder Mond über den Himmel wandern, darunter die Uhr; Helden und Betten, Gold, Holz, Stein, Nahrung („–“, solange offen ist, ob sie Ressource wird), Spieltempo (Sanduhr: Pause, Doppelpfeil: schneller). Darunter die Knöpfe Helden (schaltet durch deine Helden und öffnet das Fenster), Gruppen, Ziele, Alchemie und Zauber (folgen später). Bei Alarm glüht der Helm rot.</li>
+    <li><img class="card-image" src="assets/img/spiel/untere-leiste.jpg" alt="Untere Leiste im Spiel: links das Baumenü mit Sippenhaus, Taverne und Clanhalle und den Reitern, rechts die Statusleiste mit Tageskuppel, 10:00 Uhr, Helden 5/8, Gold, Holz, Stein, Nahrung und Tempo"/></li>
+    <li><strong>Baumenü</strong> <span class="badge fixed">Im Spiel</span> unten links: fünf Gebäude je Seite mit Bild, Namen und Preis, Pfeile zum Blättern, Reiter Profan, Militär, Arkan, Alchemie und Reichtum. Zu teure Gebäude sind blass, ihr Preis steht in Rot. Klick wählt, ein zweiter Klick hebt die Wahl auf; das Hammer-Schild klappt das Menü ein. Welcher Reiter ein Gebäude führt, steht am Gebäudetyp und lässt sich ändern. <span class="badge open">Geplant</span> Bauschatten weiß für geeignet, rot für ungeeignet.</li>
     <li><strong>Heldenportrait-Fenster</strong>: Grundfassung im Spiel (siehe <a href="#heldenfenster">oben</a>); geplant sind Inventar, Ausrüstung und die Herkunft jedes Bonus.</li>
     <li><strong>Monsterportrait</strong> mit Lebenspunkten und möglicher Beute.</li>
     <li><strong>Aktionssymbol</strong> über dem Kopf: Bei einem Wechsel blendet es ein, bleibt drei Sekunden und blendet aus; danach nur noch am gewählten Helden sichtbar.</li>
