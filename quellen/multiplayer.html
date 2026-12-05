@@ -53,6 +53,6 @@ einleitung: Bis zu vier Spieler sollen gegeneinander oder miteinander antreten. 
 
 <section id="technik">
   <h2>Technik</h2>
-  <p>Photon Fusion 2 verbindet die Rechner (kostenloser Plan bis 100 gleichzeitige Spieler). Das Verfahren heißt Lockstep: Jeder Rechner rechnet die ganze Partie selbst, über das Netz gehen nur die Befehle der Spieler (Bauen, Aushang) und die Freigabe der Takte. Der Host legt fest, in welchem Takt ein Befehl wirkt, und gibt Takte erst frei, wenn alle Befehle bis dahin verteilt sind. Alle fünf Sekunden vergleichen die Rechner einen Fingerabdruck der Welt; weicht er ab, meldet das Spiel „asynchron“. <span class="badge open">In Arbeit</span></p>
+  <p>Photon Fusion 2 verbindet die Rechner (kostenloser Plan bis 100 gleichzeitige Spieler). Der Host rechnet die Partie, die anderen zeigen sie nur: Nach jedem Takt schickt der Host, was sich geändert hat (Positionen, Leben, Gebäude, Helden mit Ausrüstung) und was geschehen ist (Angriffe, Treffer, Gedanken). Wer neu beitritt, bekommt den vollen Stand. Die Mitspieler schicken ihre Befehle (Bauen, Aushang) an den Host. So kann niemand den Kriegsnebel aufdecken, Spieler können später beitreten, und die Spielevermittlung bleibt einfach. Ganz schummelsicher für die Rangliste wird es mit einem eigenen Server statt eines Spieler-Hosts. <span class="badge open">In Arbeit</span></p>
   <p>Erster Test ohne Menüs (siehe <a href="changelog.html#fahrplan">Fahrplan</a>): In der Testszene startet F9 als Host, F10 tritt bei. Die Teamfolge bei Glaubensverlust ist offen.</p>
 </section>
