@@ -37,6 +37,11 @@ Pruefungen/Kern/ automatische Prüfungen des Kerns (laufen ohne Unity)</code></p
   </ul>
 </section>
 
+<section id="spielstand">
+  <h2>Speichern und Laden <span class="badge fixed">Im Spiel</span></h2>
+  <p>Im Einzelspiel speichert <strong>F5</strong> den Stand, <strong>F8</strong> lädt den letzten Schnellspeicher. Jeder Speichervorgang legt zusätzlich eine Kopie mit Datum und Uhrzeit an; im Editor liegen die Stände unter <code>Spiel/Spielstaende</code>, im fertigen Spiel im Benutzerordner. Gespeichert wird der vollständige Zustand der Partie (alle Einheiten, Gebäude, Beute, Gruppen, Zeit und Zufall); eine automatische Prüfung stellt sicher, dass ein geladenes Spiel Takt für Takt genauso weiterläuft wie das Original. Nicht gespeichert wird bisher, was du im Nebel schon erkundet hast. Im Koop speichert später der Host.</p>
+</section>
+
 <section id="pruefung">
   <h2>Prüfung</h2>
   <p>Die Spiellogik hat 94 automatische Prüfungen (Stand 05.12.2026). Sie laufen ohne Unity mit dem .NET-8-SDK:</p>
