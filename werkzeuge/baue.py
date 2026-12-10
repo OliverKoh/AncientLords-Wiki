@@ -33,11 +33,12 @@ NAVIGATION = [
         ("kartenwelt.html", "09", "Kartenwelt"),
         ("magic.html", "10", "Magie, Alchemie, Runen"),
         ("multiplayer.html", "11", "Spielmodi"),
+        ("kampagne.html", "12", "Kampagne Totenglocke"),
     ]),
     ("Projekt", [
-        ("changelog.html", "12", "Fahrplan und Stand"),
-        ("open-points.html", "13", "Entscheidungen"),
-        ("technical.html", "14", "Technik"),
+        ("changelog.html", "13", "Fahrplan und Stand"),
+        ("open-points.html", "14", "Entscheidungen"),
+        ("technical.html", "15", "Technik"),
     ]),
 ]
 
