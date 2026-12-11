@@ -53,24 +53,42 @@
   <main class="main detailseite">
 <header class="page-head"><div><h1>07 – Bedienung</h1><p>Du blickst von außen auf deine Stadt. Du wählst Bauplätze und setzt Anreize; was die Figuren daraus machen, entscheiden sie selbst.</p></div></header>
 <section id="steuerung">
-  <h2>Steuerung in der Testszene <span class="badge fixed">Im Spiel</span></h2>
-  <p>Die aktuelle Testszene heißt „Neuaufbau-Kampfprobe“ (im Unity-Editor: Menü <em>Ancient Lords → Neuaufbau → Kampfprobe-Szene erstellen</em>, dann Play).</p>
+  <h2>Steuerung und Tastenkürzel <span class="badge fixed">Im Spiel</span></h2>
+  <p>Die aktuelle Testszene heißt „Neuaufbau-Kampfprobe“ (im Unity-Editor: Menü <em>Ancient Lords → Neuaufbau → Kampfprobe-Szene erstellen</em>, dann Play). Dieselbe Übersicht steht im Spiel im Esc-Menü unter <strong>Tastenkürzel</strong> (seit 11.12.2026). Solange das Esc-Menü offen ist, sind die Tastenkürzel gesperrt.</p>
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Eingabe</th><th scope="col">Wirkung</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Rechte Maustaste ziehen</th><td>Kamera drehen und neigen</td></tr>
+      <tr><th scope="rowgroup" colspan="2">Kamera</th></tr>
+      <tr><th scope="row">Rechte Maustaste ziehen</th><td>Kamera schwenken</td></tr>
+      <tr><th scope="row">Alt + ziehen</th><td>Kamera drehen</td></tr>
       <tr><th scope="row">Mausrad</th><td>Zoomen</td></tr>
-      <tr><th scope="row">W A S D</th><td>Kamera verschieben</td></tr>
-      <tr><th scope="row">B</th><td>Nächstes Gebäude zum Bauen wählen</td></tr>
-      <tr><th scope="row">Linksklick</th><td>Gewähltes Gebäude setzen (wenn der Platz frei ist)</td></tr>
+      <tr><th scope="row">W A S D</th><td>Kamera bewegen</td></tr>
+      <tr><th scope="row">F</th><td>Gewähltem Helden folgen</td></tr>
+      <tr><th scope="rowgroup" colspan="2">Bauen</th></tr>
+      <tr><th scope="row">B</th><td>Bauen / nächstes Gebäude wählen</td></tr>
+      <tr><th scope="row">Linksklick</th><td>Gebäude setzen, wenn der Platz frei ist</td></tr>
       <tr><th scope="row">Q / E</th><td>Bauvorschau drehen</td></tr>
       <tr><th scope="row">Rechtsklick oder Esc</th><td>Bauen abbrechen</td></tr>
-      <tr><th scope="row">F1, F2</th><td>Aushang in der Taverne: Zwergenkrieger bzw. Zwergenjäger gesucht (50 Gold)</td></tr>
+      <tr><th scope="rowgroup" colspan="2">Helden</th></tr>
+      <tr><th scope="row">Klick / Doppelklick</th><td>Held wählen / Heldenfenster öffnen</td></tr>
+      <tr><th scope="row">H</th><td>Heldenliste</td></tr>
+      <tr><th scope="row">V</th><td>Visionen und Ziele</td></tr>
+      <tr><th scope="rowgroup" colspan="2">Spiel</th></tr>
+      <tr><th scope="row">Esc</th><td>Fenster und Auswahl schließen, sonst Esc-Menü</td></tr>
       <tr><th scope="row">Leertaste</th><td>Pause</td></tr>
-      <tr><th scope="row">1 – 4</th><td>Spieltempo</td></tr>
-      <tr><th scope="row">R</th><td>Szene neu starten</td></tr>
+      <tr><th scope="row">1 – 4</th><td>Spieltempo (Kampfprobe)</td></tr>
+      <tr><th scope="row">F5 / F8</th><td>Schnellspeichern / Schnellladen</td></tr>
+      <tr><th scope="row">N</th><td>Kriegsnebel an/aus</td></tr>
+      <tr><th scope="row">R</th><td>Szene neu starten (Kampfprobe)</td></tr>
+      <tr><th scope="rowgroup" colspan="2">Entwicklung</th></tr>
+      <tr><th scope="row">F7</th><td>FPS-Zähler: klein → ausführlich → aus</td></tr>
+      <tr><th scope="row">Umschalt + F7</th><td>Vergleichslauf (2 Minuten, Ergebnis als CSV)</td></tr>
+      <tr><th scope="row">F12</th><td>Testwerte</td></tr>
+      <tr><th scope="row">F1 – F6</th><td>Aushänge in der Taverne (Klassengesuche)</td></tr>
+      <tr><th scope="row">F9 / F10 / F11</th><td>Netzspiel: Gastgeber / Beitreten / Beenden</td></tr>
     </tbody>
   </table></div>
+  <p class="muted">Offen: <kbd>F5</kbd> löst derzeit Schnellspeichern und Aushang 5 zugleich aus, und die Aushänge reagieren auch bei offenem Esc-Menü. Nur 6 der 9 Klassen haben eine Aushang-Taste.</p>
 </section>
 
 <section id="anzeigen">
@@ -81,6 +99,8 @@
     <li><strong>Lebensbalken</strong> über verletzten Figuren und beschädigten Gebäuden; über Baustellen der Baufortschritt.</li>
     <li><strong>Schadenszahlen</strong> über Getroffenen, magischer Schaden farbig.</li>
     <li><strong>Sprechblasen:</strong> Helden sagen, was sie vorhaben, und Abenteurer, warum sie bleiben oder gehen.</li>
+    <li><strong>FPS-Zähler oben rechts</strong> (seit 11.12.2026): Bilder je Sekunde der letzten zwei Sekunden und das langsamste Bild in Millisekunden; grün ab 50, gelb ab 30, sonst rot. <kbd>F7</kbd> schaltet auf die ausführliche Leistungsanzeige und weiter auf aus; die Wahl bleibt gespeichert.</li>
+    <li><strong>Fenstermodus:</strong> Spielt man im Fenster, rücken Baumenü und Statusleiste 20 px höher, damit die Windows-Taskleiste die Reiter nicht verdeckt (11.12.2026).</li>
   </ul>
   <p class="muted">Der Infokasten ist eine Entwicklungsanzeige. Die gestaltete Oberfläche ersetzt ihn.</p>
 </section>
@@ -116,7 +136,8 @@
 <section id="menue">
   <h2>Esc-Menü, Spiel laden und speichern <span class="badge fixed">Im Spiel</span></h2>
   <ul>
-    <li><kbd>Esc</kbd> öffnet das Menü nach Olivers PSD, wenn nichts anderes offen ist (sonst schließt Esc erst Fenster und Auswahl). Im Einzelspiel steht die Partie, solange es offen ist. Knöpfe: Weiter, Spiel laden, Spiel speichern, Optionen und Zurück zum Hauptmenü (beide noch gesperrt), Spiel verlassen.</li>
+    <li><kbd>Esc</kbd> öffnet das Menü nach Olivers PSD, wenn nichts anderes offen ist (sonst schließt Esc erst Fenster und Auswahl). Im Einzelspiel steht die Partie, solange es offen ist. Knöpfe: Weiter, Spiel laden, Spiel speichern, Tastenkürzel, Optionen und Zurück zum Hauptmenü (beide noch gesperrt), Spiel verlassen.</li>
+    <li><strong>Tastenkürzel</strong> zeigt alle Tasten in zwei Spalten, geordnet nach Kamera, Bauen, Helden, Spiel und Entwicklung (siehe <a href="#steuerung">Steuerung</a>). Der Knopf trägt vorerst das Bild des Optionen-Knopfs.</li>
     <li><strong>Spiel speichern</strong> zeigt die vorhandenen Stände und ein Namensfeld; ein Klick auf einen Stand übernimmt seinen Namen zum Überschreiben. Beim Öffnen des Menüs wird ein Bild der Szene aufgenommen und als Vorschau neben den Stand gelegt.</li>
     <li><strong>Spiel laden</strong> listet alle Stände mit Vorschau, Name, Datum und Spielzeit, neueste zuerst; Mausrad blättert, Doppelklick lädt. <kbd>F5</kbd>/<kbd>F8</kbd> bleiben Schnellspeichern und -laden.</li>
   </ul>

@@ -65,6 +65,17 @@
       <tr><th scope="row">Projektarbeit</th><td>Git und GitHub, Aufgaben auf GitHub Projects, dieses Wiki als HTML-Seiten</td></tr>
     </tbody>
   </table></div>
+  <h3 id="prefabs">Wo die Prefabs liegen (seit 11.12.2026)</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Ordner</th><th scope="col">Inhalt</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><code>Assets/Prefabs/Helden</code></th><td>Die neun Meshy-Helden (<code>PRE_Zwergenkrieger</code> … <code>PRE_Zwergenberserker</code>) und der Zwergenarbeiter. Die alten Heldenmodelle liegen in <code>Assets/_Archiv/Prefabs_alt</code>.</td></tr>
+      <tr><th scope="row"><code>Assets/Prefabs/Monster</code></th><td>Alle Monster in einem Ordner, auch die Untoten der Totenglocke</td></tr>
+      <tr><th scope="row"><code>Assets/Prefabs/Waffen</code></th><td>Die Spielwaffen (Gattung_Qualität)</td></tr>
+      <tr><th scope="row"><code>Assets/Prefabs/Waffen/Meshy</code></th><td>Die Meshy-Waffen der Helden und 23 neue Waffen und Gegenstände in echter Größe (Barbarenaxt, Dolch, Dreizack, Eisstab, Handäxte, Knochenaxt, Knochenschild, Krummschwert, Kurzschwert, Langschwert, Laterne, Muschelschild, Rabenbogen, Riesenhammer, Rundschild, Schlagring, Speer, Standarte, Totenstab, Trank, Wappenschild, Arkanes Zauberbuch)</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Waffen in die Hand geben:</strong> Held oder Monster als Prefab in eine Szene ziehen, Waffen-Prefabs aus <code>Assets/Prefabs/Waffen</code> als direkte Kinder darunterlegen und an der Hand ausrichten, dann <em>Ancient Lords → Neuaufbau → Grundausrüstung aus Szene übernehmen</em>. Das Werkzeug rechnet jede Waffe auf die nächste Hand um und trägt sie beim Einheitentyp ein; je Hand zählt ein Teil. Es braucht humanoide Modelle (alle Helden und die Untoten der Totenglocke).</p>
 </section>
 
 <section id="architektur">
