@@ -122,15 +122,16 @@
 
 <section id="totenglocke">
   <h2>Untote der Totenglocke <span class="badge fixed">Im Spiel</span> (10.12.2026)</h2>
-  <p>Neue Modelle von Oliver für die Kampagne <a href="kampagne.html">„Die Totenglocke“</a>. Sie sind als Einheitentypen mit Modell, Animator und Beute angelegt und in der Animationsprobe zu sehen, erscheinen aber noch in keiner Höhle und keiner Mission. Alle Werte sind Arbeitswerte.</p>
+  <p>Neue Modelle von Oliver (10.12.2026) für die Kampagne <a href="kampagne.html">„Die Totenglocke“</a>. Sie sind als Einheitentypen mit Modell, Animator und Beute angelegt und in der Animationsprobe zu sehen, erscheinen aber noch in keiner Höhle und keiner Mission. Alle Werte sind Arbeitswerte.</p>
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Monster</th><th scope="col">Stufe</th><th scope="col">LP</th><th scope="col">Angriff</th><th scope="col">Schaden</th><th scope="col">Intervall</th><th scope="col">Reichweite</th><th scope="col">Tempo</th><th scope="col">Beute</th></tr></thead>
     <tbody>
       <tr><th scope="row">Skelett-Bogenschütze</th><td>1</td><td>70</td><td>Knochenpfeil</td><td>8–12</td><td>2,0 s</td><td>14 m</td><td>3,2 m/s</td><td>14 Gold</td></tr>
-      <tr><th scope="row">Zombiekrieger</th><td>2</td><td>240</td><td>Fausthieb</td><td>12–18</td><td>3,0 s</td><td>1,3 m</td><td>2,6 m/s</td><td>25 Gold</td></tr>
+      <tr><th scope="row">Ghulbrut</th><td>1</td><td>45</td><td>Klauen (1 m groß, nur als Gefolge des Erzlichs)</td><td>3–5</td><td>1,25 s</td><td>0,9 m</td><td>3,6 m/s</td><td>–</td></tr>
       <tr><th scope="row">Skelett-Assassine</th><td>2</td><td>120</td><td>Dolchstoß (15 % Krit, 10 % Ausweichen)</td><td>12–18</td><td>1,6 s</td><td>1,1 m</td><td>3,8 m/s</td><td>25 Gold</td></tr>
       <tr><th scope="row">Wraith</th><td>2</td><td>160</td><td>Schattenberührung (Dunkel, nicht blockbar)</td><td>10–16</td><td>1,8 s</td><td>1,2 m</td><td>3,6 m/s</td><td>30 Gold</td></tr>
       <tr><th scope="row">Lich-Adept</th><td>2</td><td>180</td><td>Schattenblitz (Magie)</td><td>12–18</td><td>3,0 s</td><td>15 m</td><td>3,0 m/s</td><td>35 Gold</td></tr>
+      <tr><th scope="row">Zombie-Riese</th><td>3</td><td>420</td><td>Fausthieb (3,4 m groß, Rüstung 2)</td><td>20–30</td><td>3,5 s</td><td>1,6 m</td><td>2,6 m/s</td><td>45 Gold</td></tr>
       <tr><th scope="row">Pharaonenmumie</th><td>3</td><td>450</td><td>Grabeshieb (Rüstung 3)</td><td>20–30</td><td>3,0 s</td><td>1,3 m</td><td>2,4 m/s</td><td>80 Gold</td></tr>
       <tr><th scope="row">Dunkle Hexe</th><td>3</td><td>300</td><td>Fluchblitz (Magie)</td><td>18–26</td><td>3,0 s</td><td>15 m</td><td>3,0 m/s</td><td>90 Gold</td></tr>
       <tr><th scope="row">Erzlich</th><td>5</td><td>1.500</td><td>Seelenfeuer (Magie)</td><td>40–60</td><td>4,0 s</td><td>18 m</td><td>2,8 m/s</td><td>400 Gold</td></tr>
@@ -138,9 +139,27 @@
   </table></div>
   <ul>
     <li><strong>Ghul</strong> hat ein neues Modell (aufrechter Vampirghul, jetzt 1,75 m groß) und bewegt sich mit Schurken-Animationen. Seine Spielwerte bleiben wie oben.</li>
-    <li>Animationen: Zombiekrieger und Mumie nutzen das Zombie-Paket (neuer Animator <code>ANI_Untot</code>, mit Aufstehen aus dem Grab), Ghul, Wraith und Assassine die Schurken-Animationen, Lich-Adept, Hexe und Erzlich die Zauberanimationen der Helden, der Bogenschütze die des Jägers mit Bogen.</li>
-    <li>Beute: Zombiekrieger und Mumie wie Zombies, die Skelette wie Skelette, Lich-Adept, Hexe und Erzlich wie der Zombiemagier.</li>
-    <li><span class="badge open">Geplant</span> Fähigkeiten (etwa Lebensentzug des Wraith, Flüche der Hexe, Beschwörungen des Erzlichs), Einsatz in Höhlen und Missionen.</li>
+    <li>Animationen: Zombie-Riese und Mumie nutzen das Zombie-Paket (neuer Animator <code>ANI_Untot</code>, mit Aufstehen aus dem Grab), Ghul, Wraith und Assassine die Schurken-Animationen, Lich-Adept, Hexe und Erzlich die Zauberanimationen der Helden, der Bogenschütze die des Jägers mit Bogen.</li>
+    <li>Beute: Zombie-Riese und Mumie wie Zombies, die Skelette wie Skelette, Lich-Adept, Hexe und Erzlich wie der Zombiemagier.</li>
+    <li><span class="badge open">Geplant</span> Eigene Untoten-Waffen (Oliver baut sie), Einsatz in Höhlen und Missionen.</li>
+  </ul>
+  <h3>Fähigkeiten der Untoten <span class="badge fixed">Im Spiel</span> (11.12.2026)</h3>
+  <p>Die Monster setzen sie von selbst ein, sobald der Auslöser zutrifft. Arbeitswerte.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Monster</th><th scope="col">Fähigkeit</th><th scope="col">Wirkung</th><th scope="col">Abklingzeit</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Skelett-Assassine</th><td>Schleichen und Hinterhalt</td><td>Unsichtbar, solange er nicht näher als 5 m an seinem Ziel kämpft; Helden und Türme wählen ihn nicht als Ziel. Sticht aus dem Hinterhalt mit 300 % Schaden und +50 % Krit zu und wird dann sichtbar. Wird er getarnt getroffen, ist die Tarnung weg. Taucht nach 8 s ohne Nahkampf wieder unter.</td><td>8 s</td></tr>
+      <tr><th scope="row">Wraith</th><td>Lebensentzug</td><td>Bis 8 m: 150 % Dunkelschaden, er heilt sich um den Schaden.</td><td>9 s</td></tr>
+      <tr><th scope="row">Dunkle Hexe</th><td>Fluch der Schwäche</td><td>Bis 15 m: Ziel macht 10 s lang 25 % weniger Schaden.</td><td>12 s</td></tr>
+      <tr><th scope="row">Dunkle Hexe</th><td>Seuchenfluch</td><td>Alle Feinde in 4 m um das Ziel nehmen 8 s lang je Sekunde 25 % ihres Grundschadens.</td><td>18 s</td></tr>
+      <tr><th scope="row">Erzlich</th><td>Ghulbrut</td><td>Ist ständig von vier kleinen Ghulen umgeben; Gefallene ersetzt er alle 12 s einzeln. Stirbt er, zerfällt die Brut.</td><td>12 s</td></tr>
+      <tr><th scope="row">Erzlich</th><td>Totenruf</td><td>Im Kampf ruft er drei weitere Ghule für 20 s.</td><td>35 s</td></tr>
+      <tr><th scope="row">Erzlich</th><td>Seuchenfluch</td><td>Wie bei der Hexe, 5 m Umkreis, 20 % je Sekunde.</td><td>24 s</td></tr>
+      <tr><th scope="row">Zombie-Riese</th><td>Stampfen</td><td>Bei mindestens zwei Feinden in 3 m: 120 % Schaden an allen, sie stürzen 1,2 s (Standhaftigkeit kann das abwehren).</td><td>14 s</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>Flüche zählen als „Fluch“: Reinigung und Läuterung der Priester entfernen sie.</li>
   </ul>
 </section>
 
