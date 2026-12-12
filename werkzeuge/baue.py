@@ -52,7 +52,7 @@ WEITERLEITUNGEN = {
     "flusstal-spieltest.html": "changelog.html#version-011",
 }
 
-STAND = "Stand 05.12.2026 · Neuaufbau"
+STAND = "Stand 12.12.2026 · Neuaufbau"
 
 
 def navigation(aktiv):

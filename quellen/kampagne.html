@@ -76,7 +76,7 @@ einleitung: Die erste Kampagne erzählt, warum die sechs Ancient Lords heute geg
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Nr.</th><th scope="col">Titel</th><th scope="col">Spielziel</th><th scope="col">Filmsequenz und Enthüllung</th></tr></thead>
     <tbody>
-      <tr><th scope="row">1</th><td>Der erste Schlag</td><td>Siedlung aufbauen, erste Angriffe der Untoten überstehen</td><td>Kampagnenintro (siehe <a href="#intro">unten</a>)</td></tr>
+      <tr><th scope="row">1</th><td><a href="#level1">Der erste Schlag</a></td><td>Siedlung aufbauen, erste Angriffe der Untoten überstehen</td><td>Kampagnenintro (siehe <a href="#intro">unten</a>)</td></tr>
       <tr><th scope="row">2</th><td>Die schweigenden Gräber</td><td>Friedhöfe untersuchen, Untotenverstecke vernichten</td><td>Ein gefallener Soldat erhebt sich und sucht verzweifelt seine Familie.</td></tr>
       <tr><th scope="row">3</th><td>Die letzte Wacht</td><td>Verlassenen Grenzposten zurückerobern</td><td>Ein altes Banner trägt die Zeichen aller sechs heutigen Völker.</td></tr>
       <tr><th scope="row">4</th><td>Der siebte Thron</td><td>Ruinen eines Heiligtums gegen Truppen und Untote verteidigen</td><td>Eine Wandmalerei zeigt sieben vereinte Ancient Lords, einer davon Vorthezzar. Ein Zwerg legt die Inschrift „Dem Wächter der letzten Feuer“ frei und fragt, warum man einem Verräter ein Denkmal baut.</td></tr>
@@ -107,6 +107,73 @@ einleitung: Die erste Kampagne erzählt, warum die sechs Ancient Lords heute geg
   <h3>Mission 9 als Höhepunkt</h3>
   <p>Der Spieler übernimmt Vorthezzar und die ursprüngliche <strong>Grenzwacht</strong>, eine Sonderfraktion mit Einheiten aller sechs Völker. Er startet mit drei Zielen: Signalfeuer auf den westlichen Klippen entzünden, die Stellung bis zu Tirissaths Verstärkung halten, den Rückzugsweg durch die östliche Schlucht sichern. Meldungen während der Schlacht (keine Banner im Westen, zweite Linie gefallen, Felssturz im Osten) lassen ein Ziel nach dem anderen verschwinden. Am Ende bleibt nur noch: <strong>Bewahre die Namen der Gefallenen.</strong></p>
   <p>Vorthezzar kann nun die Erinnerungen sterbender Helden und Soldaten in Runensteinen versiegeln. Die Schlacht ist historisch verloren; gewertet wird, wie viele er rettet, wie viele Namen er bewahrt und wie lange er standhält. Jeder gerettete Name bekommt später eine Bedeutung.</p>
+</section>
+
+<section id="level1">
+  <h2>Mission 1 · Der erste Schlag <span class="badge fixed">Im Spiel</span></h2>
+  <p>Stand 11.12.2026. Die Karte hat Oliver von Hand aus sechs Dioramen gebaut (Szene <code>Neuaufbau-Kampfprobe</code>, Wurzel „Level 1 – Der erste Schlag“). Die Regeln liegen in <code>Assets/Daten/Level/Level01_DerErsteSchlag.asset</code>, Wege und Wasser in <code>Level01_Gelaende.asset</code>. Diese Startbedingungen gelten nur für die Kampagne; die allgemeinen Startbedingungen für freie Partien und Mehrspieler stehen unverändert unter <a href="gameplay.html#ablauf">Ablauf einer Partie</a>.</p>
+
+  <h3>Startbedingungen</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Punkt</th><th scope="col">Mission 1</th><th scope="col">Freie Partie / Mehrspieler</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Vorräte</th><td>1.000 Gold, 260 Holz, 180 Stein (Gold je nach Schwierigkeitsgrad ×0,7 bis ×1,3)</td><td>1.000 Gold, 260 Holz, 180 Stein</td></tr>
+      <tr><th scope="row">Gebäude zu Beginn</th><td>Haupthaus, 2 Sippenhäuser, Schmiede, 2 Wachtürme (bereits gebaut)</td><td>nur Haupthaus</td></tr>
+      <tr><th scope="row">Arbeiter</th><td>3</td><td>3</td></tr>
+      <tr><th scope="row">Helden</th><td>keine; erreichbar sind Krieger (Schmiede), Jäger (Jägerhalle) und Schurke (Taverne)</td><td>alle Klassen nach Gebäuden</td></tr>
+      <tr><th scope="row">Stufengrenze</th><td>Stufe 5, Talentbaum darüber ausgeblendet (keine Spezialisierung ohne Clanhalle)</td><td>keine</td></tr>
+      <tr><th scope="row">Nicht baubar</th><td>Zwergentempel, Runenschmiede, Tüftlerhütte, Clanhalle, Wachturm (im Baumenü dunkel, „???“, ohne Preis)</td><td>alles</td></tr>
+      <tr><th scope="row">Gesperrte Klassen</th><td>Berserker, Hüter, Tüftler, Priester, Paladin, Magier (in den Gebäudefenstern ausgegraut)</td><td>keine</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Höhlen und Orte</h3>
+  <p>Entfernung in Metern vom Haupthaus (192 | 850), Luftlinie. Bewohner gelten für den Grad „Grenzwacht“; die anderen Grade verändern die Zahl (siehe unten).</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Höhle</th><th scope="col">Bewohner</th><th scope="col">Höchstzahl</th><th scope="col">Nachschub</th><th scope="col">Entfernung</th><th scope="col">Rolle</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Wolfshöhle</th><td>Wolf</td><td>4</td><td>30 s</td><td>43 m</td><td>Nebenhöhle, erster Gegner</td></tr>
+      <tr><th scope="row">Krokodilversteck (Ost)</th><td>Krokodil</td><td>4</td><td>30 s</td><td>67 m</td><td>Nebenhöhle</td></tr>
+      <tr><th scope="row">Alter Friedhof</th><td>Ghul</td><td>4</td><td>30 s</td><td>72 m</td><td>Storyort</td></tr>
+      <tr><th scope="row">Bärenhöhle</th><td>Braunbär</td><td>2</td><td>30 s</td><td>77 m</td><td>Nebenhöhle</td></tr>
+      <tr><th scope="row">Westlicher Zombieturm</th><td>Skelett</td><td>4</td><td>30 s</td><td>87 m</td><td>Storyort</td></tr>
+      <tr><th scope="row">Östlicher Zombieturm</th><td>Skelett</td><td>4</td><td>30 s</td><td>103 m</td><td>Storyort</td></tr>
+      <tr><th scope="row">Krokodilversteck (Süd)</th><td>Krokodil</td><td>4</td><td>30 s</td><td>126 m</td><td>Nebenhöhle</td></tr>
+      <tr><th scope="row">Gruft auf dem Hügel</th><td>Ghul + Zwischengegner Gruftwächter</td><td>4</td><td>30 s</td><td>169 m</td><td>Storyort</td></tr>
+      <tr><th scope="row">Hügel an der Gruft</th><td>Endgegner Glockenrufer mit Ghulbrut</td><td>–</td><td>–</td><td>164 m</td><td>Endkampf</td></tr>
+      <tr><th scope="row">Spinnenhöhle</th><td>noch keine</td><td>–</td><td>–</td><td>–</td><td>Kulisse, Spinne fehlt</td></tr>
+    </tbody>
+  </table></div>
+  <p>Summe zu Beginn: 8 bewohnte Höhlen, davon 4 Storyorte, 30 Höhlenbewohner plus 2 Bossgegner. Die Hälfte der Höhlen liegt in unter 80 m Entfernung, die Gruft am weitesten. Erreicht ein Held einen Storyort, meldet das Spiel „Ort entdeckt“ (Ereignis <code>Levelaufbau.OrtErreicht</code>); dort sollen später kurze Zwischensequenzen in Spielgrafik einsetzen.</p>
+
+  <h3>Schwierigkeitsgrade</h3>
+  <p>Vor dem Intro wählt der Spieler einen von vier Graden (<code>Assets/Daten/Schwierigkeitsgrade.asset</code>, Namen sind Vorschläge).</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Grad</th><th scope="col">Stufe</th><th scope="col">Bewohner je Höhle</th><th scope="col">Nachschub-Zeit</th><th scope="col">Angriffspausen</th><th scope="col">Startgold</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Pilgerpfad</th><td>leicht</td><td>×0,6</td><td>×1,6</td><td>×1,8</td><td>×1,3</td></tr>
+      <tr><th scope="row">Grenzwacht</th><td>mittel (Vorgabe)</td><td>×1</td><td>×1</td><td>×1</td><td>×1</td></tr>
+      <tr><th scope="row">Totenwache</th><td>schwer</td><td>×1,4</td><td>×0,75</td><td>×0,7</td><td>×0,85</td></tr>
+      <tr><th scope="row">Letzte Glocke</th><td>sehr schwer</td><td>×1,8</td><td>×0,55</td><td>×0,5</td><td>×0,7</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Klassenfähigkeiten bis Stufe 5</h3>
+  <ul>
+    <li><strong>Krieger – Schildblock:</strong> 70 % weniger Schaden durch normale Angriffe für 5 Sekunden (Abklingzeit 20 s), goldene Schildaura.</li>
+    <li><strong>Schurke – Meucheln:</strong> wird halb durchsichtig und schleicht (12 s, langsamer), Gegner verlieren ihn aus dem Blick; der erste Angriff ist immer kritisch und dreifach stark, danach ist er wieder sichtbar (Abklingzeit 25 s).</li>
+    <li><strong>Jäger – Gezielter Schuss:</strong> 2,5 Sekunden Zielen mit leuchtender Aura, dann ein Effektschuss mit dreifachem Schaden und erhöhter Kritchance, kleine Explosion (2,5 m) trifft Umstehende (Abklingzeit 18 s).</li>
+  </ul>
+
+  <h3>Technik der Karte</h3>
+  <ul>
+    <li><strong>Nahtstellen:</strong> Die sechs Dioramen wurden an den Stoßkanten auf gemeinsame Höhen gebracht (eigene Meshes unter <code>Assets/Modelle/Gelaende/Naht</code>).</li>
+    <li><strong>Kartenrand:</strong> „Level 1 – Umland“ ist ein Terrain mit 720 m Kantenlänge und rund 1.900 Bäumen, dazu Dunst ab 230 m.</li>
+    <li><strong>Wege und Gelände:</strong> Auf Wegen gehen Einheiten 40 % schneller (Kern: <code>Gelaendekarte</code>, NavMesh-Bereich „Weg“). Helden steigen über Schrägen bis 48° und Stufen bis 0,9 m; gebaut werden darf bei Höhenunterschieden bis etwa 1,2 m unter der Grundfläche, nicht im Wasser.</li>
+    <li><strong>Maßstab:</strong> Alle Einheiten sind 1,5-mal so groß wie vorher (Helden rund 2 m), Sicht- und Streifradien ×1,25.</li>
+    <li><strong>Tag und Nacht:</strong> Sonne mit Strahlen und Mond mit Mondphase ziehen über den Himmel, nachts Sterne, Fackellicht und dunkler Dunst.</li>
+    <li><strong>Intro:</strong> Schwierigkeitswahl, sieben Einstellungen in Spielgrafik mit Kinobalken und Untertiteln (Chronist, Vorthezzar), Titel „Die Totenglocke“, danach die Titelkarte „Kapitel 1 – Der erste Schlag“. Mit Esc, Leertaste oder Klick überspringbar.</li>
+  </ul>
 </section>
 
 <section id="finale">
