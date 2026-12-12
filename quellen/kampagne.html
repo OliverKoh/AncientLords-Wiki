@@ -146,15 +146,25 @@ einleitung: Die erste Kampagne erzählt, warum die sechs Ancient Lords heute geg
   </table></div>
   <p>Summe zu Beginn: 8 bewohnte Höhlen, davon 4 Storyorte, 30 Höhlenbewohner plus 2 Bossgegner. Die Hälfte der Höhlen liegt in unter 80 m Entfernung, die Gruft am weitesten. Erreicht ein Held einen Storyort, meldet das Spiel „Ort entdeckt“ (Ereignis <code>Levelaufbau.OrtErreicht</code>); dort sollen später kurze Zwischensequenzen in Spielgrafik einsetzen.</p>
 
+  <h3>Kampagnenbildschirm <span class="badge fixed">Im Spiel</span></h3>
+  <p>Nach Olivers Vorlage (12.12.2026): Rahmen mit Banner „Die Totenglocke“, Pergament mit dem Kampagnentext, Levelliste (Level 1 frei, 2–9 gesperrt) und „Weiter“. Dahinter läuft stumm in Endlosschleife das Friedhofsvideo (<code>Assets/Videos/Kampagne_Hintergrund.mp4</code>, über LFS); der Schnitt am Schleifenende wird 0,6 s überblendet. Bis es ein Hauptmenü gibt, erscheint der Bildschirm zu Beginn von Mission 1, vor der Schwierigkeitswahl. Der Text steht in den Levelregeln (Feld <code>kampagnentext</code>):</p>
+  <blockquote>
+    <p>Sieben Alte Lords hüteten einst das Land. Der jüngste, Vorthezzar, hielt allein die Grenze, als die Barbaren kamen – und rief vergeblich nach seinen Geschwistern. In der zerklüfteten Bucht fiel er. Doch zuvor band er mit der verbotenen Rune der Wiederkehr seinen Schwur an den Tod selbst.</p>
+    <p>Jahrhunderte sind vergangen. Die Sieben sind zerstritten, ihre Völker haben vergessen. Vorthezzar nicht.</p>
+    <p>Nun läutet es wieder in den Nächten. Aus dem Kelch der Sieben und dem Erz zerbrochener Glocken hat er ein Werkzeug der Rache geschmiedet: die Totenglocke. Wo ihr Klang hinreicht, erheben sich die Vergessenen aus ihren Gräbern.</p>
+    <p>Am Rand der alten Grenzwacht gründest du eine Siedlung – das erste Licht in einem Land voller Gräber. Rufe Helden herbei, stärke den Glauben deines Volkes und finde heraus, wer die Glocke läutet … und warum.</p>
+    <p><em>Denn nicht jeder gebrochene Schwur war seiner.</em></p>
+  </blockquote>
+
   <h3>Schwierigkeitsgrade</h3>
-  <p>Vor dem Intro wählt der Spieler einen von vier Graden (<code>Assets/Daten/Schwierigkeitsgrade.asset</code>, Namen sind Vorschläge).</p>
+  <p>Vor dem Intro wählt der Spieler einen von vier Graden (<code>Assets/Daten/Level/Schwierigkeitsgrade.asset</code>). Namen und Tafeln nach Olivers Vorlage (12.12.2026), zwei mal zwei angeordnet, das Kampagnenvideo läuft gedämpft dahinter.</p>
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Grad</th><th scope="col">Stufe</th><th scope="col">Bewohner je Höhle</th><th scope="col">Nachschub-Zeit</th><th scope="col">Angriffspausen</th><th scope="col">Startgold</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Pilgerpfad</th><td>leicht</td><td>×0,6</td><td>×1,6</td><td>×1,8</td><td>×1,3</td></tr>
-      <tr><th scope="row">Grenzwacht</th><td>mittel (Vorgabe)</td><td>×1</td><td>×1</td><td>×1</td><td>×1</td></tr>
-      <tr><th scope="row">Totenwache</th><td>schwer</td><td>×1,4</td><td>×0,75</td><td>×0,7</td><td>×0,85</td></tr>
-      <tr><th scope="row">Letzte Glocke</th><td>sehr schwer</td><td>×1,8</td><td>×0,55</td><td>×0,5</td><td>×0,7</td></tr>
+      <tr><th scope="row">Bauer</th><td>leicht</td><td>×0,6</td><td>×1,6</td><td>×1,8</td><td>×1,3</td></tr>
+      <tr><th scope="row">Soldat</th><td>mittel (Vorgabe)</td><td>×1</td><td>×1</td><td>×1</td><td>×1</td></tr>
+      <tr><th scope="row">Feldherr</th><td>schwer</td><td>×1,4</td><td>×0,75</td><td>×0,7</td><td>×0,85</td></tr>
+      <tr><th scope="row">König</th><td>sehr schwer</td><td>×1,8</td><td>×0,55</td><td>×0,5</td><td>×0,7</td></tr>
     </tbody>
   </table></div>
 

@@ -5,15 +5,31 @@ einleitung: Monster hausen in Höhlen, streifen durch ihr Revier und greifen an,
   <h2>Wie Monster handeln <span class="badge fixed">Im Spiel</span></h2>
   <p>Jedes Monster entscheidet mehrmals pro Sekunde nach dieser Reihenfolge:</p>
   <ol>
-    <li><strong>Rache:</strong> Wer es angegriffen hat, wird zehn Sekunden lang vorrangig verfolgt, auch wenn ein anderer Feind näher steht.</li>
-    <li><strong>Feind in Sicht:</strong> Sonst greift es den nächsten Feind an, den es sieht: Helden, Arbeiter, Steuereintreiber oder durchreisende Abenteurer.</li>
-    <li><strong>Gebäude in Sicht:</strong> Sieht es keinen Feind, aber ein Gebäude deiner Stadt, greift es das Gebäude an.</li>
+    <li><strong>Bedrohung</strong> (12.12.2026, ersetzt die zehn Sekunden Rache aus 0.1.1): Es greift an, wer ihm am bedrohlichsten ist. Siehe <a href="#bedrohung">Bedrohung</a>.</li>
+    <li><strong>Feind in Sicht:</strong> Steht niemand auf seiner Liste, greift es den nächsten Feind an, den es sieht: Helden, Arbeiter, Steuereintreiber oder durchreisende Abenteurer. <strong>Hinterhältige</strong> (Ghule) suchen sich lieber Schwache aus: Arbeiter, Verletzte und Fliehende, Tanks meiden sie.</li>
+    <li><strong>Gebäude in Sicht:</strong> Sieht es keinen Feind, aber ein Gebäude deiner Stadt, greift es das Gebäude an. <strong>Wildtiere</strong> (12.12.2026) greifen nur Gebäude in ihrem Revier an (Streifradius plus 4 m), außer auf einem Streifzug.</li>
     <li><strong>Marsch zur Stadt:</strong> Angriffswellen ziehen zum Haupthaus und nehmen unterwegs mit, was ihnen begegnet.</li>
     <li><strong>Streifen:</strong> Ohne Ziel streift es im Umkreis von 18 m um sein Revier und verweilt immer wieder.</li>
   </ol>
   <p><strong>Gehen und Rennen</strong> (11.12.2026): Monster gehen im Normalfall, auch auf dem Marsch zu Gebäuden. Sie rennen nur beim Ansturm aus der Nähe (unter 6 m), wenn sie angegriffen wurden, hinter einem fliehenden Helden her oder wenn ihr Ziel gerade einen Verbündeten angreift.</p>
   <p>Monster sehen wie Helden nur, was in ihrer Sichtweite liegt und nicht von Felsen, Häusern oder Höhlen verdeckt ist. Was näher als 4 m herankommt, bemerken sie immer.</p>
-  <p><strong>Wildtiere</strong> (Braunbär, Wolf, Krokodil, Riesenkröte) verfolgen einen fliehenden Helden höchstens zwölf Sekunden. Dann lassen sie ab und kehren für acht Sekunden in ihr Revier zurück.</p>
+  <p><strong>Wildtiere</strong> (Braunbär, Wolf, Krokodil, Riesenkröte) verfolgen einen fliehenden Helden höchstens zwölf Sekunden. Dann lassen sie ab und kehren für acht Sekunden in ihr Revier zurück. Streifzüge zur Stadt (12.12.2026): höchstens zwei Tiere und höchstens alle zwei Spieltage (960 s, mal Angriffsfaktor des Schwierigkeitsgrads).</p>
+  <p><strong>Hinterhältig</strong> (12.12.2026, Ghule und Ghulbrut): Unter 35 % Leben weichen sie 15 Sekunden zu ihrem Revier zurück, heilen dabei 3 % je Sekunde, vergessen ihre Bedrohungsliste und kommen dann wieder. Erneut weichen sie erst, wenn sie zwischendurch über 60 % waren.</p>
+</section>
+
+<section id="bedrohung">
+  <h2>Bedrohung <span class="badge fixed">Im Spiel</span></h2>
+  <p>Wie bei World of Warcraft (Oliver, 12.12.2026). Jedes Monster führt eine Liste, wer ihm wie bedrohlich ist, und greift den Bedrohlichsten an.</p>
+  <ul>
+    <li><strong>Schaden:</strong> 1 Bedrohung je Schadenspunkt. Tanks (Krieger, Paladin, Tank-Subklassen) erzeugen das 2,5-Fache.</li>
+    <li><strong>Heilung:</strong> 0,5 je geheiltem Punkt, aufgeteilt auf alle Monster, die gegen den Geheilten kämpfen.</li>
+    <li><strong>Gesehen werden:</strong> Wer dem Monster zuerst auffällt, kommt mit 1 auf die Liste.</li>
+    <li><strong>Höhlenalarm:</strong> Wer eine Höhle angreift, bekommt bei allen Bewohnern 30.</li>
+    <li><strong>Schildblock:</strong> Bei allen Monstern in 8 m, die den Krieger kennen oder einen Verbündeten angreifen, steht er danach bei 130 % des Bedrohlichsten plus 20. Spott-Fähigkeiten folgen.</li>
+    <li><strong>Meucheln:</strong> Der Schurke fällt von den Listen der Monster, die ihn gerade angreifen.</li>
+    <li><strong>Wechsel:</strong> Ein anderer muss das aktuelle Ziel um 10 % übertreffen (im Nahkampf, bis 2,5 m) oder um 30 % (auf Abstand).</li>
+    <li><strong>Vergessen:</strong> Wer weiter als 30 m weg, in einem Gebäude oder verborgen ist, verliert jede Sekunde 10 % seiner Bedrohung und fällt unter 0,5 von der Liste.</li>
+  </ul>
 </section>
 
 <section id="hoehlen">
