@@ -44,7 +44,7 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
     <thead><tr><th scope="col">Gesichtspunkt</th><th scope="col">Wirkung auf die Bewertung</th></tr></thead>
     <tbody>
       <tr><th scope="row">Grundreiz</th><td>0,3 für jede Stadt mit Haupthaus</td></tr>
-      <tr><th scope="row">Angebot</th><td>+0,2 je Gebäude, das seine Klasse anzieht (höchstens zwei): Schmiede → Krieger, Jägerhalle → Jäger und Berserker</td></tr>
+      <tr><th scope="row">Angebot</th><td>+0,2 je Gebäude, das seine Klasse anzieht (höchstens zwei): Schmiede → Krieger und Hüter, Jägerhalle → Jäger und Berserker, Tempel → Priester und Paladin. Berserker und Hüter kommen erst, wenn ihr Gebäude auf Stufe 2 ausgebaut ist (12.12.2026); vorher wählt der Zuzug sie gar nicht.</td></tr>
       <tr><th scope="row">Bedarf</th><td>+0,15, wenn es seine Klasse noch nicht gibt; −0,04 je Held derselben Klasse. So entsteht ohne Auswahl eine gemischte Truppe.</td></tr>
       <tr><th scope="row">Wohlstand</th><td>bis +0,1 bei 1.000 Gold in der Stadtkasse</td></tr>
       <tr><th scope="row">Gefahr</th><td>±0,2 × (Mut − Umsicht) × Gefahr: Mutige reizt sie, Vorsichtige schreckt sie ab. Alarm zählt voll, jede Monsterhöhle bis 40 m jenseits des Stadtgebiets halb (höchstens voll).</td></tr>
@@ -172,6 +172,8 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
       </ul>
       <p class="muted">Alle Zahlen sind Arbeitswerte. Ausführlich im Spiel-Repository unter <code>Doku/Berserker-und-Kriegsherr.md</code>.</p></li>
     <li><strong>Mana:</strong> Magier, Priester, Hüter und Paladin haben 100 Mana plus 10 je Stufe über 1 und erholen 2 % je Sekunde. Fähigkeiten kosten einen Anteil davon.</li>
+    <li><strong>Heilende Hand</strong> <span class="badge fixed">Im Spiel</span> (12.12.2026, Klassenfähigkeit des Priesters ohne Subklasse): heilt einen Verbündeten unter 50 % Leben in 15 m um 25 % seiner Lebenspunkte, kostet ein Viertel des Manas, 12 s Abklingzeit.</li>
+    <li><strong>Wen Heiler zuerst heilen</strong> (12.12.2026): den am stärksten Verletzten; der Tank zählt dabei 25 Prozentpunkte verletzter, danach der Anführer einer Gruppe 15 Prozentpunkte.</li>
     <li><strong>Grundheilung (Arbeitswert):</strong> Heiler heilen zwischen ihren Fähigkeiten alle 2 s den am stärksten verletzten Verbündeten in 12 m um 3 %, ohne Effekt und ohne Mana.</li>
     <li><strong>Gebäude, die Klassen anziehen:</strong> Taverne → Schurke, Zwergentempel → Priester und Paladin, Runenschmiede-Gilde → Tüftler und Magier. Der Hüter kommt vorerst ohne eigenes Gebäude.</li>
     <li><strong>Buffs und Debuffs:</strong> Betäubung, Spott, Schilde, Blockladungen, Wertänderungen sowie Schaden und Heilung über Zeit. Sie erscheinen als Symbole über dem Kopf (grüner Rand = Segen, roter = Schaden) und als Aura am Körper; Betäubte haben kreisende Sterne.</li>
