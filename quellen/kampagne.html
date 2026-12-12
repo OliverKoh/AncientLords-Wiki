@@ -146,6 +146,13 @@ einleitung: Die erste Kampagne erzählt, warum die sechs Ancient Lords heute geg
   </table></div>
   <p>Summe zu Beginn: 8 bewohnte Höhlen, davon 4 Storyorte, 30 Höhlenbewohner plus 2 Bossgegner. Die Hälfte der Höhlen liegt in unter 80 m Entfernung, die Gruft am weitesten. Erreicht ein Held einen Storyort, meldet das Spiel „Ort entdeckt“ (Ereignis <code>Levelaufbau.OrtErreicht</code>); dort sollen später kurze Zwischensequenzen in Spielgrafik einsetzen.</p>
 
+  <h3>Vorlesungen und Ortssequenzen <span class="badge fixed">Im Spiel</span> (12.12.2026)</h3>
+  <p>Der Kampagnentext wird auf der Kampagnenseite vorgelesen. Erreicht ein Held zum ersten Mal einen wichtigen Ort, hält das Spiel an: Schwarzblende, die Kamera kreist langsam um den Ort, Name und Text erscheinen, bis die Aufnahme zu Ende ist; dann Schwarzblende zurück zur Ausgangslage. Esc überspringt.</p>
+  <ul>
+    <li><strong>Östlicher Zombieturm</strong> (an der Straße): Text zum Turm.</li>
+    <li><strong>Gruft auf dem Hügel</strong>: Text zur Gruft, danach der Zieltext von Kapitel 1.</li>
+    <li>Alter Friedhof und westlicher Zombieturm: bisher nur eine kurze Einblendung.</li>
+  </ul>
   <h3>Kampagnenbildschirm <span class="badge fixed">Im Spiel</span></h3>
   <p>Nach Olivers Vorlage (12.12.2026): Rahmen mit Banner „Die Totenglocke“, Pergament mit dem Kampagnentext, Levelliste (Level 1 frei, 2–9 gesperrt) und „Weiter“. Dahinter läuft stumm in Endlosschleife das Friedhofsvideo (<code>Assets/Videos/Kampagne_Hintergrund.mp4</code>, über LFS); der Schnitt am Schleifenende wird 0,6 s überblendet. Bis es ein Hauptmenü gibt, erscheint der Bildschirm zu Beginn von Mission 1, vor der Schwierigkeitswahl. Der Text steht in den Levelregeln (Feld <code>kampagnentext</code>):</p>
   <blockquote>
