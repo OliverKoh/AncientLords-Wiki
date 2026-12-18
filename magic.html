@@ -107,20 +107,52 @@
 <section id="alchemie">
   <h2>Alchemie <span class="badge concept">Konzept</span></h2>
   <img class="card-image" src="assets/img/alchemie-mockup.webp" alt="Mockup: Alchemie mit Zutaten-Inventar, Kessel und alchemistischem Notizbuch"/>
-  <p>Der Lord mischt im Alchemiefenster je zwei Zutaten zu einem Trank, dessen Wirkung zunächst unbekannt ist. Vorbild ist das Brettspiel <em>Die Alchemisten</em>: Jede Zutat hat verborgene Eigenschaften, jeder Versuch verrät etwas über sie, und die Zuordnung wird jede Partie neu ausgelost. Das <strong>alchemistische Notizbuch</strong> hält in einer Tafel Zutat gegen Zutat fest, welche Paare schon versucht wurden und was herauskam (+ oder −); darunter stehen die entdeckten Rezepte. Erprobt wird ein Trank entweder an einem eigenen Helden oder an einem Gegner; Gefangene gibt es nicht (Oliver, 18.12.2026). Erforschte Tränke verkauft der Alchemist an die Helden, ein Anteil geht an die Stadt.</p>
-  <p><strong>Die Tiefenschmiede hat keine Alchemie</strong> (Oliver, 18.12.2026). Ihre Zutaten fließen allein in die Runenwerkstatt.</p>
-  <div class="grid cols-3">
-    <div class="card"><img class="card-image" src="assets/img/trank-staerkung.jpg" alt="Stärkungstrank"/><div class="card-body"><strong>Stärkung</strong> · mehr Angriffsschaden</div></div>
-    <div class="card"><img class="card-image" src="assets/img/trank-heilung.jpg" alt="Heiltrank"/><div class="card-body"><strong>Heilung</strong> · füllt Lebenspunkte</div></div>
-    <div class="card"><img class="card-image" src="assets/img/trank-mana.jpg" alt="Manatrank"/><div class="card-body"><strong>Mana</strong> · füllt Mana</div></div>
-    <div class="card"><img class="card-image" src="assets/img/trank-resistenz.jpg" alt="Resistenztrank"/><div class="card-body"><strong>Resistenz</strong> · bessere Verteidigung</div></div>
-    <div class="card"><img class="card-image" src="assets/img/trank-schnelligkeit.jpg" alt="Schnelligkeitstrank"/><div class="card-body"><strong>Schnelligkeit</strong> · schneller laufen</div></div>
-    <div class="card"><img class="card-image" src="assets/img/trank-unsichtbarkeit.jpg" alt="Unsichtbarkeitstrank"/><div class="card-body"><strong>Unsichtbarkeit</strong> · selten</div></div>
-    <div class="card"><img class="card-image" src="assets/img/trank-verwandlung.jpg" alt="Verwandlungstrank"/><div class="card-body"><strong>Verwandlung</strong> · selten</div></div>
-    <div class="card"><img class="card-image" src="assets/img/trank-gift.jpg" alt="Gift"/><div class="card-body"><strong>Gift</strong> · Schaden über Zeit</div></div>
-    <div class="card"><img class="card-image" src="assets/img/trank-explosion.jpg" alt="Explosionstrank"/><div class="card-body"><strong>Explosion</strong> · Flächenschaden</div></div>
-  </div>
-  <p class="muted">Tränke aus der Beute werden seltener, sobald gebraut wird, damit sich das Brauen lohnt. Auch der Computergegner braut.</p>
+  <p>Regelwerk abgestimmt mit Oliver am 18.12.2026. <strong>Die Tiefenschmiede hat keine Alchemie</strong>; ihre Zutaten fließen allein in die Runenwerkstatt.</p>
+
+  <h3>Vier Aspekte, acht Tränke</h3>
+  <p>Jeder Trank hat genau eine Wirkung, und die trifft immer den, der ihn abbekommt: Getrunken wirkt er auf den Trinkenden, geworfen auf den Getroffenen. Wer einen unbekannten Trank auf einen Feind wirft, kann ihn also stärken.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Aspekt</th><th scope="col">+ (stärkt)</th><th scope="col">− (schadet)</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Kraft (rot)</th><td><strong>Wuttrank</strong>: Raserei, schnellere Schläge und mehr Schaden, etwas größer, dafür weniger Rüstung</td><td><strong>Fluchtrank</strong>: senkt Resistenzen und Schaden</td></tr>
+      <tr><th scope="row">Leben (grün)</th><td><strong>Lebenstrank</strong>: heilt</td><td><strong>Gifttrank</strong>: Schaden über Zeit, verringerte Heilung</td></tr>
+      <tr><th scope="row">Geist (blau)</th><td><strong>Manatrank</strong>: füllt Mana und setzt Abklingzeiten zurück</td><td><strong>Schattentrank</strong>: Sofortschaden und Angst</td></tr>
+      <tr><th scope="row">Gestalt (gelb)</th><td><strong>Riesentrank</strong>: größer, mehr Höchstleben und etwas Schaden, dafür langsamer</td><td><strong>Versteinerungstrank</strong>: versteinert, keine Aktion möglich</td></tr>
+    </tbody>
+  </table></div>
+  <p>Wirkungen sind feste Zuschläge (keine Vervielfachung) und dauern kurz, etwa 20–30 Sekunden; Gift wirkt länger, dafür schwach. Auf einer Einheit wirkt höchstens ein Trank zugleich, ein neuer ersetzt den alten. Zwischen zwei Tränken hat ein Held eine Pause. Bosse sind gegen Größenänderung, Verlangsamung und Versteinerung halb immun.</p>
+
+  <h3>Zutaten und ihre Eigenschaften</h3>
+  <ul>
+    <li>Jede der 16 Zutaten trägt <strong>zwei verborgene Eigenschaften</strong>: einen Aspekt mit + und einen anderen mit −, etwa Krötenschleim „Geist +, Leben −“.</li>
+    <li>Zu Beginn jeder Partie werden die Eigenschaften neu ausgelost, und zwar gleichmäßig: Jede der acht Eigenschaften kommt genau viermal vor. So ist jeder Trank in jeder Partie herstellbar.</li>
+  </ul>
+
+  <h3>Mischen</h3>
+  <ul>
+    <li>Zwei Zutaten mit <strong>einer gemeinsamen Eigenschaft</strong> ergeben deren Trank. Krötenschleim (Geist +, Leben −) und Uferkraut (Geist +, Gestalt −) ergeben einen Manatrank.</li>
+    <li>Ohne gemeinsame Eigenschaft entsteht <strong>Sud</strong> ohne Wirkung.</li>
+    <li>Haben zwei Zutaten <strong>beide Eigenschaften gemeinsam</strong> (Doppeltreffer), entsteht ein <strong>Trank mit Nebenwirkung</strong>: eine gute und eine schlechte Wirkung zugleich, etwa Wut und Gift.</li>
+    <li>Ein Paar ergibt in einer Partie immer dasselbe. Was einmal gelungen ist, ist ein festes Rezept.</li>
+  </ul>
+
+  <h3>Forschen und Erproben</h3>
+  <ul>
+    <li><strong>Der Alchemist forscht von selbst</strong>, ohne Zutaten zu verbrauchen: in festem Takt (Arbeitswert alle 2 Minuten) legt er eine Eigenschaft einer Zutat frei, die die Stadt schon gefunden hat. Höchstens eine Eigenschaft je Zutat; die zweite findet man nur durch Brauen.</li>
+    <li>Der Lord wählt: früh mit Unbekanntem brauen (schnell, aber jeder zweite Versuch ist Sud) oder warten, bis Eigenschaften bekannt sind (langsamer, kaum Verlust). Simulation: Mit einer bekannten Eigenschaft je Zutat sind alle acht Tränke im Mittel nach 8 Versuchen entdeckt, ohne Forschung nach 18–20.</li>
+    <li>Ein neu gebrauter Trank ist <strong>unbekannt</strong>. Nur der Lord entscheidet, wie er erprobt wird: <strong>an einem eigenen Helden</strong> (der trinkt ihn) oder <strong>an einem Feind</strong> (ein Held wirft ihn auf das nächste Ziel). Helden erproben nie von selbst. Gefangene gibt es nicht.</li>
+    <li>Das <strong>Notizbuch</strong> zeigt je Zutat die bekannten Eigenschaften, je Paar das Ergebnis als farbiges ± (auch Sud) und die entdeckten Rezepte. Was nach den Ergebnissen nicht mehr möglich ist, streicht es.</li>
+  </ul>
+
+  <h3>Freigabe, Herstellung und Verkauf</h3>
+  <ul>
+    <li>Der Lord <strong>gibt entdeckte Rezepte im Notizbuch frei</strong> und stellt je Rezept einen Höchstvorrat ein.</li>
+    <li>Der Alchemist braut freigegebene Rezepte von selbst, sobald beide Zutaten im Lager liegen und der Vorrat unter dem Höchstwert ist. Jeder Trank verbraucht zwei Zutaten; brauchen zwei Rezepte dieselbe Zutat, entscheidet die Reihenfolge der Freigabe.</li>
+    <li>Die Tränke stehen im Alchemiehaus zum Verkauf. Helden kaufen sie mit eigenem Gold, ein Anteil geht an die Stadt.</li>
+    <li>Bekannte Tränke setzen Helden selbst ein: stärkende trinken sie, schwächende werfen sie auf Feinde, und zwar dort, wo es sich lohnt (Höhle, Instanz, Boss, Feindhelden). Einen bekannten stärkenden Trank werfen sie nie auf einen Feind.</li>
+    <li>Tränke aus der Beute werden seltener, damit sich das Brauen lohnt. Auch der Computergegner forscht, braut und erprobt.</li>
+  </ul>
+  <p>Offen: Name des Alchemiehauses beim Ewigen Berg; Trankpreise, Stadtanteil, Wirkwerte und Forschungstakt sind Arbeitswerte im Balancing.</p>
 </section>
 
 <section id="zauberwerkstatt">
