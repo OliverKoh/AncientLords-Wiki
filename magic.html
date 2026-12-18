@@ -51,7 +51,7 @@
     </div>
   </aside>
   <main class="main detailseite">
-<header class="page-head"><div><h1>10 – Magie, Alchemie, Runen</h1><p>Drei arkane Systeme sollen dem Spiel Tiefe geben. Alle drei sind Zielbild und noch nicht im Spiel.</p></div></header>
+<header class="page-head"><div><h1>10 – Magie, Alchemie, Runen</h1><p>Zauberkunst, Alchemie und die Zauberwerkstatt (bei der Tiefenschmiede: Runenwerkstatt) geben dem Spiel Tiefe. Alle drei sind Zielbild und noch nicht im Spiel.</p></div></header>
 <section id="zauberkunst">
   <h2>Zauberkunst <span class="badge concept">Konzept</span></h2>
   <img class="card-image" src="assets/img/magic.png" alt="Mockup: Zauberwerkstatt mit sieben Phiolen"/>
@@ -71,10 +71,44 @@
   <p>Offen: Verkauft die Zauberakademie fertige Zauber oder den Zugang zum Lernen? Wie greifen Kauf, Forschung und Lernen ineinander?</p>
 </section>
 
+<section id="zutaten">
+  <h2>Zutaten <span class="badge concept">Konzept</span></h2>
+  <p>Alchemie und Zauberwerkstatt schöpfen aus <strong>einem gemeinsamen Zutatenlager</strong> der Stadt (Oliver, 18.12.2026). Zutaten kommen aus drei Quellen:</p>
+  <ul>
+    <li><strong>Beute:</strong> Monster lassen Zutaten fallen. Die Loottabellen behalten daneben die Trophäen: Felle, Zähne und Klauen bleiben eigene Fundstücke, die der Wirt gegen Gold tauscht und die später als Werkstoff dienen (etwa: ein Jäger baut in einer Quest einen epischen Bogen aus Fell, Holz, Sehnen und einem bestimmten Trank).</li>
+    <li><strong>Fundstellen:</strong> Kleine Pflanzen und Kristalle wachsen je nach Gelände auf der Karte. Helden pflücken sie im Vorbeigehen, wenn kein Feind nah ist; nach ein bis zwei Spieltagen wachsen sie nach.</li>
+    <li><strong>Truhen:</strong> Eine zerstörte Höhle oder Instanz gibt sicher eine Zutat, mindestens selten.</li>
+  </ul>
+  <p>Kommt ein Held heim, liefert er seine Zutaten beim Alchemisten (bei der Tiefenschmiede in der Runenwerkstatt) ab und erhält einen kleinen Finderlohn aus der Stadtkasse. Brauen und Weben übernimmt der Lord im Werkstattfenster.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Zutat</th><th scope="col">Woher</th><th scope="col">Seltenheit</th><th scope="col">Element</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Wolfsspeichel</th><td>Wolf</td><td>gewöhnlich</td><td>Natur</td></tr>
+      <tr><th scope="row">Worgblut</th><td>Worg</td><td>gewöhnlich</td><td>Dunkel</td></tr>
+      <tr><th scope="row">Krötenschleim</th><td>Riesenkröte</td><td>gewöhnlich</td><td>Natur</td></tr>
+      <tr><th scope="row">Schleimgallert</th><td>Schleim</td><td>gewöhnlich</td><td>Frost</td></tr>
+      <tr><th scope="row">Bärengalle</th><td>Braunbär</td><td>selten</td><td>Stein</td></tr>
+      <tr><th scope="row">Krokodilträne</th><td>Krokodil</td><td>selten</td><td>Frost</td></tr>
+      <tr><th scope="row">Spinnensekret</th><td>Spinnen (Spinnenhöhle)</td><td>selten</td><td>Dunkel</td></tr>
+      <tr><th scope="row">Knochenstaub</th><td>Skelette</td><td>gewöhnlich</td><td>Tod</td></tr>
+      <tr><th scope="row">Grabwachs</th><td>Ghul, Zombie</td><td>gewöhnlich</td><td>Tod</td></tr>
+      <tr><th scope="row">Seelenasche</th><td>Lich, Wraith (Instanz-Bosse)</td><td>episch</td><td>Tod</td></tr>
+      <tr><th scope="row">Höhlenpilz</th><td>an jeder Monsterhöhle; Höhlenbewohner tragen ihn manchmal</td><td>gewöhnlich</td><td>Dunkel</td></tr>
+      <tr><th scope="row">Uferkraut</th><td>Fundstellen an Fluss und Teich</td><td>gewöhnlich</td><td>Frost</td></tr>
+      <tr><th scope="row">Waldmoos</th><td>Fundstellen im Wald</td><td>gewöhnlich</td><td>Natur</td></tr>
+      <tr><th scope="row">Feuerblüte</th><td>Fundstellen an sonnigen Hängen</td><td>selten</td><td>Feuer</td></tr>
+      <tr><th scope="row">Sonnentau</th><td>Fundstellen auf offenen Wiesen</td><td>selten</td><td>Licht</td></tr>
+      <tr><th scope="row">Glimmerkristall</th><td>Fundstellen an Felsen und Bergrand</td><td>selten</td><td>Stein</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Erste Fassung, von Oliver am 18.12.2026 für gut befunden. Bilder der Zutaten liefert Oliver.</p>
+</section>
+
 <section id="alchemie">
   <h2>Alchemie <span class="badge concept">Konzept</span></h2>
-  <img class="card-image" src="assets/img/alchemy.png" alt="Mockup: Alchemie"/>
-  <p>Auf ihren Streifzügen finden Helden seltene Kräuter, Pilze und Hölzer. Der Alchemist mischt je zwei Zutaten zu einem Trank, dessen Wirkung zunächst unbekannt ist. Vorbild ist das Brettspiel <em>Die Alchemisten</em>: Jede Zutat hat verborgene Eigenschaften, jeder Versuch verrät etwas über sie, und die Zuordnung wird jede Partie neu ausgelost. Der Gott kann einen Trank an einem Helden oder einem Gefangenen erproben lassen; Nebenwirkungen und sinkende Moral sind möglich. Erforschte Tränke verkauft der Alchemist, ein Anteil geht an die Stadt.</p>
+  <img class="card-image" src="assets/img/alchemie-mockup.webp" alt="Mockup: Alchemie mit Zutaten-Inventar, Kessel und alchemistischem Notizbuch"/>
+  <p>Der Lord mischt im Alchemiefenster je zwei Zutaten zu einem Trank, dessen Wirkung zunächst unbekannt ist. Vorbild ist das Brettspiel <em>Die Alchemisten</em>: Jede Zutat hat verborgene Eigenschaften, jeder Versuch verrät etwas über sie, und die Zuordnung wird jede Partie neu ausgelost. Das <strong>alchemistische Notizbuch</strong> hält in einer Tafel Zutat gegen Zutat fest, welche Paare schon versucht wurden und was herauskam (+ oder −); darunter stehen die entdeckten Rezepte. Der Gott kann einen Trank an einem Helden oder einem Gefangenen erproben lassen; Nebenwirkungen und sinkende Moral sind möglich. Erforschte Tränke verkauft der Alchemist an die Helden, ein Anteil geht an die Stadt.</p>
+  <p><strong>Die Tiefenschmiede hat keine Alchemie</strong> (Oliver, 18.12.2026). Ihre Zutaten fließen allein in die Runenwerkstatt.</p>
   <div class="grid cols-3">
     <div class="card"><img class="card-image" src="assets/img/trank-staerkung.jpg" alt="Stärkungstrank"/><div class="card-body"><strong>Stärkung</strong> · mehr Angriffsschaden</div></div>
     <div class="card"><img class="card-image" src="assets/img/trank-heilung.jpg" alt="Heiltrank"/><div class="card-body"><strong>Heilung</strong> · füllt Lebenspunkte</div></div>
@@ -86,14 +120,15 @@
     <div class="card"><img class="card-image" src="assets/img/trank-gift.jpg" alt="Gift"/><div class="card-body"><strong>Gift</strong> · Schaden über Zeit</div></div>
     <div class="card"><img class="card-image" src="assets/img/trank-explosion.jpg" alt="Explosionstrank"/><div class="card-body"><strong>Explosion</strong> · Flächenschaden</div></div>
   </div>
-  <p>Offen: Bringt ein Held eine Zutat zum Alchemisten oder opfert er sie dem Gott?</p>
+  <p class="muted">Tränke aus der Beute werden seltener, sobald gebraut wird, damit sich das Brauen lohnt. Auch der Computergegner braut.</p>
 </section>
 
-<section id="runen">
-  <h2>Runenwerkstatt <span class="badge concept">Konzept</span></h2>
-  <img class="card-image" src="assets/img/runes.png" alt="Mockup: Runenwerkstatt"/>
-  <p>Runen sind die handwerklich-magische Schiene der Tiefenschmiede: Runen entschlüsseln, drei zu einem Spruch kombinieren und in Waffen oder Rüstungen gravieren.</p>
-  <p>Offen: Wie viele Runenkategorien gibt es, gibt es Seltenheitsstufen, was passiert bei instabilen Sprüchen, und wer führt Entwurf und Gravur aus?</p>
+<section id="zauberwerkstatt">
+  <h2>Zauberwerkstatt und Runenwerkstatt <span class="badge concept">Konzept</span></h2>
+  <img class="card-image" src="assets/img/zauberwerkstatt-mockup.webp" alt="Mockup: Zauberwerkstatt mit Zutaten-Inventar, Runenkreis, Buch der Arkansigillen und bekannten Zaubern"/>
+  <p>In der Zauberwerkstatt webt der Lord aus <strong>drei Zutaten</strong> eine Zauberschriftrolle. Jede Zutat trägt ein Element (eine der sieben Magierichtungen), einen Primär- und einen Sekundäreffekt; das <strong>Buch der Arkansigillen</strong> sammelt, was über die Zutaten bekannt ist. Gelungene Zauber erhalten einen Namen und stehen unter „Bekannte Zauber“.</p>
+  <p>Bei der Tiefenschmiede heißt die Zauberwerkstatt <strong>Runenwerkstatt</strong>: gleiche Aufgabe, eigener Name, so wie der Zwergenschurke beim Ewigen Berg Felsenpirscher heißt (Oliver, 18.12.2026).</p>
+  <p>Offen: Wer setzt die Zauberschriftrollen ein, und wie hängen sie mit Glaube und dem Erlernen der Magierichtungen zusammen? Werden Runen zusätzlich in Waffen und Rüstungen graviert?</p>
 </section>
 <p class="footer">Stand 12.12.2026 · Neuaufbau</p>
   </main>
