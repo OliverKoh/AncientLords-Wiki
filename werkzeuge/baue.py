@@ -7,7 +7,12 @@ Jede Quelldatei beginnt mit zwei Kopfzeilen:
 danach folgt der Seiteninhalt als HTML (Abschnitte). Navigation, Rahmen und Fußzeile kommen von hier,
 damit alle Seiten gleich aussehen und die Navigation überall stimmt.
 
+Bildplätze: {{bild:fraktionen/ewiger-berg/golem|Golem}} wird zum Bild, sobald unter assets/img/ eine Datei
+fraktionen/ewiger-berg/golem.webp (oder .jpg, .png) liegt. Fehlt sie, bleibt der Platz leer. So lassen sich
+Bilder von Einheiten und Gebäuden nachliefern, ohne die Quellen anzufassen: Datei ablegen, neu bauen.
+
 Aufruf aus dem Repository-Stamm:  python3 werkzeuge/baue.py
+Fehlende Bilder auflisten:        python3 werkzeuge/baue.py --bilder
 """
 import html
 import pathlib
@@ -28,8 +33,16 @@ NAVIGATION = [
         ("neutrale-gegner.html", "06", "Monster, Höhlen, Wellen"),
         ("uiux.html", "07", "Bedienung"),
     ]),
+    ("Die sechs Völker", [
+        ("factions.html", "08", "Fraktionen im Überblick"),
+        ("tiefenschmiede.html", "8.1", "Tiefenschmiede"),
+        ("ewiger-berg.html", "8.2", "Ewiger Berg"),
+        ("goldene-ordnung.html", "8.3", "Goldene Ordnung"),
+        ("namenloser-schrecken.html", "8.4", "Namenloser Schrecken"),
+        ("stimme-der-ahnen.html", "8.5", "Stimme der Ahnen"),
+        ("uralte-brut.html", "8.6", "Uralte Brut"),
+    ]),
     ("Welt und Konzepte", [
-        ("factions.html", "08", "Fraktionen"),
         ("kartenwelt.html", "09", "Kartenwelt"),
         ("magic.html", "10", "Wunder, Magie, Alchemie"),
         ("multiplayer.html", "11", "Spielmodi"),
@@ -119,6 +132,22 @@ def weiterleitung(ziel):
 """
 
 
+BILDPLATZ = re.compile(r"\{\{bild:([^|}]+)\|([^}]*)\}\}")
+BILDENDUNGEN = ("webp", "jpg", "png")
+
+
+def setze_bilder(inhalt, fehlend):
+    """Ersetzt Bildplätze durch das Bild, wenn es schon vorliegt; fehlende Pfade landen in der Liste."""
+    def ersetze(treffer):
+        pfad, alt = treffer.group(1).strip(), treffer.group(2).strip()
+        for endung in BILDENDUNGEN:
+            if (STAMM / "assets" / "img" / f"{pfad}.{endung}").exists():
+                return f'<img class="card-image" src="assets/img/{pfad}.{endung}" alt="{html.escape(alt)}"/>'
+        fehlend.append(pfad)
+        return ""
+    return BILDPLATZ.sub(ersetze, inhalt)
+
+
 def lies_quelle(pfad):
     text = pfad.read_text(encoding="utf-8")
     kopf, _, inhalt = text.partition("\n---\n")
@@ -131,8 +160,10 @@ def main():
     fehlend = [d for d in dateien if not (STAMM / "quellen" / d).exists()]
     if fehlend:
         sys.exit("Quellen fehlen: " + ", ".join(fehlend))
+    fehlende_bilder = []
     for datei in dateien:
         titel, einleitung, inhalt = lies_quelle(STAMM / "quellen" / datei)
+        inhalt = setze_bilder(inhalt, fehlende_bilder)
         (STAMM / datei).write_text(seite(datei, titel, einleitung, inhalt, startseite=datei == "index.html"), encoding="utf-8")
     for alt, ziel in WEITERLEITUNGEN.items():
         (STAMM / alt).write_text(weiterleitung(ziel), encoding="utf-8")
@@ -153,6 +184,11 @@ def main():
             if not bild.startswith("http") and not (STAMM / bild).exists():
                 probleme.append(f"{datei}: Bild fehlt {bild}")
     print(f"{len(dateien)} Seiten, {len(WEITERLEITUNGEN)} Weiterleitungen gebaut.")
+    if fehlende_bilder:
+        print(f"{len(fehlende_bilder)} Bildplätze sind noch leer (Liste: --bilder).")
+        if "--bilder" in sys.argv:
+            for pfad in fehlende_bilder:
+                print("  assets/img/" + pfad + ".webp")
     for p in probleme:
         print("PROBLEM", p)
     return 1 if probleme else 0

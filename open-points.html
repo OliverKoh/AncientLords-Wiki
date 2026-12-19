@@ -28,9 +28,18 @@
 <a href="neutrale-gegner.html"><span class="num">06</span><span>Monster, Höhlen, Wellen</span></a>
 <a href="uiux.html"><span class="num">07</span><span>Bedienung</span></a>
 </nav>
+<div class="nav-title">Die sechs Völker</div>
+<nav class="nav" aria-label="Die sechs Völker">
+<a href="factions.html"><span class="num">08</span><span>Fraktionen im Überblick</span></a>
+<a href="tiefenschmiede.html"><span class="num">8.1</span><span>Tiefenschmiede</span></a>
+<a href="ewiger-berg.html"><span class="num">8.2</span><span>Ewiger Berg</span></a>
+<a href="goldene-ordnung.html"><span class="num">8.3</span><span>Goldene Ordnung</span></a>
+<a href="namenloser-schrecken.html"><span class="num">8.4</span><span>Namenloser Schrecken</span></a>
+<a href="stimme-der-ahnen.html"><span class="num">8.5</span><span>Stimme der Ahnen</span></a>
+<a href="uralte-brut.html"><span class="num">8.6</span><span>Uralte Brut</span></a>
+</nav>
 <div class="nav-title">Welt und Konzepte</div>
 <nav class="nav" aria-label="Welt und Konzepte">
-<a href="factions.html"><span class="num">08</span><span>Fraktionen</span></a>
 <a href="kartenwelt.html"><span class="num">09</span><span>Kartenwelt</span></a>
 <a href="magic.html"><span class="num">10</span><span>Wunder, Magie, Alchemie</span></a>
 <a href="multiplayer.html"><span class="num">11</span><span>Spielmodi</span></a>
@@ -102,6 +111,11 @@
       <tr><td>19.12.2026</td><td>Jedes Gebäude nur einmal, drei Stufen. Das Haupthaus ist ein normales Gebäude ohne Schadensgrenze; Reparieren kostet Gold. Die Gebäudearten werden als Ganzes überarbeitet.</td><td>Oliver</td></tr>
       <tr><td>19.12.2026</td><td>Fahnen sind teuer und selten; in erster Linie entscheiden die Helden. Kämpfe zwischen den Helden der Völker auf der Karte bleiben.</td><td>Oliver</td></tr>
       <tr><td>19.12.2026</td><td>Uralte Brut: Urhörner und Raptoren werden im Stall gezüchtet. Stimme der Ahnen: Der Maskenschnitzer kommt erst mit einem Mechanik-Ort, seine Masken haben kein eigenes Modell.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Das Wiki bekommt je Volk ein eigenes Kapitel mit Aspekten, Spielprinzip, Stärken, Schwächen, Einheiten und Gebäuden (8.1 bis 8.6). Dort werden später die Bilder eingebunden.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Gebäudekonzept für alle sechs Völker (siehe <a href="economy.html#bedarf">Gebäude je Volk</a>): Haupthaus, Taverne, zwei Hauptaspekt-Gebäude, ein Nebenaspekt-Gebäude, drei Mischgebäude, Turm. Jede Stufe bringt ihren Aspekt dazu, nichts geht beim Ausbau verloren: 8, 16 und 24 Aspekte je Volk.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Der Ausbau ist gestaffelt, das Haupthaus kostet am meisten, und kein Gebäude steht höher als das Haupthaus. Türme sind teuer.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Zweite Bindung: Ein Werkstück des Tüftlers bindet 1 Mechanik, ein Urhorn oder Raptorenrudel der Brut 1 Gift.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Die Tiefenschmiede braut Tränke und hat keine Zauberwerkstatt, der Ewige Berg hat die Zauberwerkstatt und keine Tränke. Das hebt „Tiefenschmiede ohne Alchemie“ vom 18.12.2026 auf.</td><td>Oliver</td></tr>
     </tbody>
   </table></div>
   <p class="muted">Die vollständige Liste mit allen technischen Entscheidungen steht im Spiel-Repository unter <code>Doku/Neuaufbau.md</code>.</p>
@@ -113,10 +127,17 @@
     <thead><tr><th scope="col">Thema</th><th scope="col">Frage</th><th scope="col">Wann</th></tr></thead>
     <tbody>
       <tr><th scope="row">Aspekte der Klassen</th><td>Der Aspektbedarf der Zusatzklassen von Goldener Ordnung, Namenlosem Schrecken und Uralter Brut ist ein Vorschlag (außer Sonnenarchitektin). Der Hüter der Tiefenschmiede kostet jetzt Eisen und Tod, seine Fähigkeiten sind aber Naturmagie.</td><td>als Nächstes</td></tr>
-      <tr><th scope="row">Gebäude</th><td>Was liefert das Haupthaus, wie viele Aspekte bringt ein Gebäude, wie unterscheiden sich Haupt- und Nebenaspekt in der Menge? Welche Gebäude bekommt jedes Volk, was kosten sie, was bringt jede Stufe? Erste Rechnung unter <a href="economy.html#bedarf">Gebäudebedarf</a>.</td><td>als Nächstes</td></tr>
-      <tr><th scope="row">Ungenutzte Hauptaspekte</th><td>Mechanik bei der Tiefenschmiede und Gift bei der Brut braucht keine Grundklasse. Sollen Werkstücke Mechanik und Stalltiere Gift binden („zweite Bindung“)?</td><td>mit den Gebäuden</td></tr>
+      <tr><th scope="row">Gebäude: Aufgaben</th><td>Was verbessert Stufe 2 und 3 an der Aufgabe eines Gebäudes? Welche Aufgabe bekommt das dritte Mischgebäude jedes Volkes (Runenkreis, Steinkreis, Kapelle, Obelisk, Stele), das bisher nur Aspekte liefert?</td><td>als Nächstes</td></tr>
+      <tr><th scope="row">Gebäude: Glaube</th><td>Welches Gebäude liefert Glaube? Im Spiel ist es der Tempel (+1 je Spieltag); im Gebäudekonzept verkaufen die Heilig-Gebäude Schmuck. Annahme bis zur Entscheidung: Das Heilig-Gebäude liefert weiter Glaube.</td><td>als Nächstes</td></tr>
+      <tr><th scope="row">Gebäude: Tiefenschmiede</th><td>Die Tüftlerwerkstatt stellt Tränke her. Wo kauft man die mechanischen Aufsätze, das Sonderding der Zwerge? Vorschlag: Aufsätze in der Tüftlerwerkstatt, Brauen und Verkauf der Tränke im Großen Brauhaus. Wo spezialisieren sich die Helden, wenn die Clanhalle das Haupthaus ist? Und: Die Gebäude der Tiefenschmiede nutzt auch die Einführung, deren Texte Schmiede, Jägerhalle und Zwergentempel nennen. Gilt die Umstellung dort mit, oder erst mit der neuen Einführung?</td><td>als Nächstes</td></tr>
+      <tr><th scope="row">Gebäude: Stimme der Ahnen</th><td>Die Gebäudeliste für drei Hauptaspekte ist ein Vorschlag: Haupthaus mit drei Aspekten je Stufe, ein Mischgebäude, kein Schattenlaub-Pavillon.</td><td>als Nächstes</td></tr>
+      <tr><th scope="row">Gebäude: Namen</th><td>„Ahnen“ steht auch im Ahnenmal der Tiefenschmiede und in der Felsenzitadelle der Ahnen des Ewigen Bergs, ist aber der Name eines eigenen Volkes. Ersetzen die neuen Namen die bisherigen des Ewigen Bergs (Wiege des Gesteins, Adergarten, Schieferhof)?</td><td>vor der Gestaltung</td></tr>
+      <tr><th scope="row">Sondergebäude</th><td>Regeln für Ahnenmal (Wiederkehr gefallener Helden), Schrein der Bergschatten (Spezialeinheiten gegen Glaube), Mausoleum der Märtyrer, Gebeinhalle (Opfern), Totem der Ahnengeister und Knochenaltar der Jäger.</td><td>mit den Besonderheiten</td></tr>
+      <tr><th scope="row">Läden</th><td>Handel mit Rüstung und Schmuck: Angebot je Gebäude und Stufe, Preise, Kaufverhalten der Helden, Wirkung von Schmuck.</td><td>eigenes Paket</td></tr>
+      <tr><th scope="row">Mauer und Tor</th><td>Jedes Volk soll eine Stadtmauer mit Tor bekommen. Preis, Lebenspunkte, Verlauf und die Wirkung auf Wellen und Wegfindung sind offen.</td><td>später</td></tr>
+      <tr><th scope="row">Heldenzahl</th><td>Bei vollem Ausbau tragen die Aspekte mehr Helden als das Ziel von 12–16 (Ewiger Berg und Stimme der Ahnen bis 24). Reicht es, dass voller Ausbau selten ist?</td><td>mit den Preisen</td></tr>
       <tr><th scope="row">Besonderheiten der Völker</th><td>Weihe (Goldene Ordnung), Furcht und Opfer (Namenloser Schrecken), Einklang (Stimme der Ahnen), Wandernest (Uralte Brut), Aufsätze (Tiefenschmiede) sind Vorschläge.</td><td>offen</td></tr>
-      <tr><th scope="row">Alchemie und Zauber</th><td>Nach Olivers Tabelle hat der Ewige Berg keine Alchemie; im Spiel hat nur er sie, und am 18.12.2026 hieß es „Tiefenschmiede ohne Alchemie“. Wandert die Alchemie zur Tiefenschmiede? Welches Volk bekommt eine Zauberwerkstatt?</td><td>mit den Gebäuden</td></tr>
+      <tr><th scope="row">Alchemie und Zauber</th><td>Eine Zauberwerkstatt haben bisher nur Ewiger Berg und Goldene Ordnung. Namenloser Schrecken und Stimme der Ahnen haben Mystik und Magier, aber keine. Bekommen sie eine, etwa im Verbotenen Skriptorium und im Zirkel der Sternenseher?</td><td>mit der Zauberwerkstatt</td></tr>
       <tr><th scope="row">Namenloser Schrecken</th><td>Skelett, Zombie, Todesritter und Vampir sind neutrale Monster, „Gruftwächter“ heißt schon ein Gegner der Kampagne. Gehören sie künftig zum Schrecken, oder bekommt er eigene Einheiten und Namen?</td><td>vor der Gestaltung</td></tr>
       <tr><th scope="row">Stimme der Ahnen</th><td>Startbiom (Vorschlag: Steppe oder Hochland), neues Wappen, Rolle in der Geschichte der Kampagne.</td><td>vor der Gestaltung</td></tr>
       <tr><th scope="row">Wellen</th><td>Wie verhindert man, dass eine große Welle und ein Angriff der Helden gleichzeitig eintreffen und die Partie auf einen Schlag entscheiden? Bekommt jedes Volk unterschiedlich wertvolle Verstärkung? Gehört jede Burg fest einem Lord?</td><td>mit Gläubigen und Aufträgen</td></tr>
