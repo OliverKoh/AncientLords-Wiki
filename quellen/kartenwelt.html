@@ -1,19 +1,53 @@
 titel: 09 – Kartenwelt
-einleitung: Ein Volk beginnt in seiner eigenen Landschaft. Von dort ziehen Helden hinaus, finden ihren Weg durchs Gelände und entdecken, was im Nebel liegt.
+einleitung: Von der Stadt ziehen Helden hinaus, erobern Kartenorte, treffen auf Wellen und entdecken, was im Nebel liegt.
 ---
 <section id="stand">
   <h2>Aktueller Stand <span class="badge fixed">Im Spiel</span></h2>
-  <p>Gespielt wird auf einer ebenen Testfläche von 100 × 100 m mit einigen Felsblöcken, der Stadt im Süden, zwei Monsterhöhlen und einem Monsterlager im Norden. Helden und Monster finden ihre Wege selbst um Felsen, Gebäude und Höhlen herum. Felsen, Gebäude und Höhlen verdecken die Sicht.</p>
-  <p>Aus Version 0.1.1 liegt eine Geländeszene „Flusstal“ (600 × 600 m mit Fluss und drei Furten) vor, die im Neuaufbau noch nicht genutzt wird.</p>
+  <ul>
+    <li><strong>Kampagne:</strong> Mission 1 spielt auf einem gestalteten Gelände von 300 × 300 m (siehe <a href="kampagne.html#level1">Mission 1</a>).</li>
+    <li><strong>Gefecht:</strong> Zwei Städte liegen sich spiegelgleich gegenüber. Dazwischen liegen Höhlen, Instanzen und Kartenorte.</li>
+  </ul>
+  <p>Helden und Monster finden ihre Wege selbst um Felsen, Gebäude und Höhlen herum. Felsen, Gebäude und Höhlen verdecken die Sicht.</p>
+</section>
+
+<section id="kartenorte">
+  <h2>Kartenorte <span class="badge fixed">Im Spiel</span></h2>
+  <p>Kartenorte sind Plätze auf der Karte, die Aspekte liefern, solange du sie hältst. Sie funktionieren wie Fahnenraub: Wer sie einnimmt, dem gehören sie, bis ein anderer sie ihm nimmt. Ob ein Held einen Ort verteidigt, entscheidet er selbst.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Ort</th><th scope="col">Aspekt</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Eisenbruch</th><td>Eisen</td></tr>
+      <tr><th scope="row">Arkaner Nexus</th><td>Mystik</td></tr>
+      <tr><th scope="row">Wilder Hain</th><td>Natur</td></tr>
+      <tr><th scope="row">Ahnenschrein</th><td>Heilig</td></tr>
+      <tr><th scope="row">Schattenspalt</th><td>Schatten</td></tr>
+      <tr><th scope="row">Giftmoor</th><td>Gift</td></tr>
+      <tr><th scope="row">Knochenfeld</th><td>Tod</td></tr>
+      <tr><th scope="row">Zahnradruine</th><td>Mechanik</td></tr>
+      <tr><th scope="row">Goldmine <span class="badge open">Geplant</span></th><td>kein Aspekt; 15 Gold je Ausschüttung (siehe <a href="resources.html#ausschuettung">Wirtschaft</a>)</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><strong>Einnehmen:</strong> Helden einer Seite müssen allein im Umkreis stehen, 15 Sekunden an einem herrenlosen Ort, 30 Sekunden an einem feindlichen. Stehen Helden beider Seiten dort, ruht die Eroberung. Ist niemand dort, schwindet der Fortschritt.</li>
+    <li><strong>Verteilung im Gefecht:</strong> In der Mitte liegt ein Ort mit zwei Aspekten, dazu spiegelgleiche Paare auf beiden Seiten. Es kommen nur Aspekte vor, die eine Klasse der beiden Völker braucht.</li>
+    <li><strong>Anzeige:</strong> Ein Fahnenmast mit Ring; die Fahne trägt die Farbe des Besitzers (grau herrenlos, blau, rot) und steigt mit dem Fortschritt. Das gestaltete Modell folgt.</li>
+    <li><span class="badge open">Geplant</span> Neben eroberten Orten darf der Lord Wachtürme und Mauern bauen.</li>
+  </ul>
+</section>
+
+<section id="burgen">
+  <h2>Neutrale Burgen <span class="badge open">Geplant</span></h2>
+  <p>Links und rechts auf der Gefechtskarte stehen zwei prächtige neutrale Burgen. Sie lassen sich nicht angreifen. Jede ist der Sammelplatz eines Lords: Von dort ziehen zweimal am Tag seine Wellen über die Kartenmitte zum Gegner (siehe <a href="neutrale-gegner.html#wellen">Wellen</a>). Der Weg der Wellen führt an Kartenorten vorbei, sodass Helden, Wellen und Fahnenraub aufeinandertreffen.</p>
+  <p class="muted">Bis das Modell da ist, steht ein Platzhalter.</p>
 </section>
 
 <section id="lebendige-welt">
   <h2>Eine lebendige Karte <span class="badge open">Geplant</span></h2>
-  <p>Die Karte ist der nächste große Gestaltungsschritt nach Loot, Optik, Fähigkeiten und Instanzen. Ziele:</p>
+  <p>Ziele für die Gestaltung der Karten:</p>
   <ul>
     <li>Abwechslungsreiche Landschaft mit Höhen, Flüssen und Furten, Wäldern und Lichtungen.</li>
     <li>Keine erkennbaren Kartenränder: Gelände und Horizont gehen weiter, auch wenn man dort nicht hingehen kann.</li>
-    <li>Orte, die Geschichten erzählen: Ruinen, Schreine, Lager, Höhlen, Instanzen.</li>
+    <li>Orte, die Geschichten erzählen: Ruinen, Schreine, Lager, Höhlen, Instanzen und Kartenorte.</li>
     <li>Darauf aufbauend Leveldesign und Story für die Kampagne.</li>
   </ul>
 </section>

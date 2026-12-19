@@ -1,9 +1,22 @@
 titel: 11 – Spielmodi
-einleitung: Bis zu vier Spieler sollen gegeneinander oder miteinander antreten. Der Einzelspieler kommt zuerst, das Zusammenspiel wird früh technisch abgesichert.
+einleitung: Kampagne, Gefecht gegen einen lernenden Computer und später bis zu vier Spieler gegeneinander oder miteinander.
 ---
 <section id="stand">
   <h2>Aktueller Stand <span class="badge fixed">Im Spiel</span></h2>
-  <p>Gespielt wird im Einzelspieler auf einer Testkarte. Die Spiellogik ist von Anfang an so gebaut, dass sie sich über das Netz abgleichen lässt: Sie rechnet in festen Schritten von 20 pro Sekunde und erzielt mit demselben Startwert immer dasselbe Ergebnis.</p>
+  <p>Spielbar sind die Kampagne (Einführung und Mission 1) und das Gefecht gegen den Computer. Die Spiellogik ist von Anfang an so gebaut, dass sie sich über das Netz abgleichen lässt: Sie rechnet in festen Schritten von 20 pro Sekunde und erzielt mit demselben Startwert immer dasselbe Ergebnis.</p>
+</section>
+
+<section id="gefecht">
+  <h2>Gefecht gegen den Computer <span class="badge fixed">Im Spiel</span></h2>
+  <p>Im Hauptmenü unter „Gefecht“ wählst du dein Volk und das des Computers (Tiefenschmiede oder Ewiger Berg) und seine Stufe: Bauer, Soldat, Feldherr oder König. Beide Städte nutzen Aspekte und Kartenorte; Sieg und Niederlage richten sich nach Haupthaus und Glauben (siehe <a href="gameplay.html#spielende">Spielende</a>).</p>
+  <h3>Ein Gegner, der lernt</h3>
+  <ul>
+    <li><strong>Strategien statt Drehbuch:</strong> Der Computer spielt nach einem Satz von Zahlen: ab wie vielen Helden und welcher Stufe er angreift, wie viel er erkundet und ausbaut, wie viele Türme er baut, wie viel er in Höhlen wagt und auf welche Aspekte er sich stützt. Fünf Startprofile (Ansturm, Spezialisten, Breit, Veteranen, Bollwerk) sind nur Ausgangspunkte.</li>
+    <li><strong>Aus Partien lernen:</strong> Nach jeder Partie verbucht er Sieg oder Niederlage für die gespielte Variante, getrennt nach Gegner (Volk, Mensch oder Computer). Vor der nächsten Partie wählt er eher, was sich bewährt hat, verändert erfolgreiche Varianten leicht und lässt schwache fallen. Der König nimmt öfter das Beste, der Bauer probiert mehr aus.</li>
+    <li><strong>In der Partie anpassen:</strong> Wird er früh angegriffen, ist sein Gegner schwach oder baut er viele Türme, verschiebt er seine Pläne.</li>
+    <li><strong>Erkunden:</strong> Er sucht die feindliche Stadt zuerst dort, wo sie nach der spiegelgleichen Karte liegen muss, dann fächerförmig.</li>
+  </ul>
+  <p><span class="badge open">Geplant</span> Der Computer kauft Söldner, nutzt Wellen und wählt Wunder.</p>
 </section>
 
 <section id="modi">
@@ -13,6 +26,7 @@ einleitung: Bis zu vier Spieler sollen gegeneinander oder miteinander antreten. 
     <thead><tr><th scope="col">Modus</th><th scope="col">Beschreibung</th></tr></thead>
     <tbody>
       <tr><th scope="row">Kampagne</th><td>Story-Missionen allein</td></tr>
+      <tr><th scope="row">Gefecht</th><td>Freie Partie gegen den Computer, mit Wellen, Söldnern und Wundern</td></tr>
       <tr><th scope="row">Koop-Kampagne</th><td>Die Kampagne zu zweit in einer gemeinsamen Stadt (siehe <a href="#gemeinsame-stadt">Konzept</a>)</td></tr>
       <tr><th scope="row">Gewertet 1 gegen 1</th><td>Einzelspieler gegeneinander, mit Rangliste</td></tr>
       <tr><th scope="row">Gewertet 2 gegen 2</th><td>Zweierteams; fällt ein Haupthaus, verliert das Team gemeinsam</td></tr>
@@ -32,7 +46,7 @@ einleitung: Bis zu vier Spieler sollen gegeneinander oder miteinander antreten. 
   <p>Idee von Oliver (05.12.2026): Im Koop bauen beide Spieler <em>eine</em> Stadt. Das erzwingt echtes Miteinander statt zweier Einzelspiele nebeneinander.</p>
   <ul>
     <li>Jeder Spieler wählt eine Fraktion, es gibt aber nur ein gemeinsames Haupthaus. Fällt es, ist die Partie für beide verloren.</li>
-    <li>Gold und Rohstoffe gehören beiden.</li>
+    <li>Gold und Glaube gehören beiden.</li>
     <li>Jeder baut nur die Gebäude seiner Fraktion. Welche Helden die Stadt bekommt, hängt also davon ab, dass beide ihren Teil beitragen.</li>
     <li>Der Startplatz ist größer als im Einzelspiel, damit zwei Bauherren Platz haben.</li>
     <li>Aushänge: Helden folgen bevorzugt den Aushängen ihres eigenen Spielers, denen des Mitspielers nur ab und zu (Oliver, 05.12.2026). Wie oft, regelt später die Persönlichkeit.</li>

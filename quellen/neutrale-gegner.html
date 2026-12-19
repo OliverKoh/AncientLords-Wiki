@@ -1,6 +1,40 @@
-titel: 06 – Monster und Höhlen
-einleitung: Monster hausen in Höhlen, streifen durch ihr Revier und greifen an, was sie sehen – Helden, Arbeiter, den Steuereintreiber und deine Gebäude.
+titel: 06 – Monster, Höhlen und Wellen
+einleitung: Monster hausen in Höhlen und Instanzen und greifen an, was sie sehen. Zweimal am Tag ziehen Wellen aus neutralen Burgen zum Gegner, verstärkt mit Söldnern, die du kaufst.
 ---
+<section id="wellen">
+  <h2>Wellen <span class="badge open">Geplant</span></h2>
+  <p>Zweimal am Tag (alle 240 Sekunden) bricht aus jeder der beiden <a href="kartenwelt.html#burgen">neutralen Burgen</a> eine Welle auf und zieht zum Haupthaus des Gegners. Unterwegs greift sie an, was ihr begegnet: Helden, Arbeiter, Kartenorte und Gebäude. Die erste Welle kommt nach einem halben Tag.</p>
+  <ul>
+    <li><strong>Grundwelle:</strong> Jede Burg schickt neutrale Kämpfer, am ersten Tag vier, je Tag einer mehr, höchstens acht. Beide Seiten bekommen gleich starke Grundwellen.</li>
+    <li><strong>Söldner:</strong> Was du dazukaufst, zieht mit deiner nächsten Welle (siehe <a href="#soeldner">Söldner</a>).</li>
+    <li><strong>Fanatismus:</strong> Je volle 10 Glauben deines Lords kämpft deine Welle eine Stufe stärker, höchstens fünf Stufen. Der Glaube wird dafür nicht verbraucht (siehe <a href="gameplay.html#glaube">Glaube</a>).</li>
+    <li><strong>Beute:</strong> Welleneinheiten lassen Gold fallen, dazu manchmal Zutaten und Zauberfragmente. Für die Helden ist eine feindliche Welle also auch eine Gelegenheit.</li>
+    <li><strong>Glaube:</strong> Erreicht deine Welle die feindliche Stadt, bekommst du +1 Glauben je Einheit, +2 je zerstörtem Gebäude und +3 je erschlagenem Helden. Wehrst du eine feindliche Welle vollständig ab, bekommst du +2. Der Gegner verliert dabei keinen Glauben.</li>
+  </ul>
+  <p>Die Helden sind deine lebenden Türme: Wer die Welle abfängt, entscheidet jeder selbst nach seiner Persönlichkeit (siehe <a href="helden.html#vorlieben">Vorlieben</a>). Wachtürme und Mauern helfen ihnen.</p>
+  <p class="muted">Arbeitswerte. Wellen gibt es im Gefecht und im Mehrspieler; die Kampagne nutzt eigene Angriffswellen (siehe <a href="#festung">Feldzüge</a>).</p>
+</section>
+
+<section id="soeldner">
+  <h2>Söldner <span class="badge open">Geplant</span></h2>
+  <p>In deiner Burg kaufst du mit Gold Söldner für deine nächste Welle. Jeder Söldner zieht einmal mit; wer überlebt, kämpft bis zum Ende seiner Welle weiter. So wird Gold verzögert zu Glauben: Söldner kosten Gold, das dir für Häuser fehlt, verstärken aber deine Angriffe, und erfolgreiche Angriffe bringen Glauben.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Söldner</th><th scope="col">Rolle</th><th scope="col">Gold</th><th scope="col">ab</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Schwertkämpfer</th><td>Nahkampf, solide</td><td>30</td><td>Tag 1</td></tr>
+      <tr><th scope="row">Armbrustschütze</th><td>Fernkampf hinter der Front</td><td>40</td><td>Tag 1</td></tr>
+      <tr><th scope="row">Schildträger</th><td>hält aus, zieht Angriffe auf sich</td><td>50</td><td>Tag 2</td></tr>
+      <tr><th scope="row">Kampfmagier</th><td>Flächenschaden, trifft Gruppen von Helden</td><td>60</td><td>Tag 2</td></tr>
+      <tr><th scope="row">Rammbock</th><td>Schaden an Gebäuden, wehrt sich kaum</td><td>80</td><td>Tag 3</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>Höchstens acht Söldner je Welle. Alle Völker haben dasselbe Angebot; Aspekte spielen keine Rolle.</li>
+    <li>Der Gegner sieht, wie groß deine Welle ist, aber erst beim Aufbruch, woraus sie besteht.</li>
+  </ul>
+  <p class="muted">Arbeitswerte. Namen, Werte und Modelle der Söldner folgen.</p>
+</section>
+
 <section id="verhalten">
   <h2>Wie Monster handeln <span class="badge fixed">Im Spiel</span></h2>
   <p>Jedes Monster entscheidet mehrmals pro Sekunde nach dieser Reihenfolge:</p>
@@ -8,7 +42,7 @@ einleitung: Monster hausen in Höhlen, streifen durch ihr Revier und greifen an,
     <li><strong>Bedrohung</strong> (12.12.2026, ersetzt die zehn Sekunden Rache aus 0.1.1): Es greift an, wer ihm am bedrohlichsten ist. Siehe <a href="#bedrohung">Bedrohung</a>.</li>
     <li><strong>Feind in Sicht:</strong> Steht niemand auf seiner Liste, greift es den nächsten Feind an, den es sieht: Helden, Arbeiter, Steuereintreiber oder durchreisende Abenteurer. <strong>Hinterhältige</strong> (Ghule) suchen sich lieber Schwache aus: Arbeiter, Verletzte und Fliehende, Tanks meiden sie.</li>
     <li><strong>Gebäude in Sicht:</strong> Sieht es keinen Feind, aber ein Gebäude deiner Stadt, greift es das Gebäude an. <strong>Wildtiere</strong> (12.12.2026) greifen nur Gebäude in ihrem Revier an (Streifradius plus 4 m), außer auf einem Streifzug.</li>
-    <li><strong>Marsch zur Stadt:</strong> Angriffswellen ziehen zum Haupthaus und nehmen unterwegs mit, was ihnen begegnet.</li>
+    <li><strong>Marsch zur Stadt:</strong> Wellen und Angriffswellen ziehen zum Haupthaus und nehmen unterwegs mit, was ihnen begegnet.</li>
     <li><strong>Streifen:</strong> Ohne Ziel streift es im Umkreis von 18 m um sein Revier und verweilt immer wieder.</li>
   </ol>
   <p><strong>Gehen und Rennen</strong> (11.12.2026): Monster gehen im Normalfall, auch auf dem Marsch zu Gebäuden. Sie rennen nur beim Ansturm aus der Nähe (unter 6 m), wenn sie angegriffen wurden, hinter einem fliehenden Helden her oder wenn ihr Ziel gerade einen Verbündeten angreift.</p>

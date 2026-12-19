@@ -25,13 +25,13 @@ NAVIGATION = [
         ("resources.html", "03", "Wirtschaft"),
         ("helden.html", "04", "Helden"),
         ("combat.html", "05", "Kampf"),
-        ("neutrale-gegner.html", "06", "Monster und Höhlen"),
+        ("neutrale-gegner.html", "06", "Monster, Höhlen, Wellen"),
         ("uiux.html", "07", "Bedienung"),
     ]),
     ("Welt und Konzepte", [
         ("factions.html", "08", "Fraktionen"),
         ("kartenwelt.html", "09", "Kartenwelt"),
-        ("magic.html", "10", "Magie, Alchemie, Runen"),
+        ("magic.html", "10", "Wunder, Magie, Alchemie"),
         ("multiplayer.html", "11", "Spielmodi"),
         ("kampagne.html", "12", "Kampagne Totenglocke"),
     ]),
@@ -52,7 +52,7 @@ WEITERLEITUNGEN = {
     "flusstal-spieltest.html": "changelog.html#version-011",
 }
 
-STAND = "Stand 12.12.2026 · Neuaufbau"
+STAND = "Stand 19.12.2026 · Neukonzept"
 
 
 def navigation(aktiv):

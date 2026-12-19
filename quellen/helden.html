@@ -21,13 +21,26 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
 
 <section id="klassen">
   <h2>Heldenklassen <span class="badge fixed">Im Spiel</span></h2>
-  <p>Im aktuellen Stand gibt es zwei Klassen der Tiefenschmiede. Beide starten mit ihrer Grundwaffe.</p>
+  <p>Jede Klasse braucht bestimmte Aspekte, damit ein Held dieser Klasse in deiner Stadt bleiben kann (siehe <a href="resources.html#aspekte">Aspekte</a>). Der Aspekt prägt auch, was ein Held auf der Karte bevorzugt (siehe <a href="#vorlieben">Vorlieben</a>).</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Klasse (Tiefenschmiede)</th><th scope="col">Rolle</th><th scope="col">Aspektbedarf</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Zwergenkrieger</th><td>Nahkampf, Tank; Hammer, kann parieren und blocken</td><td>1 Eisen</td></tr>
+      <tr><th scope="row">Zwergenjäger</th><td>Fernkampf mit Bogen, nur mit freier Sichtlinie</td><td>1 Natur</td></tr>
+      <tr><th scope="row">Zwergenberserker</th><td>Nahkampf mit Zweihandaxt, viel Schaden, wenig Schutz</td><td>2 Natur</td></tr>
+      <tr><th scope="row">Zwergenhüter</th><td>Naturmagie, Schutz und Heilung</td><td>1 Natur, 1 Mystik</td></tr>
+      <tr><th scope="row">Zwergenmagier</th><td>Fernkampf mit Runenmagie</td><td>1 Mystik</td></tr>
+      <tr><th scope="row">Zwergenpaladin</th><td>Tank und Heiler</td><td>2 Heilig</td></tr>
+      <tr><th scope="row">Zwergenpriester</th><td>Heiler</td><td>1 Heilig</td></tr>
+      <tr><th scope="row">Zwergenschurke</th><td>Nahkampf aus dem Verborgenen</td><td>1 Schatten</td></tr>
+      <tr><th scope="row">Zwergentüftler</th><td>Fernkampf mit Mechanik</td><td>1 Mechanik, 1 Eisen</td></tr>
+    </tbody>
+  </table></div>
+  <p>Die Klassen des Ewigen Bergs stehen unter <a href="#ewiger-berg-klassen">Ewiger Berg</a>. Aspektbedarf und Werte sind Arbeitswerte.</p>
   <div class="grid cols-2">
-    <div class="card"><img class="card-image" src="assets/img/spiel/einheit-zwergenkrieger.jpg" alt="Zwergenkrieger"/><div class="card-body"><h3>Zwergenkrieger</h3><p>Nahkämpfer mit Hammer. 100 Lebenspunkte, 40–60 Schaden alle 2,5 s auf 1,2 m Reichweite, Rüstung 2, kann parieren und blocken. Sichtweite 15 m. Angezogen von der <strong>Schmiede</strong>.</p></div></div>
-    <div class="card"><img class="card-image" src="assets/img/spiel/einheit-zwergenjaeger.jpg" alt="Zwergenjäger"/><div class="card-body"><h3>Zwergenjäger</h3><p>Fernkämpfer mit Bogen. 75 Lebenspunkte, 24–36 Schaden alle 1,5 s auf 12 m, nur mit freier Sichtlinie. Sichtweite 20 m. Angezogen von der <strong>Jägerhalle</strong>.</p></div></div>
+    <div class="card"><img class="card-image" src="assets/img/spiel/einheit-zwergenkrieger.jpg" alt="Zwergenkrieger"/><div class="card-body"><h3>Zwergenkrieger</h3><p>100 Lebenspunkte, 40–60 Schaden alle 2,5 s auf 1,2 m Reichweite, Rüstung 2. Sichtweite 15 m.</p></div></div>
+    <div class="card"><img class="card-image" src="assets/img/spiel/einheit-zwergenjaeger.jpg" alt="Zwergenjäger"/><div class="card-body"><h3>Zwergenjäger</h3><p>75 Lebenspunkte, 24–36 Schaden alle 1,5 s auf 12 m. Sichtweite 20 m.</p></div></div>
   </div>
-  <div class="card"><div class="card-body"><h3>Zwergenberserker <span class="badge fixed">Im Spiel</span> (10.12.2026)</h3><p>Nahkämpfer mit Zweihandaxt und Fellen. 105 Lebenspunkte, Tempo 3,1, 50–75 Schaden alle 2,8 s auf 1,3 m, Rüstung 1, Parade 5 %, kein Block, 3 Prozentpunkte mehr kritische Treffer als der Krieger. Angezogen von der <strong>Jägerhalle</strong>, weil er auf Felle setzt. Modell von Meshy mit eigenem Zweihand-Animator.</p></div></div>
-  <p><span class="badge open">Geplant</span> Weitere Klassen, für die Modelle schon vorliegen: Hüter, Magier, Paladin, Priester, Schurke und Tüftler.</p>
 </section>
 
 <section id="zuzug">
@@ -36,18 +49,19 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
   <h3>So läuft es ab</h3>
   <ol>
     <li>Sobald dein Haupthaus steht, kommt alle <strong>60 Sekunden</strong> ein Abenteurer vom Kartenrand (der erste nach 30 s). Klasse und Persönlichkeit sind zufällig. Unterwegs kämpft er nicht.</li>
-    <li>Am Haupthaus bewertet er die Stadt und sagt in einer Sprechblase, warum er bleibt oder geht, etwa „Eine Schmiede, genau das Richtige für mich. Ich bleibe!“ oder „Schon 4 Zwergenkrieger hier, mich braucht keiner. Ich ziehe weiter.“</li>
-    <li>Er bleibt, wenn seine Bewertung mindestens <strong>0,4</strong> erreicht <strong>und</strong> ein Bett frei ist. Dann bezieht er ein Bett im Sippenhaus. Sonst läuft er zurück und verschwindet.</li>
+    <li>Am Haupthaus bewertet er die Stadt und sagt in einer Sprechblase, warum er bleibt oder geht.</li>
+    <li>Er bleibt, wenn seine Bewertung mindestens <strong>0,4</strong> erreicht <strong>und</strong> sein Aspektbedarf frei ist. Dann bindet er seine Aspekte und wohnt in dem Gebäude, das sie liefert; gibt es keins, im Haupthaus. Sonst zieht er weiter, etwa mit „Schöne Stadt, aber hier fehlt Eisen für mich.“</li>
   </ol>
+  <p class="muted">In der Kampagne zählen vorerst noch Betten in Sippenhäusern statt Aspekten.</p>
   <h3>Was ein Abenteurer bewertet</h3>
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Gesichtspunkt</th><th scope="col">Wirkung auf die Bewertung</th></tr></thead>
     <tbody>
       <tr><th scope="row">Grundreiz</th><td>0,3 für jede Stadt mit Haupthaus</td></tr>
-      <tr><th scope="row">Angebot</th><td>+0,2 je Gebäude, das seine Klasse anzieht (höchstens zwei): Schmiede → Krieger und Hüter, Jägerhalle → Jäger und Berserker, Tempel → Priester und Paladin. Berserker und Hüter kommen erst, wenn ihr Gebäude auf Stufe 2 ausgebaut ist (12.12.2026); vorher wählt der Zuzug sie gar nicht.</td></tr>
+      <tr><th scope="row">Angebot</th><td>+0,2 je Gebäude, das seine Klasse anzieht (höchstens zwei). Manche Klassen kommen erst zu ausgebauten Gebäuden, etwa Berserker zur Jägerhalle auf Stufe 2.</td></tr>
       <tr><th scope="row">Bedarf</th><td>+0,15, wenn es seine Klasse noch nicht gibt; −0,04 je Held derselben Klasse. So entsteht ohne Auswahl eine gemischte Truppe.</td></tr>
       <tr><th scope="row">Wohlstand</th><td>bis +0,1 bei 1.000 Gold in der Stadtkasse</td></tr>
-      <tr><th scope="row">Gefahr</th><td>±0,2 × (Mut − Umsicht) × Gefahr: Mutige reizt sie, Vorsichtige schreckt sie ab. Alarm zählt voll, jede Monsterhöhle bis 40 m jenseits des Stadtgebiets halb (höchstens voll).</td></tr>
+      <tr><th scope="row">Gefahr</th><td>±0,2 × (Mut − Umsicht) × Gefahr: Mutige reizt sie, Vorsichtige schreckt sie ab.</td></tr>
       <tr><th scope="row">Geselligkeit</th><td>Taverne +0,15 × Geselligkeit, ohne Taverne ebenso viel Abzug</td></tr>
       <tr><th scope="row">Aushang</th><td>+0,3 für die gesuchte Klasse</td></tr>
       <tr><th scope="row">Laune</th><td>zufällig ±0,1</td></tr>
@@ -55,11 +69,11 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
   </table></div>
   <h3>Deine Hebel</h3>
   <ul>
+    <li><strong>Aspekte</strong> aus Gebäuden und Kartenorten bestimmen, wer bleiben kann, und wie viele.</li>
     <li><strong>Gebäude</strong> bestimmen, wen die Stadt anzieht. Eine Schmiede erhöht die Chance auf Krieger, garantiert aber keine.</li>
-    <li><strong>Aushang in der Taverne:</strong> Ein Gesuch wie „Gesucht: Zwergenjäger“ kostet 50 Gold und gilt einen Spieltag (480 s). Es erhöht die Anziehung, holt aber keine bestimmte Person. Ohne fertige Taverne gibt es keinen Aushang.</li>
-    <li><strong>Betten</strong> begrenzen, wie viele Helden in der Stadt leben. Sie bestimmen nicht, welche.</li>
+    <li><strong>Aushang in der Taverne:</strong> Ein Gesuch wie „Gesucht: Zwergenjäger“ kostet 50 Gold und gilt einen Spieltag. Es erhöht die Anziehung, holt aber keine bestimmte Person.</li>
   </ul>
-  <p class="muted">Ein Held, der geblieben ist, verlässt die Stadt vorerst nicht wieder. Ob er später gehen kann, wenn ihm die Stadt nicht mehr gefällt, ist offen.</p>
+  <p class="muted">Ein Held, der geblieben ist, verlässt die Stadt vorerst nicht wieder, auch wenn ein Kartenort mit seinem Aspekt verloren geht.</p>
 </section>
 
 <section id="namen">
@@ -149,16 +163,30 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
     <thead><tr><th scope="col">Handlung</th><th scope="col">Wann</th></tr></thead>
     <tbody>
       <tr><th scope="row">Kämpfen</th><td>Ein Feind ist in Sicht. Mut steigert, Verletzung und Übermacht senken die Lust. Bleibt beim gewählten Gegner, solange er sichtbar ist. Ohne Feind in Sicht reizt auch eine sichtbare Monsterhöhle, vor allem Mutige.</td></tr>
-      <tr><th scope="row">Fliehen</th><td>Schwer verletzt oder deutlich unterlegen, mit Feinden in der Nähe. Der Held merkt sich den Ort zwei Minuten lang als gefährlich. Er flieht zu einem kampfbereiten Gefährten, zum Rastplatz oder (12.12.2026, statt zum Turm) ins nächste eigene Sippenhaus mit mindestens halbem Leben. Dort versteckt er sich und erholt sich wie bei der Rast, bis er 60 % Leben hat, höchstens 30 Sekunden; fällt das Haus unter 30 % seiner Lebenspunkte, geht er sofort hinaus.</td></tr>
+      <tr><th scope="row">Fliehen</th><td>Schwer verletzt oder deutlich unterlegen, mit Feinden in der Nähe. Der Held merkt sich den Ort zwei Minuten lang als gefährlich. Er flieht zu einem kampfbereiten Gefährten, zum Rastplatz oder (12.12.2026, statt zum Turm) ins nächste eigene Gebäude mit mindestens halbem Leben. Dort versteckt er sich und erholt sich wie bei der Rast, bis er 60 % Leben hat, höchstens 30 Sekunden; fällt das Haus unter 30 % seiner Lebenspunkte, geht er sofort hinaus.</td></tr>
       <tr><th scope="row">Verteidigen</th><td>Alarm in der Stadt. Heimattreue und Loyalität treiben, Verletzung bremst.</td></tr>
-      <tr><th scope="row">Ruhen</th><td>Verletzt oder müde. Rastet zu Hause (mit Bett), in der Taverne oder am Rastplatz. Eine begonnene Rast führt er zu Ende, bis er fast geheilt und ausgeruht ist.</td></tr>
+      <tr><th scope="row">Ruhen</th><td>Verletzt oder müde. Rastet zu Hause, in der Taverne oder am Rastplatz. Eine begonnene Rast führt er zu Ende, bis er fast geheilt und ausgeruht ist.</td></tr>
       <tr><th scope="row">Einkaufen</th><td>Genug Gold für die nächste Waffenstufe und eine Schmiede in der Stadt.</td></tr>
-      <tr><th scope="row">Erkunden</th><td>Neugier treibt ihn zu Orten, an denen er noch nicht war; Heimattreue bremst.</td></tr>
+      <tr><th scope="row">Erobern</th><td>Ein Kartenort lockt: herrenlose und feindliche zum Einnehmen, bedrohte eigene zum Verteidigen. Ohne Reichweitengrenze, die Entfernung zählt nur als Aufwand (siehe <a href="#vorlieben">Vorlieben</a>).</td></tr>
+      <tr><th scope="row">Erkunden</th><td>Neugier treibt ihn zu Orten, an denen er noch nicht war; Heimattreue bremst. Im Gefecht streift er über die ganze bekannte Karte und zieht ab und zu in Richtung der feindlichen Stadt, solange sie unbekannt ist.</td></tr>
       <tr><th scope="row">Bummeln</th><td>Nichts anderes ist dringend: Er schlendert durch die Stadt.</td></tr>
     </tbody>
   </table></div>
   <p>Helden <strong>sehen nur, was in Sichtweite liegt und nicht verdeckt ist</strong>: Felsen und Häuser versperren die Sicht. Feinde näher als 4 m bemerken sie immer. Den Stadtalarm hören sie überall.</p>
   <p>Beim Wechsel sagt ein Held oft etwas, das zu Handlung und Charakter passt, etwa „Für den Clan!“. Für die Fehlersuche führt jeder Held seinen Entscheidungsgrund und die drei nächstbesten Möglichkeiten mit.</p>
+</section>
+
+<section id="vorlieben">
+  <h2>Wer bevorzugt was <span class="badge fixed">Im Spiel</span></h2>
+  <p>Seit dem Aspektkonzept (19.12.2026) wählen Helden ihre Ziele nach Persönlichkeit und Aspekt. Es gibt keine feste Reichweite mehr; ein heimattreuer Held scheut nur den weiten Weg mehr als ein neugieriger.</p>
+  <ul>
+    <li><strong>Portfolio:</strong> Am stärksten lockt ein Kartenort mit einem Aspekt, den die Stadt noch gar nicht hat. Etwas lockt ein Aspekt, der schon ganz gebunden ist. Orte mit zwei Aspekten lohnen mehr.</li>
+    <li><strong>Eigener Aspekt:</strong> Helden zieht es zu Orten ihres Aspekts, den Jäger zum Wilden Hain, den Magier zum Arkanen Nexus.</li>
+    <li><strong>Schatten</strong> (Schurke, Felsenpirscher, Splitterer) rauben gern feindliche Orte.</li>
+    <li><strong>Eisen und Heilig</strong> (Krieger, Paladin, Priester, Golem …) verteidigen eher bedrohte eigene Orte. Loyalität und Heimattreue verstärken das.</li>
+    <li><strong>Mut und Neugier</strong> treiben zum Erobern, <strong>Umsicht</strong> meidet Orte, an denen es gefährlich ist.</li>
+    <li><span class="badge open">Geplant</span> <strong>Wellen:</strong> Heimattreue und Loyale stellen sich feindlichen Wellen, Mutige suchen sie im Feld, Neugierige nutzen die Welle, um derweil einen Ort zu rauben. So werden Helden zu lebenden Türmen, ohne stehen zu bleiben.</li>
+  </ul>
 </section>
 
 <section id="rast">
@@ -167,7 +195,7 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
     <li><strong>Gehen statt Rennen</strong> (11.12.2026): Helden gehen im Normalfall (45 % des Lauftempos, etwa 1,35 m/s). Sie rennen nur, wenn es eilt: auf der Flucht, bei Stadtalarm, wenn sie selbst bedrängt werden, wenn ihr Ziel gerade einen Gefährten oder ein Gebäude der Stadt angreift, und für den Ansturm auf die letzten 6 m vor dem Ziel.</li>
     <li><strong>Ausdauer:</strong> Gehen und Stehen kosten nichts. Kämpfen lässt die Müdigkeit steigen (nach etwa fünf Minuten Kampf erschöpft), Rennen dreimal so schnell (nach gut anderthalb Minuten Dauerlauf). Ab 90 % Müdigkeit rennt ein Held nur noch um sein Leben. Beim Rasten baut sie sich in rund 30 Sekunden ab.</li>
     <li>Rast heilt 2 % der Lebenspunkte pro Sekunde (Arbeitswert), in der Taverne doppelt so viel.</li>
-    <li>Wer drinnen rastet (Sippenhaus, Taverne), ist unsichtbar und unangreifbar und bekommt von draußen nur den Alarm mit.</li>
+    <li>Wer drinnen rastet (zu Hause, in der Taverne), ist unsichtbar und unangreifbar und bekommt von draußen nur den Alarm mit.</li>
     <li>Die erste Einkehr des Tages zu Hause kostet die tägliche Abgabe, die erste Tavernenrast des Tages 15 Gold (siehe <a href="resources.html#geldfluss">Wirtschaft</a>).</li>
   </ul>
 </section>
@@ -236,7 +264,8 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
     <li><strong>Mit den Zwergen geteilt</strong> <span class="badge fixed">Im Spiel</span> (eigenes Aussehen, gleiche Regeln): Krieger, Jägerin, Felsenpirscher (Schurke), Bernstein-Priesterin, Arbeiter. Der Magier ist ein <strong>Gargoyle</strong> mit denselben Sprüchen.</li>
     <li><strong>Eigene Klassen:</strong> Golem, Kristallweber, Splitterer, Obsidianwächter. Paladin, Tüftler, Berserker und Hüter gibt es beim Ewigen Berg nicht. 9 Klassen, 27 Subklassen.</li>
     <li><strong>Größe</strong> <span class="badge fixed">Im Spiel</span>: wie Menschen 1,8 m (Zwerge 1,4 m), der Golem 3,5 m.</li>
-    <li><strong>Gebäude:</strong> neue Gebäude des Ewigen Bergs. <span class="badge open">Offen</span></li>
+    <li><strong>Gebäude</strong> <span class="badge fixed">Im Spiel</span>: eigene Gebäude des Ewigen Bergs (siehe <a href="economy.html#gebaeude">Gebäude</a>).</li>
+    <li><strong>Aspektbedarf</strong> <span class="badge fixed">Im Spiel</span>: Golem 1 Eisen und 1 Mystik, Kristallweber 1 Mystik und 1 Heilig, Splitterer 1 Eisen und 1 Schatten, Obsidianwächter 2 Eisen. Die geteilten Klassen brauchen dasselbe wie bei den Zwergen.</li>
   </ul>
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Klasse</th><th scope="col">Tank</th><th scope="col">Schaden</th><th scope="col">Heiler / Unterstützer</th></tr></thead>
@@ -290,14 +319,20 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
 </section>
 
 <section id="gruppen">
-  <h2>Gruppen und Ausrüstung <span class="badge fixed">Im Spiel</span> <span class="badge open">teils geplant</span></h2>
-  <p><strong>Im Spiel (06.12.2026):</strong> Wer vor einer Übermacht fliehen musste, sucht zwei Minuten lang an der Taverne Mitstreiter (ohne Taverne am Rastplatz). Der Mutigste und Geselligste unter den Suchenden fragt in die Runde; jeder Anwesende mit mindestens 70 % Leben sagt nach Geselligkeit, Loyalität und Mut zu oder ab. Ab zwei Helden (höchstens vier) zieht die Gruppe nach kurzem Sammeln los: Der Anführer geht zum Ziel, die anderen folgen und greifen an, was er angreift. Fällt das Ziel, der Anführer oder bleibt nur einer übrig, löst sich die Gruppe auf.</p>
-  <p><strong>Geplant:</strong> Helden schließen sich zu Gruppen zusammen; die Taverne wird zur Gruppenbörse. Gruppen ziehen gemeinsam in Instanzen, teilen Beute und geben einander Ausrüstung: verteilen, verschenken oder verkaufen, je nach Persönlichkeit. Siehe <a href="resources.html#beute">Beute und Ausrüstung</a>.</p>
+  <h2>Gruppen <span class="badge fixed">Im Spiel</span></h2>
+  <p>Gruppen bilden Helden nur, wo es sich lohnt: für Instanzen, Feindfestungen, Zwischen- und Endgegner und für Höhlen, deren Bewohner höchstens drei Stufen unter ihnen stehen. Gegen leichte Beute zieht ein Held allein.</p>
+  <ul>
+    <li>Wer vor einer Übermacht fliehen musste oder ein lohnendes Ziel kennt, sucht an der Taverne Mitstreiter (ohne Taverne am Rastplatz). Jeder Anwesende mit mindestens 70 % Leben sagt nach Geselligkeit, Loyalität und Mut zu oder ab.</li>
+    <li>Ab zwei Helden (höchstens vier) zieht die Gruppe los: Der Anführer geht zum Ziel, die anderen folgen und greifen an, was er angreift.</li>
+    <li>Niedrigstufige dürfen sich Erfahrenen anschließen, solange der Durchschnitt die Anforderung erfüllt (höchstens zwei Stufen darunter).</li>
+    <li>Nach einem Sieg wartet die Gruppe 60 Sekunden auf ein neues Ziel, sonst löst sie sich auf. Im Gefecht suchen Gruppen auf der ganzen Karte.</li>
+  </ul>
+  <p><span class="badge open">Geplant</span> Gruppen teilen Beute und geben einander Ausrüstung: verteilen, verschenken oder verkaufen, je nach Persönlichkeit. Siehe <a href="resources.html#beute">Beute und Ausrüstung</a>.</p>
 </section>
 
 <section id="tod">
   <h2>Tod und Bevölkerung</h2>
-  <p><span class="badge fixed">Im Spiel</span> Fällt ein Held auf null Lebenspunkte, stirbt er an Ort und Stelle. Sein Bett wird frei.</p>
+  <p><span class="badge fixed">Im Spiel</span> Fällt ein Held auf null Lebenspunkte, stirbt er an Ort und Stelle. Seine Aspekte bleiben 30 Sekunden plus 15 Sekunden je Stufe gesperrt, dann kann ein neuer Held sie binden. Erfahrung und Ausrüstung sind verloren. In der Kampagne wird stattdessen sein Bett frei.</p>
   <p><span class="badge concept">Konzept</span> Der Gott kann einen Teil seiner Kraft opfern, um einen gefallenen Helden zurückzuholen. In welchem Zustand er zurückkehrt, ist offen.</p>
   <p><span class="badge open">Geplant</span> Ab dem 31. Helden sinken die Werte aller Helden um 5 %, alle weiteren fünf Helden um weitere 5 % (Überbevölkerung). Die Reihenfolge mit festen Boni ist offen.</p>
 </section>

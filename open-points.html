@@ -25,14 +25,14 @@
 <a href="resources.html"><span class="num">03</span><span>Wirtschaft</span></a>
 <a href="helden.html"><span class="num">04</span><span>Helden</span></a>
 <a href="combat.html"><span class="num">05</span><span>Kampf</span></a>
-<a href="neutrale-gegner.html"><span class="num">06</span><span>Monster und Höhlen</span></a>
+<a href="neutrale-gegner.html"><span class="num">06</span><span>Monster, Höhlen, Wellen</span></a>
 <a href="uiux.html"><span class="num">07</span><span>Bedienung</span></a>
 </nav>
 <div class="nav-title">Welt und Konzepte</div>
 <nav class="nav" aria-label="Welt und Konzepte">
 <a href="factions.html"><span class="num">08</span><span>Fraktionen</span></a>
 <a href="kartenwelt.html"><span class="num">09</span><span>Kartenwelt</span></a>
-<a href="magic.html"><span class="num">10</span><span>Magie, Alchemie, Runen</span></a>
+<a href="magic.html"><span class="num">10</span><span>Wunder, Magie, Alchemie</span></a>
 <a href="multiplayer.html"><span class="num">11</span><span>Spielmodi</span></a>
 <a href="kampagne.html"><span class="num">12</span><span>Kampagne Totenglocke</span></a>
 </nav>
@@ -80,6 +80,17 @@
       <tr><td>04.12.2026</td><td>Bauen: voller Preis beim Platzieren, sechs Phasen à 10 s, bis zu drei Arbeiter je Baustelle, 3 m Abstand.</td><td>Claude</td></tr>
       <tr><td>04.12.2026</td><td>Stadtleben: Tavernenrast 15 Gold, tägliche Abgabe 10 %, Handelsanteil 20 %, Waffenstufen 60/150/300/600 Gold.</td><td>Claude</td></tr>
       <tr><td>04.12.2026</td><td>Monster sehen nur mit Sichtlinie, jagen 10 s ihren Angreifer, greifen Gebäude in Sicht an; Wildtiere lassen Fliehende nach 12 s ziehen.</td><td>Claude</td></tr>
+      <tr><td>17.12.2026</td><td>Gefecht gegen den Computer mit Volkswahl und vier Stufen; Sieg bei gefallenem Haupthaus oder erloschenem Glauben.</td><td>Oliver</td></tr>
+      <tr><td>18.12.2026</td><td>Aspektwirtschaft: Holz, Stein und Nahrung entfallen, Gold ist die einzige Baukasse. Acht Aspekte sind nur Voraussetzung und werden nie verbraucht. Glaube bleibt. Jedes Volk hat eigene Wunder.</td><td>Oliver</td></tr>
+      <tr><td>18.12.2026</td><td>Kartenorte als Fahnenraub: Wer sie einnimmt, dem gehören sie. Ob ein Held einen Ort verteidigt, entscheidet er selbst. Der Lord darf Türme und Mauern daneben bauen.</td><td>Oliver</td></tr>
+      <tr><td>18.12.2026</td><td>Zuerst Gefecht und Einführung umbauen; Wunder, Einheiten, Gebäude und Aussehen später. Die Kampagne behält vorerst Betten.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Lernender Computergegner: Strategien als Zahlensatz, lernt aus früheren Partien statt fester Drehbücher.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Keine Reichweitengrenze für Helden mehr. Helden erobern auch Orte mit Aspekten, die die Stadt nicht hat, um ihr Portfolio zu erweitern. Gruppen nur, wo es sich lohnt.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Richtung: mehr Teamfight Tactics als Majesty, die eigenständigen Majesty-Helden bleiben der Kern. Wiki wird überarbeitet, nicht ergänzt.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Gold in kleinen Dosen mehrmals am Tag, Zinsen auf Erspartes, wiederkehrende Instanzen, Goldminen als Kartenorte, Anteil am Handel der Helden (Trophäen, Schmiede, Alchemie).</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Wellen zweimal am Tag aus zwei neutralen, unangreifbaren Burgen; der Lord bestückt seine Welle mit gekauften Söldnern. Erfolgreiche Wellen bringen Glauben.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Glaube ist keine Lebensleiste: Er bezahlt Fahnen und Wunder und hält den Lord am Leben, solange er über null liegt. Je 10 Glauben werden die eigenen Wellen stärker (Fanatismus).</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Aspekte bestimmen nur die eigenen Helden und die Wunder, nicht die Söldner. Ein Wunder alle zwei Tage, höchstens vier je Partie.</td><td>Oliver</td></tr>
     </tbody>
   </table></div>
   <p class="muted">Die vollständige Liste mit allen technischen Entscheidungen steht im Spiel-Repository unter <code>Doku/Neuaufbau.md</code>.</p>
@@ -90,21 +101,21 @@
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Thema</th><th scope="col">Frage</th><th scope="col">Wann</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Heldenzuzug</th><td>Kann ein Held die Stadt wieder verlassen, wenn sie ihm nicht mehr gefällt? Wird ein Bauer über die Kaserne zum Helden?</td><td>mit Meilenstein 2</td></tr>
+      <tr><th scope="row">Wellen</th><td>Bleibt ein überlebender Söldner im Aufgebot für die nächste Welle, oder zieht jeder nur einmal? (Vorschlag im Wiki: nur einmal.) Gehört jede Burg fest einem Lord?</td><td>mit dem Bau der Wellen</td></tr>
+      <tr><th scope="row">Glaube</th><td>Kosten gefallene Helden und zerstörte Gebäude gar keinen Glauben mehr? (Vorschlag im Wiki: nein, Glaube sinkt nur durch Ausgeben.)</td><td>mit dem Bau der Wellen</td></tr>
+      <tr><th scope="row">Wunder</th><td>Wie viel Glauben kostet ein Wunder, wirkt es einmal oder dauerhaft? Welche Wunder hat jedes Volk?</td><td>mit den Wundern</td></tr>
+      <tr><th scope="row">Kampagne</th><td>Wann wechselt die Kampagne von Betten zu Aspekten?</td><td>nach Gefecht und Einführung</td></tr>
+      <tr><th scope="row">Heldenzuzug</th><td>Kann ein Held die Stadt wieder verlassen, wenn sie ihm nicht mehr gefällt?</td><td>offen</td></tr>
       <tr><th scope="row">Beute</th><td>Wer erhält das Gold bei einer Gruppenleistung? Wie teilen Gruppen Gegenstände?</td><td>mit Beute und Ausrüstung</td></tr>
       <tr><th scope="row">Attribute</th><td>Wie gewichtet die Klasse den Startwurf? Was passiert mit Aufstiegspunkten, wenn passende Attribute schon bei 10 liegen?</td><td>mit Stufe 5 und Talenten</td></tr>
-      <tr><th scope="row">Überbevölkerung</th><td>Wird der Malus vor oder nach den festen Boni angewendet?</td><td>mit den Attributen</td></tr>
       <tr><th scope="row">Kampf</th><td>Wann verbraucht ein verfehlter Zauber Mana, wie sinkt Müdigkeit im Kampf, in welchem Zustand kehrt ein wiederbelebter Held zurück?</td><td>mit Magie und Fähigkeiten</td></tr>
-      <tr><th scope="row">Glaube</th><td>Bedeutet Glaube null im Zweierteam das Ausscheiden des Einzelnen oder des Teams?</td><td>mit dem Mehrspieler</td></tr>
-      <tr><th scope="row">Wirtschaft</th><td>Gibt es ein passives Einkommen der Schatzkammer? Verkauft die Akademie fertige Zauber oder das Lernen?</td><td>offen</td></tr>
-      <tr><th scope="row">Handwerk</th><td>Bringt ein Held Zutaten zum Alchemisten oder opfert er sie dem Gott? Wer stellt Tränke und Runen her?</td><td>mit den arkanen Systemen</td></tr>
-      <tr><th scope="row">Fraktionen</th><td>Schreibweise „Namenloser Schrecken“ oder „Namenlose Schrecken“; Biomwirkungen.</td><td>offen</td></tr>
-      <tr><th scope="row">Gegnerdruck</th><td>Wann und bis zu welcher Grenze steigt der Nachschub aus Höhlen im Einzelspiel?</td><td>mit dem Balancing</td></tr>
-      <tr><th scope="row">Grafik</th><td>URP ist eingeführt (05.12.2026). Offen: Licht und Farben im Linear-Farbraum nachstellen, Effekte mit VFX Graph für Fähigkeiten</td><td>mit den Fähigkeiten (Fahrplan 6)</td></tr>
+      <tr><th scope="row">Mehrspieler</th><td>Bedeutet Glaube null im Zweierteam das Ausscheiden des Einzelnen oder des Teams?</td><td>mit dem Mehrspieler</td></tr>
+      <tr><th scope="row">Zauberwerkstatt</th><td>Wer setzt die Zauberschriftrollen ein, und wie hängen sie mit Zauberfragmenten und Glauben zusammen?</td><td>mit der Zauberwerkstatt</td></tr>
+      <tr><th scope="row">Fraktionen</th><td>Schreibweise „Namenloser Schrecken“ oder „Namenlose Schrecken“; Biomwirkungen. Symbol für Heilig (bisher ein Kreuz).</td><td>offen</td></tr>
     </tbody>
   </table></div>
 </section>
-<p class="footer">Stand 12.12.2026 · Neuaufbau</p>
+<p class="footer">Stand 19.12.2026 · Neukonzept</p>
   </main>
 </div>
 </body>

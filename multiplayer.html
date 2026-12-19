@@ -25,14 +25,14 @@
 <a href="resources.html"><span class="num">03</span><span>Wirtschaft</span></a>
 <a href="helden.html"><span class="num">04</span><span>Helden</span></a>
 <a href="combat.html"><span class="num">05</span><span>Kampf</span></a>
-<a href="neutrale-gegner.html"><span class="num">06</span><span>Monster und Höhlen</span></a>
+<a href="neutrale-gegner.html"><span class="num">06</span><span>Monster, Höhlen, Wellen</span></a>
 <a href="uiux.html"><span class="num">07</span><span>Bedienung</span></a>
 </nav>
 <div class="nav-title">Welt und Konzepte</div>
 <nav class="nav" aria-label="Welt und Konzepte">
 <a href="factions.html"><span class="num">08</span><span>Fraktionen</span></a>
 <a href="kartenwelt.html"><span class="num">09</span><span>Kartenwelt</span></a>
-<a href="magic.html"><span class="num">10</span><span>Magie, Alchemie, Runen</span></a>
+<a href="magic.html"><span class="num">10</span><span>Wunder, Magie, Alchemie</span></a>
 <a class="active" aria-current="page" href="multiplayer.html"><span class="num">11</span><span>Spielmodi</span></a>
 <a href="kampagne.html"><span class="num">12</span><span>Kampagne Totenglocke</span></a>
 </nav>
@@ -51,10 +51,23 @@
     </div>
   </aside>
   <main class="main detailseite">
-<header class="page-head"><div><h1>11 – Spielmodi</h1><p>Bis zu vier Spieler sollen gegeneinander oder miteinander antreten. Der Einzelspieler kommt zuerst, das Zusammenspiel wird früh technisch abgesichert.</p></div></header>
+<header class="page-head"><div><h1>11 – Spielmodi</h1><p>Kampagne, Gefecht gegen einen lernenden Computer und später bis zu vier Spieler gegeneinander oder miteinander.</p></div></header>
 <section id="stand">
   <h2>Aktueller Stand <span class="badge fixed">Im Spiel</span></h2>
-  <p>Gespielt wird im Einzelspieler auf einer Testkarte. Die Spiellogik ist von Anfang an so gebaut, dass sie sich über das Netz abgleichen lässt: Sie rechnet in festen Schritten von 20 pro Sekunde und erzielt mit demselben Startwert immer dasselbe Ergebnis.</p>
+  <p>Spielbar sind die Kampagne (Einführung und Mission 1) und das Gefecht gegen den Computer. Die Spiellogik ist von Anfang an so gebaut, dass sie sich über das Netz abgleichen lässt: Sie rechnet in festen Schritten von 20 pro Sekunde und erzielt mit demselben Startwert immer dasselbe Ergebnis.</p>
+</section>
+
+<section id="gefecht">
+  <h2>Gefecht gegen den Computer <span class="badge fixed">Im Spiel</span></h2>
+  <p>Im Hauptmenü unter „Gefecht“ wählst du dein Volk und das des Computers (Tiefenschmiede oder Ewiger Berg) und seine Stufe: Bauer, Soldat, Feldherr oder König. Beide Städte nutzen Aspekte und Kartenorte; Sieg und Niederlage richten sich nach Haupthaus und Glauben (siehe <a href="gameplay.html#spielende">Spielende</a>).</p>
+  <h3>Ein Gegner, der lernt</h3>
+  <ul>
+    <li><strong>Strategien statt Drehbuch:</strong> Der Computer spielt nach einem Satz von Zahlen: ab wie vielen Helden und welcher Stufe er angreift, wie viel er erkundet und ausbaut, wie viele Türme er baut, wie viel er in Höhlen wagt und auf welche Aspekte er sich stützt. Fünf Startprofile (Ansturm, Spezialisten, Breit, Veteranen, Bollwerk) sind nur Ausgangspunkte.</li>
+    <li><strong>Aus Partien lernen:</strong> Nach jeder Partie verbucht er Sieg oder Niederlage für die gespielte Variante, getrennt nach Gegner (Volk, Mensch oder Computer). Vor der nächsten Partie wählt er eher, was sich bewährt hat, verändert erfolgreiche Varianten leicht und lässt schwache fallen. Der König nimmt öfter das Beste, der Bauer probiert mehr aus.</li>
+    <li><strong>In der Partie anpassen:</strong> Wird er früh angegriffen, ist sein Gegner schwach oder baut er viele Türme, verschiebt er seine Pläne.</li>
+    <li><strong>Erkunden:</strong> Er sucht die feindliche Stadt zuerst dort, wo sie nach der spiegelgleichen Karte liegen muss, dann fächerförmig.</li>
+  </ul>
+  <p><span class="badge open">Geplant</span> Der Computer kauft Söldner, nutzt Wellen und wählt Wunder.</p>
 </section>
 
 <section id="modi">
@@ -64,6 +77,7 @@
     <thead><tr><th scope="col">Modus</th><th scope="col">Beschreibung</th></tr></thead>
     <tbody>
       <tr><th scope="row">Kampagne</th><td>Story-Missionen allein</td></tr>
+      <tr><th scope="row">Gefecht</th><td>Freie Partie gegen den Computer, mit Wellen, Söldnern und Wundern</td></tr>
       <tr><th scope="row">Koop-Kampagne</th><td>Die Kampagne zu zweit in einer gemeinsamen Stadt (siehe <a href="#gemeinsame-stadt">Konzept</a>)</td></tr>
       <tr><th scope="row">Gewertet 1 gegen 1</th><td>Einzelspieler gegeneinander, mit Rangliste</td></tr>
       <tr><th scope="row">Gewertet 2 gegen 2</th><td>Zweierteams; fällt ein Haupthaus, verliert das Team gemeinsam</td></tr>
@@ -83,7 +97,7 @@
   <p>Idee von Oliver (05.12.2026): Im Koop bauen beide Spieler <em>eine</em> Stadt. Das erzwingt echtes Miteinander statt zweier Einzelspiele nebeneinander.</p>
   <ul>
     <li>Jeder Spieler wählt eine Fraktion, es gibt aber nur ein gemeinsames Haupthaus. Fällt es, ist die Partie für beide verloren.</li>
-    <li>Gold und Rohstoffe gehören beiden.</li>
+    <li>Gold und Glaube gehören beiden.</li>
     <li>Jeder baut nur die Gebäude seiner Fraktion. Welche Helden die Stadt bekommt, hängt also davon ab, dass beide ihren Teil beitragen.</li>
     <li>Der Startplatz ist größer als im Einzelspiel, damit zwei Bauherren Platz haben.</li>
     <li>Aushänge: Helden folgen bevorzugt den Aushängen ihres eigenen Spielers, denen des Mitspielers nur ab und zu (Oliver, 05.12.2026). Wie oft, regelt später die Persönlichkeit.</li>
@@ -107,7 +121,7 @@
   <p>Photon Fusion 2 verbindet die Rechner (kostenloser Plan bis 100 gleichzeitige Spieler). Der Host rechnet die Partie, die anderen zeigen sie nur: Nach jedem Takt schickt der Host, was sich geändert hat (Positionen, Leben, Gebäude, Helden mit Ausrüstung) und was geschehen ist (Angriffe, Treffer, Gedanken). Wer neu beitritt, bekommt den vollen Stand. Die Mitspieler schicken ihre Befehle (Bauen, Aushang) an den Host. So kann niemand den Kriegsnebel aufdecken, Spieler können später beitreten, und die Spielevermittlung bleibt einfach. Ganz schummelsicher für die Rangliste wird es mit einem eigenen Server statt eines Spieler-Hosts. <span class="badge open">In Arbeit</span></p>
   <p>Erster Test ohne Menüs (siehe <a href="changelog.html#fahrplan">Fahrplan</a>): In der Testszene startet F9 als Host, F10 tritt bei. Die Teamfolge bei Glaubensverlust ist offen.</p>
 </section>
-<p class="footer">Stand 12.12.2026 · Neuaufbau</p>
+<p class="footer">Stand 19.12.2026 · Neukonzept</p>
   </main>
 </div>
 </body>

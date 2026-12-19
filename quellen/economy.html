@@ -10,7 +10,7 @@ einleitung: Du bestimmst, was wo gebaut wird. Deine Arbeiter führen es aus. Jed
   <h2>So wird gebaut <span class="badge fixed">Im Spiel</span></h2>
   <ol>
     <li><strong>Gebäude wählen</strong> und an der Maus über die Karte führen. Eine Vorschau zeigt, ob der Platz frei ist.</li>
-    <li><strong>Platz prüfen:</strong> Zwischen den Grundflächen zweier Gebäude müssen mindestens <strong>3 m</strong> frei bleiben, damit Wege entstehen. Auf dem Platz darf niemand stehen. Die Vorräte müssen für den vollen Preis reichen.</li>
+    <li><strong>Platz prüfen:</strong> Zwischen den Grundflächen zweier Gebäude müssen mindestens <strong>3 m</strong> frei bleiben, damit Wege entstehen. Auf dem Platz darf niemand stehen. Das Gold muss für den vollen Preis reichen.</li>
     <li><strong>Setzen:</strong> Beim Platzieren wird der <strong>volle Preis</strong> bezahlt. Ab jetzt ist die Baustelle ein Hindernis, um das alle herumlaufen.</li>
     <li><strong>Errichten:</strong> Arbeiter gehen von selbst zur Baustelle. Jede der sechs Phasen dauert mit einem Arbeiter <strong>10 Sekunden</strong>. Bis zu <strong>drei Arbeiter</strong> können an einer Baustelle helfen; jeder weitere verkürzt die Zeit im gleichen Maß. Gibt es mehrere Baustellen, bekommt zuerst jede einen Arbeiter, dann kommen Helfer dazu.</li>
     <li><strong>Fertig:</strong> Nach der sechsten Phase steht das Gebäude und erfüllt seine Aufgabe.</li>
@@ -20,7 +20,7 @@ einleitung: Du bestimmst, was wo gebaut wird. Deine Arbeiter führen es aus. Jed
 
 <section id="bauphasen">
   <h2>Die sechs Bauphasen <span class="badge fixed">Im Spiel</span></h2>
-  <p>Am Beispiel des Sippenhauses: Bodenplatte, Fundament, Mauern, Rohbau, Dach, fertiges Gebäude. Ein Balken über der Baustelle zeigt den Fortschritt.</p>
+  <p>Am Beispiel des Sippenhauses aus der Kampagne: Bodenplatte, Fundament, Mauern, Rohbau, Dach, fertiges Gebäude. Ein Balken über der Baustelle zeigt den Fortschritt.</p>
   <div class="grid cols-3">
     <figure class="card"><img class="card-image" src="assets/img/spiel/bauphase-1.jpg" alt="Phase 1: Bodenplatte"/><div class="card-body"><strong>Phase 1</strong> · Bodenplatte</div></figure>
     <figure class="card"><img class="card-image" src="assets/img/spiel/bauphase-2.jpg" alt="Phase 2: Fundament"/><div class="card-body"><strong>Phase 2</strong> · Fundament</div></figure>
@@ -34,30 +34,45 @@ einleitung: Du bestimmst, was wo gebaut wird. Deine Arbeiter führen es aus. Jed
   <h2>Arbeiter <span class="badge fixed">Im Spiel</span></h2>
   <figure class="card" style="max-width:240px;float:right;margin:0 0 12px 18px"><img class="card-image" src="assets/img/spiel/einheit-zwergenarbeiter.jpg" alt="Zwergenarbeiter"/></figure>
   <p>Jede Partie beginnt mit <strong>drei Arbeitern</strong>. Sie bauen, haben keine Heldenwerte und kämpfen nicht. Monster können sie angreifen. Ob sie sich in höchster Not wehren, ist offen.</p>
-  <p><span class="badge open">Geplant</span> Rohstoffe ernten (Holz, Stein) und Material von einem Lager zur Baustelle tragen.</p>
 </section>
 
 <section id="gebaeude">
-  <h2>Die Gebäude der Tiefenschmiede</h2>
-  <p>Alle Gebäude haben 500 Lebenspunkte (Haupthaus 1.000) und können von Monstern beschädigt und zerstört werden. Wer in einem zerstörten Gebäude war, steht danach wieder draußen. Preise gelten für das ganze Gebäude.</p>
+  <h2>Die Gebäude <span class="badge fixed">Im Spiel</span></h2>
+  <p>Gebäude kosten nur Gold und liefern Aspekte, je Ausbaustufe einmal (siehe <a href="resources.html#aspekte">Aspekte</a>). Helden wohnen in dem Gebäude, das ihren Aspekt liefert; das Haupthaus ist nur Notquartier. Alle Gebäude haben 500 Lebenspunkte (Haupthaus 1.000) und können beschädigt und zerstört werden. Wer in einem zerstörten Gebäude war, steht danach wieder draußen.</p>
+  <h3>Tiefenschmiede</h3>
   <div class="table-wrap"><table>
-    <thead><tr><th scope="col">Gebäude</th><th scope="col">Gold</th><th scope="col">Holz</th><th scope="col">Stein</th><th scope="col">Aufgabe</th><th scope="col">Stand</th></tr></thead>
+    <thead><tr><th scope="col">Gebäude</th><th scope="col">Gold</th><th scope="col">Aspekte je Stufe</th><th scope="col">Aufgabe</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Haupthaus</th><td colspan="3">steht zu Beginn</td><td>Herz der Stadt; sein Fall beendet die Partie. Hier erscheint der Steuereintreiber und liefert das Gold ab.</td><td><span class="badge fixed">Im Spiel</span></td></tr>
-      <tr><th scope="row">Sippenhaus</th><td>120</td><td>30</td><td>12</td><td>Zwei Betten. Nur wer ein Bett hat, kann in der Stadt bleiben; Helden rasten dort und zahlen täglich ihre Abgabe.</td><td><span class="badge fixed">Im Spiel</span></td></tr>
-      <tr><th scope="row">Taverne</th><td>120</td><td>30</td><td>12</td><td>Rast gegen Gold mit doppelter Heilung, Treffpunkt für Gesellige, Aushang für neue Helden.</td><td><span class="badge fixed">Im Spiel</span></td></tr>
-      <tr><th scope="row">Schmiede</th><td>180</td><td>42</td><td>30</td><td>Verkauft bessere Waffen und zieht Krieger an.</td><td><span class="badge fixed">Im Spiel</span></td></tr>
-      <tr><th scope="row">Jägerhalle</th><td>120</td><td>30</td><td>12</td><td>Zieht Jäger an. Eigene Waren folgen.</td><td><span class="badge fixed">Im Spiel</span> teilweise</td></tr>
-      <tr><th scope="row">Wachturm</th><td>120</td><td>30</td><td>12</td><td>Schießt alle 2 s auf den nächsten sichtbaren Feind bis 22 m ab der Turmkante, 8–12 Schaden (wie in 0.1.1).</td><td><span class="badge fixed">Im Spiel</span></td></tr>
-      <tr><th scope="row">Clanhalle</th><td>180</td><td>30</td><td>12</td><td>Aufgabe noch offen.</td><td><span class="badge open">Geplant</span></td></tr>
-      <tr><th scope="row">Zwergentempel</th><td>120</td><td>30</td><td>12</td><td>Aufgabe noch offen.</td><td><span class="badge open">Geplant</span></td></tr>
-      <tr><th scope="row">Runenschmiede-Gilde</th><td>120</td><td>30</td><td>12</td><td>Aufgabe noch offen.</td><td><span class="badge open">Geplant</span></td></tr>
-      <tr><th scope="row">Tüftlerhütte</th><td>120</td><td>30</td><td>12</td><td>Aufgabe noch offen.</td><td><span class="badge open">Geplant</span></td></tr>
-      <tr><th scope="row">Diebesgilde</th><td>120</td><td>30</td><td>12</td><td>Aufgabe noch offen.</td><td><span class="badge open">Geplant</span></td></tr>
+      <tr><th scope="row">Haupthaus</th><td>steht zu Beginn</td><td>Eisen, Heilig</td><td>Herz der Stadt; sein Fall beendet die Partie. Hier liefert der Steuereintreiber ab. Notquartier für Helden ohne passendes Gebäude.</td></tr>
+      <tr><th scope="row">Schmiede</th><td>180</td><td>Eisen</td><td>Verkauft bessere Waffen. Eisen brauchen Krieger und Tüftler.</td></tr>
+      <tr><th scope="row">Jägerhalle</th><td>120</td><td>Natur</td><td>Natur brauchen Jäger, Berserker und Hüter.</td></tr>
+      <tr><th scope="row">Zwergentempel</th><td>120</td><td>Heilig</td><td>+1 Glaube je Spieltag. Heilig brauchen Priester und Paladin.</td></tr>
+      <tr><th scope="row">Runenschmiede-Gilde</th><td>120</td><td>Mystik</td><td>Mystik brauchen Magier und Hüter.</td></tr>
+      <tr><th scope="row">Tüftlerhütte</th><td>120</td><td>Mechanik</td><td>Mechanik braucht der Tüftler.</td></tr>
+      <tr><th scope="row">Diebesgilde</th><td>120</td><td>Schatten</td><td>Schatten braucht der Schurke.</td></tr>
+      <tr><th scope="row">Taverne</th><td>120</td><td>–</td><td>Rast gegen Gold mit doppelter Heilung, Treffpunkt für Gruppen, Aushang, Trophäenhandel.</td></tr>
+      <tr><th scope="row">Wachturm</th><td>120</td><td>–</td><td>Schießt alle 2 s auf den nächsten sichtbaren Feind bis 22 m ab der Turmkante, 8–12 Schaden.</td></tr>
+      <tr><th scope="row">Clanhalle</th><td>180</td><td>–</td><td>Aufgabe noch offen.</td></tr>
+      <tr><th scope="row">Sippenhaus</th><td>120</td><td>–</td><td>Nur in der Kampagne: zwei Betten. Im Gefecht entfällt es, dort wohnen Helden in ihren Aspektgebäuden.</td></tr>
     </tbody>
   </table></div>
-  <p class="muted">Die geplanten Gebäude lassen sich schon bauen, haben aber noch keine eigene Aufgabe. Welche Klassen sie anziehen, wird mit den weiteren Heldenklassen festgelegt. Preise sind Arbeitswerte aus Version 0.1.1.</p>
-  <div class="grid cols-3">
+  <h3>Ewiger Berg</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Gebäude</th><th scope="col">Gold</th><th scope="col">Aspekte je Stufe</th><th scope="col">Aufgabe</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Wiege des Gesteins</th><td>steht zu Beginn</td><td>Eisen, Heilig</td><td>Haupthaus des Ewigen Bergs.</td></tr>
+      <tr><th scope="row">Schieferhof</th><td>180</td><td>Eisen</td><td>Eisen brauchen Krieger, Golem, Splitterer und Obsidianwächter.</td></tr>
+      <tr><th scope="row">Spähgrat</th><td>120</td><td>Natur</td><td>Natur braucht die Jägerin.</td></tr>
+      <tr><th scope="row">Herzterrasse</th><td>120</td><td>Heilig</td><td>+1 Glaube je Spieltag. Heilig brauchen Bernstein-Priesterin und Kristallweber.</td></tr>
+      <tr><th scope="row">Adergarten</th><td>180</td><td>Mystik</td><td>Mystik brauchen Kristallweber, Golem und Gargoyle-Magier.</td></tr>
+      <tr><th scope="row">Resonanzspalte</th><td>120</td><td>Mystik</td><td>Zweite Mystik-Quelle.</td></tr>
+      <tr><th scope="row">Hangnische</th><td>120</td><td>Schatten</td><td>Schatten brauchen Felsenpirscher und Splitterer.</td></tr>
+      <tr><th scope="row">Alchemiehaus</th><td>120</td><td>–</td><td>Forschung und Tränke (siehe <a href="magic.html#alchemie">Alchemie</a>).</td></tr>
+      <tr><th scope="row">Bernsteinrast</th><td>120</td><td>–</td><td>Taverne des Ewigen Bergs.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Preise und Aspekte sind Arbeitswerte. Das Ausbauen kostet 200 Gold für Stufe 2 und 350 Gold für Stufe 3; jede Stufe bringt +50 % Lebenspunkte und die Aspekte des Gebäudes ein weiteres Mal.</p>
+<div class="grid cols-3">
     <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-haupthaus.jpg" alt="Haupthaus"/><div class="card-body"><strong>Haupthaus</strong></div></figure>
     <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-sippenhaus.jpg" alt="Sippenhaus"/><div class="card-body"><strong>Sippenhaus</strong></div></figure>
     <figure class="card"><img class="card-image" src="assets/img/spiel/gebaeude-taverne.jpg" alt="Taverne"/><div class="card-body"><strong>Taverne</strong></div></figure>
@@ -83,10 +98,11 @@ einleitung: Du bestimmst, was wo gebaut wird. Deine Arbeiter führen es aus. Jed
 <section id="ausblick">
   <h2>Ausblick</h2>
   <ul>
+    <li><span class="badge open">Geplant</span> <strong>Türme und Mauern an Kartenorten:</strong> Der Lord darf neben eroberten Kartenorten Wachtürme und Mauern bauen. Helden bleiben die lebenden Türme, die Bauten helfen ihnen, einen Ort zu halten.</li>
     <li><span class="badge open">Geplant</span> Ein Bauplatz muss beim Setzen aktuell sichtbar sein; im Kriegsnebel ist Bauen gesperrt (kommt mit dem Kriegsnebel).</li>
     <li><span class="badge open">Geplant</span> Gestaltetes Baumenü mit Kategorien Profan, Militär, Arkan, Alchemie und Reichtum.</li>
     <li><span class="badge fixed">Im Spiel</span> (08.12.2026) Reparatur: Freie Arbeiter reparieren beschädigte Gebäude der eigenen Stadt kostenlos, höchstens drei je Gebäude, so schnell wie der Bau (ein ganz zerstörtes Gebäude braucht etwa so lange wie ein Neubau). Baustellen gehen vor. Feuer erlischt mit steigenden Lebenspunkten.</li>
-    <li><span class="badge fixed">Im Spiel</span> (07.12.2026) Ausbaustufen über das Gebäudeportrait: Stufe 2 kostet 200 Gold, 60 Holz, 40 Stein, Stufe 3 350 Gold, 100 Holz, 80 Stein (Arbeitswerte für alle Gebäude). Je Stufe +50 % Lebenspunkte. <span class="badge open">Geplant</span> gebäudeeigene Wirkungen, etwa bessere Ware in der Schmiede. <span class="badge fixed">Im Spiel</span> (12.12.2026) Manche Klassen kommen erst zu ausgebauten Gebäuden: Berserker brauchen eine Jägerhalle auf Stufe 2, Hüter eine Schmiede auf Stufe 2. Das Gebäudeportrait zeigt sie bis dahin ausgegraut mit „ab Stufe 2“, und der Erweitern-Knopf nennt, wen der Ausbau anlockt. <span class="badge concept">Konzept</span> Barde ab Taverne Stufe 2 (neue Klasse, offen).</li>
+    <li><span class="badge fixed">Im Spiel</span> (07.12.2026) Ausbaustufen über das Gebäudeportrait: Stufe 2 kostet 200 Gold, Stufe 3 350 Gold (Arbeitswerte für alle Gebäude). Je Stufe +50 % Lebenspunkte und die Aspekte des Gebäudes noch einmal. <span class="badge open">Geplant</span> gebäudeeigene Wirkungen, etwa bessere Ware in der Schmiede. <span class="badge fixed">Im Spiel</span> (12.12.2026) Manche Klassen kommen erst zu ausgebauten Gebäuden: Berserker brauchen eine Jägerhalle auf Stufe 2, Hüter eine Schmiede auf Stufe 2. Das Gebäudeportrait zeigt sie bis dahin ausgegraut mit „ab Stufe 2“, und der Erweitern-Knopf nennt, wen der Ausbau anlockt. <span class="badge concept">Konzept</span> Barde ab Taverne Stufe 2 (neue Klasse, offen).</li>
     <li><span class="badge fixed">Im Spiel</span> (07.12.2026) Abreißen über das Gebäudeportrait, zweiter Klick bestätigt: Die Hälfte der Bau- und Ausbaukosten kommt zurück, Bewohner verlassen das Haus. Das Haupthaus lässt sich nicht abreißen.</li>
   </ul>
 </section>
