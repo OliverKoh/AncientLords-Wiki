@@ -55,7 +55,7 @@
 <section id="grundsaetze">
   <h2>Grundsätze</h2>
   <ul>
-    <li>Der Spieler steuert indirekt. Er startet keine Ausbildung und wirbt keine Helden an; Gebäude und Gold sind seine Hebel. Helden wählen ihre Entwicklung selbst.</li>
+    <li>Der Spieler steuert indirekt. Er startet keine Ausbildung und wirbt keine Helden an; Gebäude, Aspekte und Gold sind seine Hebel. Helden wählen ihre Entwicklung selbst. Fahnen greifen ein und sind deshalb teuer und selten.</li>
     <li>Die Spiellogik entscheidet, die Darstellung zeigt. Schaden erscheint erst beim sichtbaren Treffer.</li>
     <li>1 Unity-Einheit ist 1 Meter. Zwerg 1,35 m, Mensch 1,8 m, Ghul 1,05 m, Riesenkröte 2,5 m.</li>
   </ul>
@@ -91,6 +91,17 @@
       <tr><td>19.12.2026</td><td>Wellen zweimal am Tag aus zwei neutralen, unangreifbaren Burgen; der Lord bestückt seine Welle mit gekauften Söldnern. Erfolgreiche Wellen bringen Glauben.</td><td>Oliver</td></tr>
       <tr><td>19.12.2026</td><td>Glaube ist keine Lebensleiste: Er bezahlt Fahnen und Wunder und hält den Lord am Leben, solange er über null liegt. Je 10 Glauben werden die eigenen Wellen stärker (Fanatismus).</td><td>Oliver</td></tr>
       <tr><td>19.12.2026</td><td>Aspekte bestimmen nur die eigenen Helden und die Wunder, nicht die Söldner. Ein Wunder alle zwei Tage, höchstens vier je Partie.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Hauptmodus wird der Mehrspieler mit Rangliste. Das Gefecht dient dem Testen, dem Ausprobieren und Partien Computer gegen Computer. Die Kampagne wird eingefroren, nicht gelöscht.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Die Verteidigung läuft von selbst, die Entscheidungen des Lords zeigen nach außen. Türme wenige und teuer. Richtwert: Helden höchstens ein Drittel ihrer Zeit in der eigenen Stadt.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Ende durch Eskalation statt Abpfiff: viertes Wunder an Tag 8 als Finale, stärkere Wellen ab Tag 6, bis ein Haupthaus fällt. Keine Wertung nach Punkten oder Glaube.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Glaube ruft Gläubige in die Welle, Gold bezahlt Aufträge für die Welle (Gold im Voraus, bei Erfolg Glaube). Das ersetzt die Söldner für Gold. Fanatismus bleibt. Der letzte Glaubenspunkt ist für Ausgaben gesperrt.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Alle sechs Völker werden spielbar. Aspektmatrix mit Haupt- und Nebenaspekten; die „Stimme der Gezeiten“ heißt jetzt „Stimme der Ahnen“ und hat drei Hauptaspekte (Natur, Heilig, Tod).</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Fünf Grundklassen mit gleichen Fähigkeiten und Werten bei allen Völkern, nur das Aussehen unterscheidet sich. Welchen Aspekt eine Klasse braucht, legt ihr Volk fest. Klassen können erst mit einem Kartenort kommen.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Grundklassen 1 Aspekt, vier Zusatzklassen je Volk mit 2, einzelne mit 3 (Golem). Spezialisierung ab Stufe 5 kostet nichts. Die Zusatzklassen aller sechs Völker stehen fest (siehe <a href="helden.html#zusatzklassen">Zusatzklassen</a>).</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Zielgröße: anfangs 3–4 Helden, Mitte 8–10, Ende 12–16.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Jedes Gebäude nur einmal, drei Stufen. Das Haupthaus ist ein normales Gebäude ohne Schadensgrenze; Reparieren kostet Gold. Die Gebäudearten werden als Ganzes überarbeitet.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Fahnen sind teuer und selten; in erster Linie entscheiden die Helden. Kämpfe zwischen den Helden der Völker auf der Karte bleiben.</td><td>Oliver</td></tr>
+      <tr><td>19.12.2026</td><td>Uralte Brut: Urhörner und Raptoren werden im Stall gezüchtet. Stimme der Ahnen: Der Maskenschnitzer kommt erst mit einem Mechanik-Ort, seine Masken haben kein eigenes Modell.</td><td>Oliver</td></tr>
     </tbody>
   </table></div>
   <p class="muted">Die vollständige Liste mit allen technischen Entscheidungen steht im Spiel-Repository unter <code>Doku/Neuaufbau.md</code>.</p>
@@ -101,15 +112,23 @@
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Thema</th><th scope="col">Frage</th><th scope="col">Wann</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Wellen</th><td>Bleibt ein überlebender Söldner im Aufgebot für die nächste Welle, oder zieht jeder nur einmal? (Vorschlag im Wiki: nur einmal.) Gehört jede Burg fest einem Lord?</td><td>mit dem Bau der Wellen</td></tr>
-      <tr><th scope="row">Glaube</th><td>Kosten gefallene Helden und zerstörte Gebäude gar keinen Glauben mehr? (Vorschlag im Wiki: nein, Glaube sinkt nur durch Ausgeben.)</td><td>mit dem Bau der Wellen</td></tr>
+      <tr><th scope="row">Aspekte der Klassen</th><td>Der Aspektbedarf der Zusatzklassen von Goldener Ordnung, Namenlosem Schrecken und Uralter Brut ist ein Vorschlag (außer Sonnenarchitektin). Der Hüter der Tiefenschmiede kostet jetzt Eisen und Tod, seine Fähigkeiten sind aber Naturmagie.</td><td>als Nächstes</td></tr>
+      <tr><th scope="row">Gebäude</th><td>Was liefert das Haupthaus, wie viele Aspekte bringt ein Gebäude, wie unterscheiden sich Haupt- und Nebenaspekt in der Menge? Welche Gebäude bekommt jedes Volk, was kosten sie, was bringt jede Stufe? Erste Rechnung unter <a href="economy.html#bedarf">Gebäudebedarf</a>.</td><td>als Nächstes</td></tr>
+      <tr><th scope="row">Ungenutzte Hauptaspekte</th><td>Mechanik bei der Tiefenschmiede und Gift bei der Brut braucht keine Grundklasse. Sollen Werkstücke Mechanik und Stalltiere Gift binden („zweite Bindung“)?</td><td>mit den Gebäuden</td></tr>
+      <tr><th scope="row">Besonderheiten der Völker</th><td>Weihe (Goldene Ordnung), Furcht und Opfer (Namenloser Schrecken), Einklang (Stimme der Ahnen), Wandernest (Uralte Brut), Aufsätze (Tiefenschmiede) sind Vorschläge.</td><td>offen</td></tr>
+      <tr><th scope="row">Alchemie und Zauber</th><td>Nach Olivers Tabelle hat der Ewige Berg keine Alchemie; im Spiel hat nur er sie, und am 18.12.2026 hieß es „Tiefenschmiede ohne Alchemie“. Wandert die Alchemie zur Tiefenschmiede? Welches Volk bekommt eine Zauberwerkstatt?</td><td>mit den Gebäuden</td></tr>
+      <tr><th scope="row">Namenloser Schrecken</th><td>Skelett, Zombie, Todesritter und Vampir sind neutrale Monster, „Gruftwächter“ heißt schon ein Gegner der Kampagne. Gehören sie künftig zum Schrecken, oder bekommt er eigene Einheiten und Namen?</td><td>vor der Gestaltung</td></tr>
+      <tr><th scope="row">Stimme der Ahnen</th><td>Startbiom (Vorschlag: Steppe oder Hochland), neues Wappen, Rolle in der Geschichte der Kampagne.</td><td>vor der Gestaltung</td></tr>
+      <tr><th scope="row">Wellen</th><td>Wie verhindert man, dass eine große Welle und ein Angriff der Helden gleichzeitig eintreffen und die Partie auf einen Schlag entscheiden? Bekommt jedes Volk unterschiedlich wertvolle Verstärkung? Gehört jede Burg fest einem Lord?</td><td>mit Gläubigen und Aufträgen</td></tr>
+      <tr><th scope="row">Preise</th><td>Fahnen, Gläubige, Aufträge, Wunder, Glaubenszuwachs, dazu Goldkosten der Gebäude und die Zinsgrenze. Oliver: erst spät gemeinsam abstimmen, wenn die Mengen feststehen.</td><td>spät</td></tr>
       <tr><th scope="row">Wunder</th><td>Wie viel Glauben kostet ein Wunder, wirkt es einmal oder dauerhaft? Welche Wunder hat jedes Volk?</td><td>mit den Wundern</td></tr>
-      <tr><th scope="row">Kampagne</th><td>Wann wechselt die Kampagne von Betten zu Aspekten?</td><td>nach Gefecht und Einführung</td></tr>
+      <tr><th scope="row">Einführung</th><td>Wie führt die neue Einführung durch Aspekte, Kartenorte, Goldtakt, Wellen, Glaube und Wunder?</td><td>offen</td></tr>
+      <tr><th scope="row">Karte</th><td>Feste, handgebaute Karten mit ausgelosten Inhalten oder Karten aus dem Startwert?</td><td>offen</td></tr>
       <tr><th scope="row">Heldenzuzug</th><td>Kann ein Held die Stadt wieder verlassen, wenn sie ihm nicht mehr gefällt?</td><td>offen</td></tr>
       <tr><th scope="row">Beute</th><td>Wer erhält das Gold bei einer Gruppenleistung? Wie teilen Gruppen Gegenstände?</td><td>mit Beute und Ausrüstung</td></tr>
       <tr><th scope="row">Attribute</th><td>Wie gewichtet die Klasse den Startwurf? Was passiert mit Aufstiegspunkten, wenn passende Attribute schon bei 10 liegen?</td><td>mit Stufe 5 und Talenten</td></tr>
       <tr><th scope="row">Kampf</th><td>Wann verbraucht ein verfehlter Zauber Mana, wie sinkt Müdigkeit im Kampf, in welchem Zustand kehrt ein wiederbelebter Held zurück?</td><td>mit Magie und Fähigkeiten</td></tr>
-      <tr><th scope="row">Mehrspieler</th><td>Bedeutet Glaube null im Zweierteam das Ausscheiden des Einzelnen oder des Teams?</td><td>mit dem Mehrspieler</td></tr>
+      <tr><th scope="row">Mehrspieler</th><td>Regeln der Rangliste: Punkte, Platzierungen, Gleichstände.</td><td>mit dem Mehrspieler</td></tr>
       <tr><th scope="row">Zauberwerkstatt</th><td>Wer setzt die Zauberschriftrollen ein, und wie hängen sie mit Zauberfragmenten und Glauben zusammen?</td><td>mit der Zauberwerkstatt</td></tr>
       <tr><th scope="row">Fraktionen</th><td>Schreibweise „Namenloser Schrecken“ oder „Namenlose Schrecken“; Biomwirkungen. Symbol für Heilig (bisher ein Kreuz).</td><td>offen</td></tr>
     </tbody>

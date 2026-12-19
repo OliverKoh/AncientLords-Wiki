@@ -1,5 +1,5 @@
 titel: 02 – Stadt und Bauen
-einleitung: Du bestimmst, was wo gebaut wird. Deine Arbeiter führen es aus. Jedes Gebäude entsteht sichtbar in sechs Phasen.
+einleitung: Du bestimmst, was wo gebaut wird. Deine Arbeiter führen es aus. Jedes Gebäude steht nur einmal, wächst in drei Stufen und liefert Aspekte.
 ---
 <section id="stadt">
   <h2>Die Stadt <span class="badge fixed">Im Spiel</span></h2>
@@ -37,36 +37,91 @@ einleitung: Du bestimmst, was wo gebaut wird. Deine Arbeiter führen es aus. Jed
 </section>
 
 <section id="gebaeude">
-  <h2>Die Gebäude <span class="badge fixed">Im Spiel</span></h2>
-  <p>Gebäude kosten nur Gold und liefern Aspekte, je Ausbaustufe einmal (siehe <a href="resources.html#aspekte">Aspekte</a>). Helden wohnen in dem Gebäude, das ihren Aspekt liefert; das Haupthaus ist nur Notquartier. Alle Gebäude haben 500 Lebenspunkte (Haupthaus 1.000) und können beschädigt und zerstört werden. Wer in einem zerstörten Gebäude war, steht danach wieder draußen.</p>
-  <h3>Tiefenschmiede</h3>
+  <h2>Die Gebäude</h2>
+  <p>Gebäude kosten nur Gold und liefern Aspekte (siehe <a href="resources.html#aspekte">Aspekte</a>). Helden wohnen in dem Gebäude, das ihren Aspekt liefert; das Haupthaus ist nur Notquartier. Alle Gebäude haben 500 Lebenspunkte (Haupthaus 1.000) und können beschädigt und zerstört werden. Wer in einem zerstörten Gebäude war, steht danach wieder draußen.</p>
+  <h3>Regeln für alle Völker <span class="badge open">Geplant</span></h3>
+  <ul>
+    <li><strong>Jedes Gebäude steht nur einmal</strong> (Oliver, 19.12.2026). Die Städte bleiben kompakt, die Modelle dürfen größer und schöner werden, und das Abstimmen wird einfacher.</li>
+    <li><strong>Drei Stufen.</strong> Jede Stufe bringt den Aspekt des Gebäudes ein weiteres Mal, +50 % Lebenspunkte und eine bessere Aufgabe, etwa bessere Ware in der Schmiede.</li>
+    <li><strong>Das Haupthaus ist ein normales Gebäude.</strong> Solange es steht, lässt es sich reparieren. Eine große Welle darf es ganz einreißen; fällt es, ist die Partie verloren. Eine Grenze für den Schaden je Welle gibt es nicht.</li>
+    <li><strong>Reparieren kostet Gold,</strong> so wie Neubau und Ausbau.</li>
+    <li><strong>Wenige, teure Türme.</strong> Die Helden sind die lebenden Türme. Namenloser Schrecken und Uralte Brut haben gar keine Türme.</li>
+  </ul>
+  <p class="muted">Im Spiel dürfen Gebäude noch mehrfach gebaut werden, und das Reparieren kostet nichts. Die drei Stufen gibt es schon (siehe <a href="#ausblick">Ausblick</a>).</p>
+</section>
+
+<section id="bedarf">
+  <h2>Gebäudebedarf je Volk <span class="badge concept">Konzept</span></h2>
+  <p>Die Gebäudearten werden als Ganzes überarbeitet, sobald dieses Konzept steht (Oliver, 19.12.2026). Der Rahmen dafür:</p>
+  <ul>
+    <li><strong>Haupthaus:</strong> Herz der Stadt. Hier liefert der Steuereintreiber ab, von hier kommt das Gold der <a href="resources.html#ausschuettung">Ausschüttung</a>.</li>
+    <li><strong>Ein Aspektgebäude je eigenem Aspekt.</strong> Es liefert den Aspekt, beherbergt die Helden dazu und hat eine eigene Aufgabe, die mit den Stufen wächst.</li>
+    <li><strong>Taverne:</strong> Rast, Treffpunkt für Gruppen, Aushang, Trophäenhandel.</li>
+    <li><strong>Verteidigung:</strong> wenige Türme, wo das Volk welche hat.</li>
+    <li><strong>Gebäude für die Besonderheit</strong> des Volkes (siehe <a href="factions.html">Fraktionen</a>).</li>
+  </ul>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Volk</th><th scope="col">Aspektgebäude für</th><th scope="col">Türme</th><th scope="col">Besonderes</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Tiefenschmiede</th><td>Eisen ★, Mechanik ★, Natur, Heilig, Tod</td><td>ja</td><td>Aufsätze für die Ausrüstung im Mechanik-Gebäude</td></tr>
+      <tr><th scope="row">Ewiger Berg</th><td>Eisen ★, Mystik ★, Natur, Heilig, Schatten</td><td>ja</td><td>Zauberwerkstatt</td></tr>
+      <tr><th scope="row">Goldene Ordnung</th><td>Heilig ★, Mystik ★, Eisen, Mechanik, Tod</td><td>ja</td><td>–</td></tr>
+      <tr><th scope="row">Namenloser Schrecken</th><td>Schatten ★, Tod ★, Natur, Mystik, Gift</td><td>nein</td><td>–</td></tr>
+      <tr><th scope="row">Stimme der Ahnen</th><td>Natur ★, Heilig ★, Tod ★, Mystik</td><td>ja</td><td>–</td></tr>
+      <tr><th scope="row">Uralte Brut</th><td>Natur ★, Gift ★, Heilig, Schatten, Tod</td><td>nein</td><td>Stall für Urhörner und Raptoren; das Nest als Haupthaus</td></tr>
+    </tbody>
+  </table></div>
+  <p>Offen ist, welches Volk Alchemie und Zauberwerkstatt bekommt (siehe <a href="open-points.html#offen">offene Fragen</a>), und wie viele Aspekte Haupthaus und Gebäude liefern.</p>
+
+  <h3>Durchgerechnet: Helden je Ausbaustand</h3>
+  <p>Eine erste Rechnung mit einer <strong>Annahme, die noch nicht entschieden ist</strong>: Das Haupthaus liefert je Stufe jeden Hauptaspekt einmal, jedes Aspektgebäude je Stufe einen Aspekt. Das ergibt bei jedem Volk 7 Aspekte je voller Stufe und 21 bei vollem Ausbau. Gezählt sind nur eigene Gebäude, ohne Kartenorte, mit dem <a href="helden.html#klassen">Aspektbedarf der Klassen</a>.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Volk</th><th scope="col">Haupthaus allein</th><th scope="col">alles Stufe 1</th><th scope="col">alles Stufe 2</th><th scope="col">alles Stufe 3</th><th scope="col">Stufe 3, jede Zusatzklasse einmal</th><th scope="col">dabei bleiben frei</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Tiefenschmiede</th><td>1</td><td>4</td><td>8</td><td>12</td><td>10</td><td>5 Mechanik, 2 Tod</td></tr>
+      <tr><th scope="row">Ewiger Berg</th><td>2</td><td>7</td><td>14</td><td>21</td><td>16</td><td>–</td></tr>
+      <tr><th scope="row">Goldene Ordnung</th><td>2</td><td>5</td><td>10</td><td>15</td><td>14</td><td>2 Mechanik, 1 Tod</td></tr>
+      <tr><th scope="row">Namenloser Schrecken</th><td>2</td><td>6</td><td>12</td><td>18</td><td>15</td><td>2 Gift</td></tr>
+      <tr><th scope="row">Stimme der Ahnen</th><td>3</td><td>7</td><td>14</td><td>21</td><td>18</td><td>–</td></tr>
+      <tr><th scope="row">Uralte Brut</th><td>1</td><td>5</td><td>10</td><td>15</td><td>11</td><td>4 Gift, 2 Tod</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>Die mittleren Spalten zeigen die höchste Heldenzahl, die die Aspekte tragen. Das Ziel am Ende sind 12–16 Helden.</li>
+    <li>Tiefenschmiede und Brut erreichen das Ziel nur mit Kartenorten, Ewiger Berg und Stimme der Ahnen liegen darüber.</li>
+    <li>Mechanik bei der Tiefenschmiede und Gift bei der Brut bleiben großteils ungenutzt, weil keine Grundklasse sie braucht. Vorschlag: Die Werkstücke des Tüftlers binden Mechanik, die Tiere aus dem Stall binden Gift. Dann bezahlt das Volk seine Besonderheit mit seinem Hauptaspekt.</li>
+    <li>Für 3–4 Helden am Anfang reicht das Haupthaus allein bei keinem Volk außer der Stimme der Ahnen; alle brauchen dafür ihre ersten Gebäude.</li>
+  </ul>
+
+  <h3>Stand im Spiel: Tiefenschmiede <span class="badge fixed">Im Spiel</span></h3>
+  <p>Die Gebäude im Spiel stammen aus der Zeit vor der Aspektmatrix. Die Tiefenschmiede hat dort noch Gebäude für Mystik und Schatten und keines für Tod.</p>
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Gebäude</th><th scope="col">Gold</th><th scope="col">Aspekte je Stufe</th><th scope="col">Aufgabe</th></tr></thead>
     <tbody>
       <tr><th scope="row">Haupthaus</th><td>steht zu Beginn</td><td>Eisen, Heilig</td><td>Herz der Stadt; sein Fall beendet die Partie. Hier liefert der Steuereintreiber ab. Notquartier für Helden ohne passendes Gebäude.</td></tr>
-      <tr><th scope="row">Schmiede</th><td>180</td><td>Eisen</td><td>Verkauft bessere Waffen. Eisen brauchen Krieger und Tüftler.</td></tr>
-      <tr><th scope="row">Jägerhalle</th><td>120</td><td>Natur</td><td>Natur brauchen Jäger, Berserker und Hüter.</td></tr>
-      <tr><th scope="row">Zwergentempel</th><td>120</td><td>Heilig</td><td>+1 Glaube je Spieltag. Heilig brauchen Priester und Paladin.</td></tr>
-      <tr><th scope="row">Runenschmiede-Gilde</th><td>120</td><td>Mystik</td><td>Mystik brauchen Magier und Hüter.</td></tr>
+      <tr><th scope="row">Schmiede</th><td>180</td><td>Eisen</td><td>Verkauft bessere Waffen.</td></tr>
+      <tr><th scope="row">Jägerhalle</th><td>120</td><td>Natur</td><td>Zieht Jäger und Berserker an.</td></tr>
+      <tr><th scope="row">Zwergentempel</th><td>120</td><td>Heilig</td><td>+1 Glaube je Spieltag. Zieht Priester und Paladin an.</td></tr>
+      <tr><th scope="row">Runenschmiede-Gilde</th><td>120</td><td>Mystik</td><td>Zieht Magier und Tüftler an.</td></tr>
       <tr><th scope="row">Tüftlerhütte</th><td>120</td><td>Mechanik</td><td>Mechanik braucht der Tüftler.</td></tr>
       <tr><th scope="row">Diebesgilde</th><td>120</td><td>Schatten</td><td>Schatten braucht der Schurke.</td></tr>
       <tr><th scope="row">Taverne</th><td>120</td><td>–</td><td>Rast gegen Gold mit doppelter Heilung, Treffpunkt für Gruppen, Aushang, Trophäenhandel.</td></tr>
       <tr><th scope="row">Wachturm</th><td>120</td><td>–</td><td>Schießt alle 2 s auf den nächsten sichtbaren Feind bis 22 m ab der Turmkante, 8–12 Schaden.</td></tr>
-      <tr><th scope="row">Clanhalle</th><td>180</td><td>–</td><td>Aufgabe noch offen.</td></tr>
+      <tr><th scope="row">Clanhalle</th><td>180</td><td>–</td><td>Hier wählen Helden ab Stufe 5 ihre Subklasse.</td></tr>
       <tr><th scope="row">Sippenhaus</th><td>120</td><td>–</td><td>Nur in der Kampagne: zwei Betten. Im Gefecht entfällt es, dort wohnen Helden in ihren Aspektgebäuden.</td></tr>
     </tbody>
   </table></div>
-  <h3>Ewiger Berg</h3>
+  <h3>Stand im Spiel: Ewiger Berg <span class="badge fixed">Im Spiel</span></h3>
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Gebäude</th><th scope="col">Gold</th><th scope="col">Aspekte je Stufe</th><th scope="col">Aufgabe</th></tr></thead>
     <tbody>
       <tr><th scope="row">Wiege des Gesteins</th><td>steht zu Beginn</td><td>Eisen, Heilig</td><td>Haupthaus des Ewigen Bergs.</td></tr>
-      <tr><th scope="row">Schieferhof</th><td>180</td><td>Eisen</td><td>Eisen brauchen Krieger, Golem, Splitterer und Obsidianwächter.</td></tr>
-      <tr><th scope="row">Spähgrat</th><td>120</td><td>Natur</td><td>Natur braucht die Jägerin.</td></tr>
-      <tr><th scope="row">Herzterrasse</th><td>120</td><td>Heilig</td><td>+1 Glaube je Spieltag. Heilig brauchen Bernstein-Priesterin und Kristallweber.</td></tr>
-      <tr><th scope="row">Adergarten</th><td>180</td><td>Mystik</td><td>Mystik brauchen Kristallweber, Golem und Gargoyle-Magier.</td></tr>
+      <tr><th scope="row">Schieferhof</th><td>180</td><td>Eisen</td><td>Eisen-Gebäude des Bergs.</td></tr>
+      <tr><th scope="row">Spähgrat</th><td>120</td><td>Natur</td><td>Natur-Gebäude des Bergs.</td></tr>
+      <tr><th scope="row">Herzterrasse</th><td>120</td><td>Heilig</td><td>+1 Glaube je Spieltag.</td></tr>
+      <tr><th scope="row">Adergarten</th><td>180</td><td>Mystik</td><td>Mystik-Gebäude des Bergs.</td></tr>
       <tr><th scope="row">Resonanzspalte</th><td>120</td><td>Mystik</td><td>Zweite Mystik-Quelle.</td></tr>
-      <tr><th scope="row">Hangnische</th><td>120</td><td>Schatten</td><td>Schatten brauchen Felsenpirscher und Splitterer.</td></tr>
+      <tr><th scope="row">Hangnische</th><td>120</td><td>Schatten</td><td>Schatten-Gebäude des Bergs.</td></tr>
       <tr><th scope="row">Alchemiehaus</th><td>120</td><td>–</td><td>Forschung und Tränke (siehe <a href="magic.html#alchemie">Alchemie</a>).</td></tr>
       <tr><th scope="row">Bernsteinrast</th><td>120</td><td>–</td><td>Taverne des Ewigen Bergs.</td></tr>
     </tbody>
@@ -98,10 +153,10 @@ einleitung: Du bestimmst, was wo gebaut wird. Deine Arbeiter führen es aus. Jed
 <section id="ausblick">
   <h2>Ausblick</h2>
   <ul>
-    <li><span class="badge open">Geplant</span> <strong>Türme und Mauern an Kartenorten:</strong> Der Lord darf neben eroberten Kartenorten Wachtürme und Mauern bauen. Helden bleiben die lebenden Türme, die Bauten helfen ihnen, einen Ort zu halten.</li>
+    <li><span class="badge open">Geplant</span> <strong>Türme und Mauern an Kartenorten:</strong> Der Lord darf neben eroberten Kartenorten Wachtürme und Mauern bauen. Helden bleiben die lebenden Türme, die Bauten helfen ihnen, einen Ort zu halten. Türme bleiben wenige und teuer.</li>
     <li><span class="badge open">Geplant</span> Ein Bauplatz muss beim Setzen aktuell sichtbar sein; im Kriegsnebel ist Bauen gesperrt (kommt mit dem Kriegsnebel).</li>
     <li><span class="badge open">Geplant</span> Gestaltetes Baumenü mit Kategorien Profan, Militär, Arkan, Alchemie und Reichtum.</li>
-    <li><span class="badge fixed">Im Spiel</span> (08.12.2026) Reparatur: Freie Arbeiter reparieren beschädigte Gebäude der eigenen Stadt kostenlos, höchstens drei je Gebäude, so schnell wie der Bau (ein ganz zerstörtes Gebäude braucht etwa so lange wie ein Neubau). Baustellen gehen vor. Feuer erlischt mit steigenden Lebenspunkten.</li>
+    <li><span class="badge open">Geplant</span> Reparieren kostet Gold (Oliver, 19.12.2026). <span class="badge fixed">Im Spiel</span> (08.12.2026) Reparatur: Freie Arbeiter reparieren beschädigte Gebäude der eigenen Stadt noch kostenlos, höchstens drei je Gebäude, so schnell wie der Bau (ein ganz zerstörtes Gebäude braucht etwa so lange wie ein Neubau). Baustellen gehen vor. Feuer erlischt mit steigenden Lebenspunkten.</li>
     <li><span class="badge fixed">Im Spiel</span> (07.12.2026) Ausbaustufen über das Gebäudeportrait: Stufe 2 kostet 200 Gold, Stufe 3 350 Gold (Arbeitswerte für alle Gebäude). Je Stufe +50 % Lebenspunkte und die Aspekte des Gebäudes noch einmal. <span class="badge open">Geplant</span> gebäudeeigene Wirkungen, etwa bessere Ware in der Schmiede. <span class="badge fixed">Im Spiel</span> (12.12.2026) Manche Klassen kommen erst zu ausgebauten Gebäuden: Berserker brauchen eine Jägerhalle auf Stufe 2, Hüter eine Schmiede auf Stufe 2. Das Gebäudeportrait zeigt sie bis dahin ausgegraut mit „ab Stufe 2“, und der Erweitern-Knopf nennt, wen der Ausbau anlockt. <span class="badge concept">Konzept</span> Barde ab Taverne Stufe 2 (neue Klasse, offen).</li>
     <li><span class="badge fixed">Im Spiel</span> (07.12.2026) Abreißen über das Gebäudeportrait, zweiter Klick bestätigt: Die Hälfte der Bau- und Ausbaukosten kommt zurück, Bewohner verlassen das Haus. Das Haupthaus lässt sich nicht abreißen.</li>
   </ul>

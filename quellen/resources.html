@@ -10,7 +10,7 @@ einleitung: Gold baut, Glaube wirkt, Aspekte entscheiden, wer kommt. Gold fließ
     <div class="metric"><strong>Aspekte</strong><span>Voraussetzung, nie verbraucht</span></div>
     <div class="metric"><strong>480 s</strong><span>ein Spieltag</span></div>
   </div>
-  <p>Mit <strong>Gold</strong> bezahlst du Gebäude, Ausbau, Aushänge und Söldner. Gefecht und Mehrspieler starten mit 1.000 Gold. <strong>Glaube</strong> bezahlt Fahnen und Wunder (siehe <a href="gameplay.html#glaube">Glaube</a>). Holz, Stein und Nahrung gibt es nicht mehr (Oliver, 18.12.2026).</p>
+  <p>Mit <strong>Gold</strong> bezahlst du Gebäude, Ausbau, Reparatur, Aushänge und die Aufträge für deine Wellen. Gefecht und Mehrspieler starten mit 1.000 Gold. <strong>Glaube</strong> bezahlt Fahnen, Wunder und die Gläubigen, die deine Wellen verstärken (siehe <a href="gameplay.html#glaube">Glaube</a>). Holz, Stein und Nahrung gibt es nicht mehr (Oliver, 18.12.2026).</p>
 </section>
 
 <section id="aspekte">
@@ -18,16 +18,18 @@ einleitung: Gold baut, Glaube wirkt, Aspekte entscheiden, wer kommt. Gold fließ
   <p>Acht Aspekte sind die gemeinsame Sprache aller Völker: <strong>Schatten, Gift, Natur, Heilig, Tod, Mechanik, Eisen und Mystik</strong>. Sie werden nie ausgegeben. Sie sind eine Voraussetzung, so wie ein freier Bauplatz.</p>
   <ul>
     <li><strong>Woher:</strong> Jedes fertige Gebäude liefert seine Aspekte einmal je Ausbaustufe; eine Schmiede auf Stufe 3 liefert also 3 Eisen. Dazu kommen die Aspekte aller Kartenorte, die du hältst (siehe <a href="kartenwelt.html#kartenorte">Kartenorte</a>).</li>
-    <li><strong>Wofür:</strong> Jede Heldenklasse hat einen Aspektbedarf, der Krieger etwa 1 Eisen, der Paladin 2 Heilig. Ein Abenteurer bleibt nur, wenn sein Bedarf noch frei ist, und bindet ihn dann (siehe <a href="helden.html#zuzug">Heldenzuzug</a>). Außerdem bestimmen die Aspekte, welche Wunder dir angeboten werden (siehe <a href="magic.html#wunder">Wunder</a>); ein Wunder verbraucht sie nicht.</li>
+    <li><strong>Je Volk verschieden:</strong> Jedes Volk hat nur einen Teil der Aspekte selbst, meist zwei Haupt- und drei Nebenaspekte. Die übrigen gibt es für es nur über Kartenorte (siehe <a href="factions.html#aspekte">Aspektmatrix</a>).</li>
+    <li><strong>Wofür:</strong> Jede Heldenklasse hat einen Aspektbedarf: Grundklassen 1 Aspekt, Zusatzklassen 2, der Golem 3. Der Zwergenkrieger braucht 1 Eisen, der Paladin 1 Heilig und 1 Eisen. Welchen Aspekt eine Klasse braucht, legt ihr Volk fest (siehe <a href="helden.html#klassen">Heldenklassen</a>). Ein Abenteurer bleibt nur, wenn sein Bedarf noch frei ist, und bindet ihn dann (siehe <a href="helden.html#zuzug">Heldenzuzug</a>). Außerdem bestimmen die Aspekte, welche Wunder dir angeboten werden (siehe <a href="magic.html#wunder">Wunder</a>); ein Wunder verbraucht sie nicht.</li>
     <li><strong>Frei, gebunden, gesperrt:</strong> Gesamt ist, was Gebäude und Orte liefern. Gebunden ist, was lebende Helden brauchen. Fällt ein Held, bleiben seine Aspekte 30 Sekunden plus 15 Sekunden je Stufe gesperrt; ein Veteran fehlt also länger als ein Neuling.</li>
     <li><strong>Verlust:</strong> Geht ein Kartenort verloren, bleiben die Helden. Es kommen nur keine neuen, bis wieder genug frei ist.</li>
   </ul>
-  <p>Aspekte bestimmen nur zwei Dinge: deine Helden und deine Wunder. Söldner und Wellen hängen nicht davon ab.</p>
-  <p class="muted">Die Aspektwerte der Gebäude und Klassen sind vorläufige Arbeitswerte (siehe <a href="economy.html#gebaeude">Gebäude</a> und <a href="helden.html#klassen">Klassen</a>). <span class="badge open">Geplant</span> Eine Kopfleiste mit Gold, Glaube und den eigenen Aspekten.</p>
+  <p>Aspekte bestimmen nur zwei Dinge: deine Helden und deine Wunder. Wellen hängen nicht davon ab.</p>
+  <p><span class="badge concept">Konzept</span> <strong>Zweite Bindung:</strong> Auch die Sondereinheiten eines Volkes könnten Aspekte binden, etwa die Werkstücke des Tüftlers Mechanik oder die Tiere aus dem Stall der Brut Gift. Dann trägt dasselbe System aus frei, gebunden und gesperrt auch die Besonderheiten der Völker.</p>
+  <p class="muted">Die Aspektwerte der Gebäude sind vorläufige Arbeitswerte (siehe <a href="economy.html#gebaeude">Gebäude</a>). Im Spiel gilt noch der Aspektbedarf vom 18.12.2026 (siehe <a href="helden.html#klassen">Klassen</a>). <span class="badge open">Geplant</span> Eine Kopfleiste mit Gold, Glaube und den eigenen Aspekten.</p>
 </section>
 
 <section id="ausschuettung">
-  <h2>Goldausschüttung und Zinsen <span class="badge open">Geplant</span></h2>
+  <h2>Goldausschüttung und Zinsen <span class="badge fixed">Im Spiel</span></h2>
   <p>Gold kommt in kleinen Dosen, viermal am Tag (alle 120 Sekunden). Bei jeder Ausschüttung erhält die Stadtkasse:</p>
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Quelle</th><th scope="col">Betrag je Ausschüttung</th></tr></thead>
@@ -37,8 +39,8 @@ einleitung: Gold baut, Glaube wirkt, Aspekte entscheiden, wer kommt. Gold fließ
       <tr><th scope="row">Zinsen</th><td>1 Gold je volle 10 Gold in der Kasse, höchstens 5</td></tr>
     </tbody>
   </table></div>
-  <p>Die Zinsen machen Sparen zu einer Entscheidung: Wer 50 Gold liegen lässt, bekommt jedes Mal 5 dazu, fehlt aber beim nächsten Bau oder bei den Söldnern für die nächste Welle.</p>
-  <p class="muted">Arbeitswerte. Die Ausschüttung ersetzt das frühere Grundeinkommen aus Sippenhäusern.</p>
+  <p>Die Zinsen sollen Sparen zu einer Entscheidung machen: Wer Gold liegen lässt, bekommt jedes Mal etwas dazu, dem fehlt es aber beim nächsten Bau oder beim Auftrag für die nächste Welle.</p>
+  <p class="muted">Arbeitswerte, seit 19.12.2026 im Gefecht. Die Ausschüttung ersetzt das frühere Grundeinkommen aus Sippenhäusern. Offen: Die Zinsgrenze ist schon bei 50 Gold erreicht und entscheidet deshalb noch nichts; Goldkosten und Zinsen werden gemeinsam neu abgestimmt.</p>
 </section>
 
 <section id="geldfluss">
@@ -55,7 +57,8 @@ einleitung: Gold baut, Glaube wirkt, Aspekte entscheiden, wer kommt. Gold fließ
       <tr><th scope="row">Alchemie <span class="badge fixed">Im Spiel</span></th><td>Helden kaufen freigegebene Tränke, 30 Gold je Trank (siehe <a href="magic.html#alchemie">Alchemie</a>).</td><td>50 %</td></tr>
       <tr><th scope="row">Trophäen <span class="badge fixed">Im Spiel</span> <span class="badge open">Anteil geplant</span></th><td>Der Wirt tauscht Felle, Zähne und Klauen gegen Gold, sobald ein Held die Taverne betritt (Trophäenwerte doppelt, 18.12.2026).</td><td>geplant 20 % des Verkaufswerts</td></tr>
       <tr><th scope="row">Aushang <span class="badge fixed">Im Spiel</span></th><td>Du bezahlst 50 Gold für ein Gesuch in der Taverne (siehe <a href="helden.html#zuzug">Heldenzuzug</a>).</td><td>kostet die Stadt</td></tr>
-      <tr><th scope="row">Söldner <span class="badge open">Geplant</span></th><td>Du kaufst Söldner für deine nächste Welle (siehe <a href="neutrale-gegner.html#soeldner">Söldner</a>).</td><td>kostet die Stadt</td></tr>
+      <tr><th scope="row">Wellen-Aufträge <span class="badge open">Geplant</span></th><td>Du bezahlst im Voraus einen Auftrag für deine nächste Welle. Gelingt er, bekommst du Glauben; scheitert er, ist das Gold weg (siehe <a href="neutrale-gegner.html#verstaerkung">Wellen verstärken</a>). Im Spiel kaufst du bisher Söldner für Gold.</td><td>kostet die Stadt</td></tr>
+      <tr><th scope="row">Reparatur <span class="badge open">Geplant</span></th><td>Beschädigte Gebäude zu reparieren kostet Gold, auch beim Haupthaus (siehe <a href="economy.html#gebaeude">Gebäude</a>).</td><td>kostet die Stadt</td></tr>
     </tbody>
   </table></div>
   <p>Jeder neue Held bringt 50 Gold mit.</p>

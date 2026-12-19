@@ -1,23 +1,35 @@
 titel: 06 – Monster, Höhlen und Wellen
-einleitung: Monster hausen in Höhlen und Instanzen und greifen an, was sie sehen. Zweimal am Tag ziehen Wellen aus neutralen Burgen zum Gegner, verstärkt mit Söldnern, die du kaufst.
+einleitung: Monster hausen in Höhlen und Instanzen und greifen an, was sie sehen. Zweimal am Tag ziehen Wellen aus neutralen Burgen zum Gegner. Du verstärkst sie mit Gläubigen und gibst ihnen Aufträge.
 ---
 <section id="wellen">
-  <h2>Wellen <span class="badge open">Geplant</span></h2>
+  <h2>Wellen <span class="badge fixed">Im Spiel</span></h2>
   <p>Zweimal am Tag (alle 240 Sekunden) bricht aus jeder der beiden <a href="kartenwelt.html#burgen">neutralen Burgen</a> eine Welle auf und zieht zum Haupthaus des Gegners. Unterwegs greift sie an, was ihr begegnet: Helden, Arbeiter, Kartenorte und Gebäude. Die erste Welle kommt nach einem halben Tag.</p>
   <ul>
-    <li><strong>Grundwelle:</strong> Jede Burg schickt neutrale Kämpfer, am ersten Tag vier, je Tag einer mehr, höchstens acht. Beide Seiten bekommen gleich starke Grundwellen.</li>
-    <li><strong>Söldner:</strong> Was du dazukaufst, zieht mit deiner nächsten Welle (siehe <a href="#soeldner">Söldner</a>).</li>
+    <li><strong>Grundwelle:</strong> Jede Burg schickt neutrale Kämpfer, am ersten Tag vier, je Tag einer mehr, höchstens acht. Beide Seiten bekommen gleich starke Grundwellen. Die Grundkämpfer sind für alle Völker gleich und wachsen berechenbar mit.</li>
+    <li><strong>Verstärkung:</strong> Mit Glauben rufst du Gläubige dazu, mit Gold gibst du der Welle einen Auftrag (siehe <a href="#verstaerkung">Wellen verstärken</a>).</li>
     <li><strong>Fanatismus:</strong> Je volle 10 Glauben deines Lords kämpft deine Welle eine Stufe stärker, höchstens fünf Stufen. Der Glaube wird dafür nicht verbraucht (siehe <a href="gameplay.html#glaube">Glaube</a>).</li>
     <li><strong>Beute:</strong> Welleneinheiten lassen Gold fallen, dazu manchmal Zutaten und Zauberfragmente. Für die Helden ist eine feindliche Welle also auch eine Gelegenheit.</li>
     <li><strong>Glaube:</strong> Erreicht deine Welle die feindliche Stadt, bekommst du +1 Glauben je Einheit, +2 je zerstörtem Gebäude und +3 je erschlagenem Helden. Wehrst du eine feindliche Welle vollständig ab, bekommst du +2. Der Gegner verliert dabei keinen Glauben.</li>
+    <li><strong>Haupthaus:</strong> Eine Welle darf das Haupthaus ganz einreißen. Es gibt keine Grenze für den Schaden je Welle; wer alles auf eine große Welle setzt und scheitert, steht danach mit leeren Händen da.</li>
   </ul>
-  <p>Die Helden sind deine lebenden Türme: Wer die Welle abfängt, entscheidet jeder selbst nach seiner Persönlichkeit (siehe <a href="helden.html#vorlieben">Vorlieben</a>). Wachtürme und Mauern helfen ihnen.</p>
-  <p class="muted">Arbeitswerte. Wellen gibt es im Gefecht und im Mehrspieler; die Kampagne nutzt eigene Angriffswellen (siehe <a href="#festung">Feldzüge</a>).</p>
+  <p>Die Helden sind deine lebenden Türme: Wer die Welle abfängt, entscheidet jeder selbst nach seiner Persönlichkeit (siehe <a href="helden.html#vorlieben">Vorlieben</a>). Türme gibt es wenige, und sie sind teuer. Der Lord selbst greift nur über eine Verteidigungsfahne ein (siehe <a href="gameplay.html#visionen">Fahnen</a>).</p>
+  <p><strong>Helden kämpfen weiter auch auf der Karte gegeneinander</strong> (Oliver, 19.12.2026). Wellen ersetzen diese Kämpfe nicht. Offen ist, wie verhindert wird, dass eine große Welle und ein Angriff der Helden gleichzeitig eintreffen und die Partie auf einen Schlag entscheiden.</p>
+  <p><span class="badge open">Geplant</span> <strong>Eskalation:</strong> Ab Tag 6 werden die Wellen deutlich stärker, ab Tag 8 mit jeder Welle weiter, bis ein Haupthaus fällt (siehe <a href="gameplay.html#spielende">Spielende</a>). Die nächste Welle wird vorher angezeigt.</p>
+  <p class="muted">Arbeitswerte, seit 19.12.2026 im Gefecht. Die Kampagne nutzt eigene Angriffswellen (siehe <a href="#festung">Feldzüge</a>).</p>
 </section>
 
-<section id="soeldner">
-  <h2>Söldner <span class="badge open">Geplant</span></h2>
-  <p>In deiner Burg kaufst du mit Gold Söldner für deine nächste Welle. Jeder Söldner zieht einmal mit; wer überlebt, kämpft bis zum Ende seiner Welle weiter. So wird Gold verzögert zu Glauben: Söldner kosten Gold, das dir für Häuser fehlt, verstärken aber deine Angriffe, und erfolgreiche Angriffe bringen Glauben.</p>
+<section id="verstaerkung">
+  <h2>Wellen verstärken: Gläubige und Aufträge <span class="badge open">Geplant</span></h2>
+  <p>Zwei Kassen, zwei Wege (Oliver, 19.12.2026):</p>
+  <ul>
+    <li><strong>Glaube ruft Gläubige.</strong> Gläubige sind Kämpfer deines Volkes, die an deinen Gott glauben und mit deiner nächsten Welle ziehen. Jedes Volk hat eigene: Eidbrüder (Tiefenschmiede), Steinlinge (Ewiger Berg), Pilgerstreiter (Goldene Ordnung), Wiedergänger (Namenloser Schrecken), Ahnentreue (Stimme der Ahnen), Schlüpflinge (Uralte Brut).</li>
+    <li><strong>Gold bezahlt Aufträge.</strong> Ein Auftrag gibt deiner Welle ein Ziel: einen bestimmten Helden des Gegners jagen, ein Gebäude einreißen, eine Goldmine einnehmen. Du bezahlst im Voraus. Gelingt der Auftrag, bekommst du Glauben; scheitert er, ist das Gold weg.</li>
+  </ul>
+  <p>So wird Glaube ausgegeben statt nur gehortet, und Gold bekommt einen Zweck jenseits des Bauens. Der Fanatismus bleibt: Wer seinen Glauben behält, hat die stärkere Grundwelle, wer ihn ausgibt, die größere.</p>
+  <p class="muted">Offen: Olivers Idee, dass jedes Volk unterschiedlich wertvolle Verstärkung hat (teurer heißt gefährlicher), eine Vorschau der nächsten Welle und alle Preise. Die Preise werden erst spät abgestimmt.</p>
+
+  <h3>Stand im Spiel: Söldner für Gold <span class="badge fixed">Im Spiel</span></h3>
+  <p>Bis Gläubige und Aufträge gebaut sind, kaufst du in deiner Burg mit Gold Söldner für deine nächste Welle. Jeder Söldner zieht einmal mit. Höchstens acht je Welle, für alle Völker dasselbe Angebot.</p>
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Söldner</th><th scope="col">Rolle</th><th scope="col">Gold</th><th scope="col">ab</th></tr></thead>
     <tbody>
@@ -28,11 +40,7 @@ einleitung: Monster hausen in Höhlen und Instanzen und greifen an, was sie sehe
       <tr><th scope="row">Rammbock</th><td>Schaden an Gebäuden, wehrt sich kaum</td><td>80</td><td>Tag 3</td></tr>
     </tbody>
   </table></div>
-  <ul>
-    <li>Höchstens acht Söldner je Welle. Alle Völker haben dasselbe Angebot; Aspekte spielen keine Rolle.</li>
-    <li>Der Gegner sieht, wie groß deine Welle ist, aber erst beim Aufbruch, woraus sie besteht.</li>
-  </ul>
-  <p class="muted">Arbeitswerte. Namen, Werte und Modelle der Söldner folgen.</p>
+  <p class="muted">Arbeitswerte. Die Söldner erscheinen vorläufig als Skelette; der Computer kauft noch keine.</p>
 </section>
 
 <section id="verhalten">

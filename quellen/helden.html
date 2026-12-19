@@ -1,5 +1,5 @@
 titel: 04 – Helden
-einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stadt, sie wählen ihre Handlungen, und sie sagen dir, warum.
+einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stadt, sie wählen ihre Handlungen, und sie sagen dir, warum. Jedes Volk hat fünf Grundklassen und vier eigene.
 ---
 <section id="heldenbilder">
   <h2>Heldenbilder <span class="badge fixed">Im Spiel</span></h2>
@@ -20,23 +20,81 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
 </section>
 
 <section id="klassen">
-  <h2>Heldenklassen <span class="badge fixed">Im Spiel</span></h2>
-  <p>Jede Klasse braucht bestimmte Aspekte, damit ein Held dieser Klasse in deiner Stadt bleiben kann (siehe <a href="resources.html#aspekte">Aspekte</a>). Der Aspekt prägt auch, was ein Held auf der Karte bevorzugt (siehe <a href="#vorlieben">Vorlieben</a>).</p>
+  <h2>Heldenklassen <span class="badge open">Geplant</span></h2>
+  <p>Jedes Volk hat neun Heldenklassen: die fünf <strong>Grundklassen</strong>, die es bei allen gibt, und vier eigene <strong>Zusatzklassen</strong> (Oliver, 19.12.2026). Jede Klasse braucht Aspekte, damit ein Held dieser Klasse in deiner Stadt bleiben kann (siehe <a href="resources.html#aspekte">Aspekte</a>). Der Aspekt prägt auch, was ein Held auf der Karte bevorzugt (siehe <a href="#vorlieben">Vorlieben</a>).</p>
+  <ul>
+    <li><strong>Grundklassen brauchen 1 Aspekt, Zusatzklassen 2.</strong> Einzelne Klassen brauchen als Eigenart ihres Volkes 3, bisher nur der Golem.</li>
+    <li><strong>Welchen Aspekt eine Klasse braucht, legt ihr Volk fest.</strong> Ein Krieger kostet bei den Zwergen Eisen, beim Namenlosen Schrecken Tod.</li>
+    <li><strong>Manche Klassen kommen erst mit einem Kartenort.</strong> Braucht eine Klasse einen Aspekt, den ihr Volk nicht selbst hat, kommt sie erst, wenn du einen passenden <a href="kartenwelt.html#kartenorte">Kartenort</a> hältst. Sie gehört trotzdem zum Volk und trägt sein Aussehen.</li>
+    <li><strong>Die Spezialisierung ab Stufe 5 kostet nichts,</strong> weder Gold noch Aspekte noch Glaube (siehe <a href="#aufstieg">Subklassen</a>).</li>
+  </ul>
+
+  <h3 id="grundklassen">Grundklassen: gleiche Fähigkeiten, eigenes Aussehen</h3>
+  <p>Die fünf Grundklassen haben bei allen Völkern dieselben Fähigkeiten, Werte und Spezialisierungen. Nur Aussehen und Name unterscheiden sich. So muss jede Grundklasse nur einmal abgestimmt werden.</p>
+  <ul>
+    <li><strong>Krieger:</strong> Nahkampf, Tank; blockt und pariert.</li>
+    <li><strong>Jäger:</strong> Fernkampf mit Bogen, sieht weit.</li>
+    <li><strong>Priester:</strong> Heiler.</li>
+    <li><strong>Magier:</strong> Fernkampf mit Feuer und Frost.</li>
+    <li><strong>Schurke:</strong> Nahkampf aus dem Verborgenen.</li>
+  </ul>
+  <p>Die Kopfzeile nennt den Aspekt, den die Klasse üblicherweise braucht; wo ein Volk abweicht, steht es in Klammern. <em>Kursiv</em> gesetzte Klassen kommen erst mit einem Kartenort, weil ihrem Volk dieser Aspekt fehlt.</p>
   <div class="table-wrap"><table>
-    <thead><tr><th scope="col">Klasse (Tiefenschmiede)</th><th scope="col">Rolle</th><th scope="col">Aspektbedarf</th></tr></thead>
+    <thead><tr><th scope="col">Volk</th><th scope="col">Krieger<br/>Eisen</th><th scope="col">Jäger<br/>Natur</th><th scope="col">Priester<br/>Heilig</th><th scope="col">Magier<br/>Mystik</th><th scope="col">Schurke<br/>Schatten</th><th scope="col">Von Anfang an</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Zwergenkrieger</th><td>Nahkampf, Tank; Hammer, kann parieren und blocken</td><td>1 Eisen</td></tr>
-      <tr><th scope="row">Zwergenjäger</th><td>Fernkampf mit Bogen, nur mit freier Sichtlinie</td><td>1 Natur</td></tr>
-      <tr><th scope="row">Zwergenberserker</th><td>Nahkampf mit Zweihandaxt, viel Schaden, wenig Schutz</td><td>2 Natur</td></tr>
-      <tr><th scope="row">Zwergenhüter</th><td>Naturmagie, Schutz und Heilung</td><td>1 Natur, 1 Mystik</td></tr>
-      <tr><th scope="row">Zwergenmagier</th><td>Fernkampf mit Runenmagie</td><td>1 Mystik</td></tr>
-      <tr><th scope="row">Zwergenpaladin</th><td>Tank und Heiler</td><td>2 Heilig</td></tr>
-      <tr><th scope="row">Zwergenpriester</th><td>Heiler</td><td>1 Heilig</td></tr>
-      <tr><th scope="row">Zwergenschurke</th><td>Nahkampf aus dem Verborgenen</td><td>1 Schatten</td></tr>
-      <tr><th scope="row">Zwergentüftler</th><td>Fernkampf mit Mechanik</td><td>1 Mechanik, 1 Eisen</td></tr>
+      <tr><th scope="row">Tiefenschmiede</th><td>Zwergenkrieger</td><td>Zwergenjäger</td><td>Zwergenpriester</td><td><em>Runenmagier</em></td><td><em>Zwergenschurke</em></td><td>3</td></tr>
+      <tr><th scope="row">Ewiger Berg</th><td>Krieger</td><td>Jägerin</td><td>Bernstein-Priesterin</td><td>Gargoyle</td><td>Felsenpirscher</td><td>5</td></tr>
+      <tr><th scope="row">Goldene Ordnung</th><td>Waffenknecht</td><td><em>Bogenschütze</em></td><td>Priesterin</td><td>Ordensmagier</td><td><em>Spitzel</em></td><td>3</td></tr>
+      <tr><th scope="row">Namenloser Schrecken</th><td>Gruftwächter (Tod)</td><td>Nachtjäger</td><td><em>Kultist</em></td><td>Kultmagier</td><td>Meuchler</td><td>4</td></tr>
+      <tr><th scope="row">Stimme der Ahnen</th><td>Stammeskrieger (Tod)</td><td>Fährtenleserin</td><td>Geistheilerin</td><td>Stammeszauberer</td><td><em>Steppenpirscher</em></td><td>4</td></tr>
+      <tr><th scope="row">Uralte Brut</th><td><em>Schuppenkrieger</em></td><td>Dschungeljäger</td><td>Tempelhüterin</td><td><em>Tempelzauberer</em></td><td>Dschungelpirscher</td><td>3</td></tr>
     </tbody>
   </table></div>
-  <p>Die Klassen des Ewigen Bergs stehen unter <a href="#ewiger-berg-klassen">Ewiger Berg</a>. Aspektbedarf und Werte sind Arbeitswerte.</p>
+  <p class="muted">Die Namen sind so gewählt, dass sie nichts versprechen, was die gemeinsamen Fähigkeiten nicht können. Welche Klasse von Anfang an kommt, hat Oliver bestätigt. Die Aspekte der Grundklassen sind der Arbeitsstand: Gruftwächter und Stammeskrieger kosten Tod, weil ihren Völkern Eisen fehlt.</p>
+
+  <h3 id="zusatzklassen">Zusatzklassen: was ein Volk besonders macht</h3>
+  <p>Jedes Volk hat vier Zusatzklassen mit eigenen Fähigkeiten, je drei Spezialisierungen und einer Rolle, die seinen Grundklassen fehlt. Sie brauchen zwei Aspekte und dürfen dafür stärker sein oder werden.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Volk</th><th scope="col">Klasse</th><th scope="col">Aspekte</th><th scope="col">Rolle</th><th scope="col">Kern</th></tr></thead>
+    <tbody>
+      <tr><th scope="row" rowspan="4">Tiefenschmiede</th><td>Berserker</td><td>2 Natur</td><td>Schaden</td><td>Zweihandaxt, viel Schaden, wenig Schutz</td></tr>
+      <tr><td>Paladin</td><td>1 Heilig, 1 Eisen</td><td>Tank und Heiler</td><td>geweihter Streiter</td></tr>
+      <tr><td>Tüftler</td><td>1 Eisen, 1 Mechanik</td><td>Fernschaden</td><td>Mechanik; baut Werkstücke</td></tr>
+      <tr><td>Hüter</td><td>1 Eisen, 1 Tod</td><td>Schutz und Heilung</td><td>bisher Naturmagie</td></tr>
+      <tr><th scope="row" rowspan="4">Ewiger Berg</th><td>Golem</td><td>2 Eisen, 1 Natur</td><td>Tank oder Schaden</td><td>riesiger Steinkoloss, die Klasse mit drei Aspekten</td></tr>
+      <tr><td>Kristallweber</td><td>1 Heilig, 1 Natur</td><td>Heiler oder Unterstützer</td><td>Kristalle und Klang</td></tr>
+      <tr><td>Splitterer</td><td>2 Eisen</td><td>Schaden gegen Gruppen</td><td>feuert Splitter aus dem eigenen Körper</td></tr>
+      <tr><td>Obsidianwächter</td><td>1 Mystik, 1 Schatten</td><td>Tank</td><td>leitet Schaden von Verbündeten auf sich</td></tr>
+      <tr><th scope="row" rowspan="4">Goldene Ordnung</th><td>Kettenrichter</td><td>1 Eisen, 1 Tod <span class="badge concept">Vorschlag</span></td><td>Schaden und Unterstützer; ab Stufe 5 auch Tank</td><td>kämpft mit einer Kette</td></tr>
+      <tr><td>Inquisitor</td><td>1 Mystik, 1 Tod <span class="badge concept">Vorschlag</span></td><td>Schaden gegen einzelne Ziele</td><td>jagt einzelne Feinde, bricht Zauber</td></tr>
+      <tr><td>Falknerin der Morgenröte</td><td>1 Mystik, 1 Heilig <span class="badge concept">Vorschlag</span></td><td>starker Fernschaden</td><td>ruft magische Tiere zur Aufklärung oder zum Kampf</td></tr>
+      <tr><td>Sonnenarchitektin</td><td>1 Mechanik, 1 Heilig</td><td>Heilerin und Unterstützerin <span class="badge concept">Vorschlag</span></td><td>errichtet Bauwerke des Lichts</td></tr>
+      <tr><th scope="row" rowspan="4">Namenloser Schrecken</th><td>Totenrufer</td><td>1 Tod, 1 Mystik <span class="badge concept">Vorschlag</span></td><td>Unterstützer, heilt durch Opfer</td><td>ruft Knochendiener und opfert sie für die Gruppe</td></tr>
+      <tr><td>Schreckensritter</td><td>2 Tod <span class="badge concept">Vorschlag</span></td><td>Tank</td><td>die starke Einheit des Schreckens; denkbar auch mit drei Aspekten</td></tr>
+      <tr><td>Klagegeist</td><td>2 Schatten <span class="badge concept">Vorschlag</span></td><td>Schaden und Furcht</td><td>Feinde in seiner Nähe kämpfen schwächer</td></tr>
+      <tr><td>Seuchenpriester</td><td>1 Gift, 1 Schatten <span class="badge concept">Vorschlag</span></td><td>Schaden über Zeit in der Fläche</td><td>trägt die Seuche in feindliche Gruppen</td></tr>
+      <tr><th scope="row" rowspan="4">Stimme der Ahnen</th><td>Schamanin</td><td>1 Natur, 1 Heilig</td><td>Heilerin und Unterstützerin</td><td>stellt Totems auf, die heilen, stärken oder schützen</td></tr>
+      <tr><td>Ahnenrufer</td><td>1 Tod, 1 Heilig</td><td>Unterstützer und Schaden</td><td>ruft Ahnengeister, die an seiner Seite kämpfen</td></tr>
+      <tr><td>Geistwandler</td><td>1 Natur, 1 Tod</td><td>Tank oder Schaden</td><td>nimmt die Gestalt eines Tiergeists an</td></tr>
+      <tr><td><em>Maskenschnitzer</em></td><td>1 Heilig, 1 Mechanik</td><td>Unterstützer</td><td>schnitzt Ahnenmasken und setzt sie Verbündeten auf; jede Maske gibt eine andere Stärke. Kommt erst mit einem Mechanik-Ort.</td></tr>
+      <tr><th scope="row" rowspan="4">Uralte Brut</th><td>Urhornhüter</td><td>2 Natur <span class="badge concept">Vorschlag</span></td><td>sein Urhorn ist der Tank</td><td>führt ein Urhorn aus dem Stall, eine schwere, gepanzerte Hornechse</td></tr>
+      <tr><td>Bruthetzer</td><td>1 Gift, 1 Schatten <span class="badge concept">Vorschlag</span></td><td>Nahschaden; schlägt zu und weicht zurück</td><td>hetzt mit Raptoren aus dem Stall</td></tr>
+      <tr><td>Giftspeier</td><td>1 Gift, 1 Tod <span class="badge concept">Vorschlag</span></td><td>Fernschaden über Zeit</td><td>spuckt Gift</td></tr>
+      <tr><td>Brutgärtnerin</td><td>1 Natur, 1 Heilig <span class="badge concept">Vorschlag</span></td><td>Unterstützerin und Heilerin</td><td>Ranken halten Feinde fest; heilt durch Natur</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>Klassen und Namen hat Oliver am 19.12.2026 festgelegt. Wo „Vorschlag“ steht, ist der Aspektbedarf noch nicht bestätigt.</li>
+    <li>Die Fähigkeiten der acht Klassen von Tiefenschmiede und Ewigem Berg stehen unter <a href="#aufstieg">Subklassen und Talente</a> und <a href="#ewiger-berg-klassen">Ewiger Berg</a>. Die 16 neuen Klassen sind noch nicht ausgearbeitet.</li>
+    <li>Jäger haben schon die Spezialisierung Bestienmeister mit einem kleinen Begleittier. Urhornhüter und Bruthetzer führen dagegen gezüchtete Tiere als Kern ihres Kampfstils.</li>
+    <li>Die Masken des Maskenschnitzers hängen an der Person und grenzen sich so von den ortsfesten Totems der Schamanin ab. Sie haben kein eigenes Modell.</li>
+  </ul>
+
+  <h3>Wie viele Helden ein Volk tragen soll</h3>
+  <p>Zielgröße (Oliver, 19.12.2026): am Anfang 3–4 Helden, in der Mitte der Partie 8–10, am Ende 12–16. Am Ende werden es wieder weniger, weil die Wellen größer werden. Ob die Aspekte der Völker das hergeben, wird mit den Gebäuden durchgerechnet (siehe <a href="economy.html#bedarf">Gebäudebedarf</a>).</p>
+
+  <h3>Stand im Spiel <span class="badge fixed">Im Spiel</span></h3>
+  <p>Spielbar sind die neun Klassen der Tiefenschmiede und die neun des Ewigen Bergs. Ihre Daten sind noch nicht auf die Tabellen oben umgestellt: Alle fünf Grundklassen kommen von Anfang an, und es gilt der Aspektbedarf vom 18.12.2026 (Paladin 2 Heilig, Hüter 1 Natur und 1 Mystik, Golem 1 Eisen und 1 Mystik, Kristallweber 1 Mystik und 1 Heilig, Splitterer 1 Eisen und 1 Schatten, Obsidianwächter 2 Eisen).</p>
   <div class="grid cols-2">
     <div class="card"><img class="card-image" src="assets/img/spiel/einheit-zwergenkrieger.jpg" alt="Zwergenkrieger"/><div class="card-body"><h3>Zwergenkrieger</h3><p>100 Lebenspunkte, 40–60 Schaden alle 2,5 s auf 1,2 m Reichweite, Rüstung 2. Sichtweite 15 m.</p></div></div>
     <div class="card"><img class="card-image" src="assets/img/spiel/einheit-zwergenjaeger.jpg" alt="Zwergenjäger"/><div class="card-body"><h3>Zwergenjäger</h3><p>75 Lebenspunkte, 24–36 Schaden alle 1,5 s auf 12 m. Sichtweite 20 m.</p></div></div>
@@ -70,6 +128,7 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
   <h3>Deine Hebel</h3>
   <ul>
     <li><strong>Aspekte</strong> aus Gebäuden und Kartenorten bestimmen, wer bleiben kann, und wie viele.</li>
+    <li><span class="badge open">Geplant</span> <strong>Kartenorte</strong> öffnen dir Klassen, die dein Volk am Anfang nicht hat, etwa den Runenmagier der Tiefenschmiede über einen Mystik-Ort (siehe <a href="#grundklassen">Grundklassen</a>).</li>
     <li><strong>Gebäude</strong> bestimmen, wen die Stadt anzieht. Eine Schmiede erhöht die Chance auf Krieger, garantiert aber keine.</li>
     <li><strong>Aushang in der Taverne:</strong> Ein Gesuch wie „Gesucht: Zwergenjäger“ kostet 50 Gold und gilt einen Spieltag. Es erhöht die Anziehung, holt aber keine bestimmte Person.</li>
   </ul>
@@ -78,7 +137,7 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
 
 <section id="namen">
   <h2>Namen <span class="badge fixed">Im Spiel</span></h2>
-  <p>Jeder Held bekommt beim Eintreffen einen Zwergennamen aus Vor- und Nachnamen, etwa <em>Kargun Silberbart</em>. Krieger und Jäger tragen meist einen Nachnamen, der zu ihrer Klasse passt (<em>Erzschulter</em>, <em>Hasenschreck</em>). Dazu kommt ein Beiname nach seinem stärksten Charakterzug:</p>
+  <p>Jedes Volk bekommt eigene Namen. Ausgearbeitet sind die der Tiefenschmiede und, als Konzept, die des <a href="#ewiger-berg-namen">Ewigen Bergs</a>; die vier neuen Völker folgen. Bei der Tiefenschmiede bekommt jeder Held beim Eintreffen einen Zwergennamen aus Vor- und Nachnamen, etwa <em>Kargun Silberbart</em>. Krieger und Jäger tragen meist einen Nachnamen, der zu ihrer Klasse passt (<em>Erzschulter</em>, <em>Hasenschreck</em>). Dazu kommt ein Beiname nach seinem stärksten Charakterzug:</p>
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Stärkster Zug</th><th scope="col">Beiname</th></tr></thead>
     <tbody>
@@ -182,7 +241,7 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
   <ul>
     <li><strong>Portfolio:</strong> Am stärksten lockt ein Kartenort mit einem Aspekt, den die Stadt noch gar nicht hat. Etwas lockt ein Aspekt, der schon ganz gebunden ist. Orte mit zwei Aspekten lohnen mehr.</li>
     <li><strong>Eigener Aspekt:</strong> Helden zieht es zu Orten ihres Aspekts, den Jäger zum Wilden Hain, den Magier zum Arkanen Nexus.</li>
-    <li><strong>Schatten</strong> (Schurke, Felsenpirscher, Splitterer) rauben gern feindliche Orte.</li>
+    <li><strong>Schatten</strong> (die Schurken aller Völker, Obsidianwächter, Klagegeist …) rauben gern feindliche Orte.</li>
     <li><strong>Eisen und Heilig</strong> (Krieger, Paladin, Priester, Golem …) verteidigen eher bedrohte eigene Orte. Loyalität und Heimattreue verstärken das.</li>
     <li><strong>Mut und Neugier</strong> treiben zum Erobern, <strong>Umsicht</strong> meidet Orte, an denen es gefährlich ist.</li>
     <li><span class="badge open">Geplant</span> <strong>Wellen:</strong> Heimattreue und Loyale stellen sich feindlichen Wellen, Mutige suchen sie im Feld, Neugierige nutzen die Welle, um derweil einen Ort zu rauben. So werden Helden zu lebenden Türmen, ohne stehen zu bleiben.</li>
@@ -235,7 +294,7 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
     <li><strong>Erfahrung:</strong> besiegter Gegner 15 + 15 × Stufe², Höhle 150, Festung 600, erfüllte Vision 40, je neu besuchte Gegend (10-m-Feld) 2. Helden im Umkreis von 20 m teilen sich einen Sieg, je weiterem Helden +25 % Gruppenbonus. Siege der Begleittiere zählen für ihren Herrn.</li>
     <li><strong>Stufen:</strong> 100 × aktuelle Stufe bis zur nächsten, Stufe 5 nach 1.000 EP, Höchststufe 20. Lebenspunkte je Stufe: Berserker +16, Krieger +15, Paladin +13, Hüter +12, Jäger, Schurke, Tüftler +10, Priester +8, Magier +6.</li>
     <li><strong>Talente:</strong> ein Punkt je Stufe. Stufe 1–5 in den Klassenbaum (4 Talente, je 3 Ränge, nur 5 Punkte), danach 15 Punkte in den Subklassenbaum (6 Talente auf drei Ebenen, Ebene II ab 5, Ebene III ab 10 Punkten). Der Held wählt selbst: Mutige nehmen Schaden und Tempo, Umsichtige Schutz, Neugierige Sicht und Beweglichkeit. Ohne Subklasse spart er die Punkte an.</li>
-    <li><strong>Subklasse ab Stufe 5:</strong> Der Held geht in die fertige <a href="economy.html#gebaeude">Clanhalle</a> und wählt nach Persönlichkeit (Neigung je Subklasse) und danach, welche Rolle der Stadt fehlt (Idealgruppe 1 Tank, 2 Schaden, 1 Heiler, 1 Unterstützer). Er begründet die Wahl in einer Sprechblase. Ein Rollen-Aushang in der Taverne verstärkt die Wahl (im Kern vorbereitet, Knopf folgt). <span class="badge open">Geplant</span> Die Klassenquest des Reisenden vor der Wahl folgt mit den Reisenden.</li>
+    <li><strong>Subklasse ab Stufe 5:</strong> Die Spezialisierung kostet nichts, weder Gold noch Aspekte noch Glaube (Oliver, 19.12.2026). Der Held geht in die fertige <a href="economy.html#gebaeude">Clanhalle</a> und wählt nach Persönlichkeit (Neigung je Subklasse) und danach, welche Rolle der Stadt fehlt (Idealgruppe 1 Tank, 2 Schaden, 1 Heiler, 1 Unterstützer). Er begründet die Wahl in einer Sprechblase. Ein Rollen-Aushang in der Taverne verstärkt die Wahl (im Kern vorbereitet, Knopf folgt). <span class="badge open">Geplant</span> Die Klassenquest des Reisenden vor der Wahl folgt mit den Reisenden.</li>
     <li><strong>Fähigkeiten:</strong> Kernfähigkeit auf Stufe 5, Sonderfähigkeiten auf 10, 15 und 20. Jeder Held setzt sie von selbst ein, wenn ihr Auslöser zutrifft, mit persönlicher Abklingzeit. Im Spiel sind alle Subklassen von Krieger und Jäger: Bollwerk (Spott, Schildblock, Fels in der Brandung, Unbeugsam), Runenträger (Kraftrune, Runenschild, Runenbruch, Ahnenzorn), Scharfschütze (Gezielter Schuss, Durchdringender Schuss, Pfeilhagel, Kopfschuss), Bestienmeister (Bestie abrichten, Gemeinsamer Angriff, Wildes Aufbäumen, Rudelführer), Bergwächter (Wachposten, Steinhaut, Lawine, Wacht der Gipfel); der Krieger hat seit 10.12.2026 statt der Berserker-Subklasse den Kriegsherrn (siehe unten). Die übrigen 18 Subklassen stehen mit Talenten und Fähigkeiten im Katalog. <span class="badge fixed">Im Spiel</span> (07.12.2026): Priester, Paladin, Schurke, Magier, Hüter und Tüftler ohne Maschinist, also 18 weitere Subklassen mit 72 Fähigkeiten. Im Spiel gesehen u. a. Feuerball, Feuerwand, Meteor, Frostlanze, Eisregen, Ewiger Winter, Pulverbombe, Rollmine, Giftklinge, Hinrichten, Riposte, Meisterduell, Seelenbrand, Elend, Herausforderung des Lichts, Lichtkreis, Provokationshorn, Dampfstoß, Segen der Wildnis, Wurzelfalle, Kraft der Quelle; der Rest ist durch Kern-Prüfungen abgedeckt. Der Maschinist wartet auf Modelle für Zahnradspinne und Balliste. Einen Barden gibt es nicht (Entscheidung 07.12.2026).</li>
     <li><strong>Berserker und Kriegsherr</strong> <span class="badge fixed">Im Spiel</span> (Entscheidung 10.12.2026, im Spiel noch ungetestet): Jede Klasse hat drei Spezialisierungen. Die frühere Krieger-Subklasse „Berserker“ wandert als <strong>Ahnengeist</strong> zur neuen Klasse Berserker; dem Krieger fehlte damit ein Schadensausteiler, den der <strong>Kriegsherr</strong> füllt. Damit gibt es 9 Klassen mit 27 Subklassen.
       <ul>
@@ -265,7 +324,7 @@ einleitung: Helden sind keine Einheiten, die du steuerst. Sie wählen deine Stad
     <li><strong>Eigene Klassen:</strong> Golem, Kristallweber, Splitterer, Obsidianwächter. Paladin, Tüftler, Berserker und Hüter gibt es beim Ewigen Berg nicht. 9 Klassen, 27 Subklassen.</li>
     <li><strong>Größe</strong> <span class="badge fixed">Im Spiel</span>: wie Menschen 1,8 m (Zwerge 1,4 m), der Golem 3,5 m.</li>
     <li><strong>Gebäude</strong> <span class="badge fixed">Im Spiel</span>: eigene Gebäude des Ewigen Bergs (siehe <a href="economy.html#gebaeude">Gebäude</a>).</li>
-    <li><strong>Aspektbedarf</strong> <span class="badge fixed">Im Spiel</span>: Golem 1 Eisen und 1 Mystik, Kristallweber 1 Mystik und 1 Heilig, Splitterer 1 Eisen und 1 Schatten, Obsidianwächter 2 Eisen. Die geteilten Klassen brauchen dasselbe wie bei den Zwergen.</li>
+    <li><strong>Aspektbedarf</strong> <span class="badge open">Geplant</span> (Oliver, 19.12.2026): Golem 2 Eisen und 1 Natur, Kristallweber 1 Heilig und 1 Natur, Splitterer 2 Eisen, Obsidianwächter 1 Mystik und 1 Schatten. Die geteilten Klassen brauchen je 1 Aspekt (siehe <a href="#grundklassen">Grundklassen</a>). Im Spiel gilt noch der alte Bedarf (siehe <a href="#klassen">Stand im Spiel</a>).</li>
   </ul>
   <div class="table-wrap"><table>
     <thead><tr><th scope="col">Klasse</th><th scope="col">Tank</th><th scope="col">Schaden</th><th scope="col">Heiler / Unterstützer</th></tr></thead>
