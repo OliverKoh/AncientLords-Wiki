@@ -60,22 +60,34 @@
     </div>
   </aside>
   <main class="main detailseite">
-<header class="page-head"><div><h1>02 – Stadt und Bauen</h1><p>Du bestimmst, was wo gebaut wird. Deine Arbeiter führen es aus. Jedes Gebäude steht nur einmal, wächst in drei Stufen und liefert Aspekte.</p></div></header>
+<header class="page-head"><div><h1>02 – Stadt und Bauen</h1><p>Du bestimmst, was gebaut wird und wann. Deine Arbeiter führen es aus. Jedes Gebäude steht nur einmal, wächst in drei Stufen und liefert Aspekte.</p></div></header>
 <section id="stadt">
   <h2>Die Stadt <span class="badge fixed">Im Spiel</span></h2>
-  <p>Deine Stadt hat einen Mittelpunkt, ein <strong>Stadtgebiet</strong> (in der Testszene 14 m Radius, am Boden als blauer Ring markiert) und einen <strong>Rastplatz</strong> unter freiem Himmel. Dringt ein Feind ins Stadtgebiet ein, wird der Ring rot und es herrscht <strong>Alarm</strong>: Alle Helden hören ihn, auch wenn sie den Feind nicht sehen, und eilen je nach Persönlichkeit zur Verteidigung. Der Alarm endet fünf Sekunden nach dem letzten Feind im Stadtgebiet.</p>
+  <p>Deine Stadt hat einen Mittelpunkt, ein <strong>Stadtgebiet</strong> (in der Testszene 14 m Radius, am Boden als blauer Ring markiert) und einen <strong>Rastplatz</strong> unter freiem Himmel. Weil jedes Gebäude nur einmal steht, bekommt jedes Volk einen <strong>Stadtplan</strong> mit festen Bauplätzen (siehe <a href="#bauplaetze">feste Bauplätze</a>). Dringt ein Feind ins Stadtgebiet ein, wird der Ring rot und es herrscht <strong>Alarm</strong>: Alle Helden hören ihn, auch wenn sie den Feind nicht sehen, und eilen je nach Persönlichkeit zur Verteidigung. Der Alarm endet fünf Sekunden nach dem letzten Feind im Stadtgebiet.</p>
 </section>
 
 <section id="bauen">
   <h2>So wird gebaut <span class="badge fixed">Im Spiel</span></h2>
   <ol>
-    <li><strong>Gebäude wählen</strong> und an der Maus über die Karte führen. Eine Vorschau zeigt, ob der Platz frei ist.</li>
-    <li><strong>Platz prüfen:</strong> Zwischen den Grundflächen zweier Gebäude müssen mindestens <strong>3 m</strong> frei bleiben, damit Wege entstehen. Auf dem Platz darf niemand stehen. Das Gold muss für den vollen Preis reichen.</li>
-    <li><strong>Setzen:</strong> Beim Platzieren wird der <strong>volle Preis</strong> bezahlt. Ab jetzt ist die Baustelle ein Hindernis, um das alle herumlaufen.</li>
+    <li><strong>Gebäude wählen.</strong> Hat es einen festen Bauplatz, steht die Vorschau sofort dort. Türme und alle Gebäude eines Volkes ohne Stadtplan führst du an der Maus über die Karte. Die Vorschau zeigt, ob der Platz frei ist.</li>
+    <li><strong>Platz prüfen:</strong> Wer frei setzt, lässt zwischen den Grundflächen zweier Gebäude mindestens <strong>3 m</strong> frei, damit Wege entstehen, und hält die leeren Bauplätze des Stadtplans frei. Die festen Plätze sind schon so gelegt, dass Wege bleiben. Auf dem Platz darf niemand stehen. Das Gold muss für den vollen Preis reichen.</li>
+    <li><strong>Setzen:</strong> Ein Linksklick bestätigt, dabei wird der <strong>volle Preis</strong> bezahlt. Ab jetzt ist die Baustelle ein Hindernis, um das alle herumlaufen.</li>
     <li><strong>Errichten:</strong> Arbeiter gehen von selbst zur Baustelle. Jede der sechs Phasen dauert mit einem Arbeiter <strong>10 Sekunden</strong>. Bis zu <strong>drei Arbeiter</strong> können an einer Baustelle helfen; jeder weitere verkürzt die Zeit im gleichen Maß. Gibt es mehrere Baustellen, bekommt zuerst jede einen Arbeiter, dann kommen Helfer dazu.</li>
     <li><strong>Fertig:</strong> Nach der sechsten Phase steht das Gebäude und erfüllt seine Aufgabe.</li>
   </ol>
   <p class="muted">Abweichung von Version 0.1.1: Dort wurde je Phase bezahlt und der Bau ruhte bei Materialmangel. Im Neuaufbau wird beim Platzieren alles bezahlt (Entscheidung aus Aufgabe #189).</p>
+
+  <h3 id="bauplaetze">Feste Bauplätze <span class="badge concept">Versuch</span></h3>
+  <p>Jedes Gebäude steht nur einmal. Deshalb kann jedes einen festen Platz in der Stadt bekommen, so wie in den Städten von Heroes of Might and Magic (Oliver, 20.12.2026). Du entscheidest weiter, <strong>was</strong> du baust und <strong>in welcher Reihenfolge</strong>; <strong>wo</strong> es steht, legt der Stadtplan deines Volkes fest.</p>
+  <ul>
+    <li><strong>Gewinn:</strong> Die Stadt kann als Ganzes gestaltet werden, mit Wegen, Plätzen und Sockeln, auf denen die Gebäude wachsen. Jede Stadt ist auf einen Blick lesbar, auch die des Gegners. Beide Seiten spielen dieselbe Stadt, das macht den Mehrspieler gerechter. Zugebaute Wege und eingesperrte Helden gibt es nicht mehr.</li>
+    <li><strong>Preis:</strong> Das Tüfteln am Grundriss entfällt. Die Entscheidung liegt in der Baureihenfolge, im Ausbau und bei den Türmen.</li>
+    <li><strong>Der Plan dreht sich mit der Stadt.</strong> Er ist auf das Haupthaus bezogen und blickt zum Gegner. Beide Lords bekommen dieselbe Stadt, gespiegelt über die Kartenmitte.</li>
+    <li><strong>Türme bleiben frei.</strong> Sie stehen in keinem Plan und dürfen mehrfach gebaut werden, auch neben Kartenorten. Leere Bauplätze dürfen sie nicht verbauen.</li>
+    <li><strong>Der Computer baut nach demselben Plan.</strong></li>
+  </ul>
+  <p><span class="badge open">In Arbeit</span> (20.12.2026) Eingebaut als Versuch im Gefecht bei der <a href="tiefenschmiede.html#gebaeude">Tiefenschmiede</a>, im Spiel noch nicht abgenommen: Leere Plätze sind als Ring mit dem Namen des Gebäudes markiert, eine gestaltete Stadtfläche gibt es noch nicht. Die anderen Völker, die Einführung und die Kampagne setzen frei wie bisher.</p>
+  <p class="muted">Offen nach dem Versuch: Gilt das für alle Völker? Bekommen auch Türme feste Sockel? Wie verträgt sich der Plan mit dem Wandernest der Uralten Brut (siehe <a href="open-points.html#offen">offene Fragen</a>)?</p>
 </section>
 
 <section id="bauphasen">
@@ -101,14 +113,14 @@
   <p>Gebäude kosten nur Gold und liefern Aspekte (siehe <a href="resources.html#aspekte">Aspekte</a>). Helden wohnen in dem Gebäude, das ihren Aspekt liefert; das Haupthaus ist nur Notquartier. Alle Gebäude haben 500 Lebenspunkte (Haupthaus 1.000) und können beschädigt und zerstört werden. Wer in einem zerstörten Gebäude war, steht danach wieder draußen.</p>
   <h3>Regeln für alle Völker <span class="badge open">Geplant</span></h3>
   <ul>
-    <li><strong>Jedes Gebäude steht nur einmal</strong> (Oliver, 19.12.2026). Die Städte bleiben kompakt, die Modelle dürfen größer und schöner werden, und das Abstimmen wird einfacher.</li>
+    <li><strong>Jedes Gebäude steht nur einmal</strong> (Oliver, 19.12.2026). Die Städte bleiben kompakt, die Modelle dürfen größer und schöner werden, und das Abstimmen wird einfacher. Daraus folgt der Versuch mit <a href="#bauplaetze">festen Bauplätzen</a>.</li>
     <li><strong>Drei Stufen, jede bringt einen Aspekt dazu.</strong> Was eine Stufe liefert, kommt zu dem der Stufen davor hinzu; kein Aspekt geht beim Ausbau verloren. Manche Gebäude liefern auf jeder Stufe denselben Aspekt, andere auf jeder Stufe einen anderen (Oliver, 19.12.2026). Dazu kommen je Stufe +50 % Lebenspunkte und eine bessere Aufgabe.</li>
     <li><strong>Kein Gebäude steht höher als das Haupthaus</strong> (Oliver, 19.12.2026). Der Ausbau des Haupthauses ist damit die große Ausgabe jeder Phase.</li>
     <li><strong>Das Haupthaus ist ein normales Gebäude.</strong> Solange es steht, lässt es sich reparieren. Eine große Welle darf es ganz einreißen; fällt es, ist die Partie verloren. Eine Grenze für den Schaden je Welle gibt es nicht.</li>
     <li><strong>Reparieren kostet Gold,</strong> so wie Neubau und Ausbau.</li>
     <li><strong>Wenige, teure Türme.</strong> Die Helden sind die lebenden Türme. Namenloser Schrecken und Uralte Brut haben gar keine Türme.</li>
   </ul>
-  <p class="muted">Im Spiel dürfen Gebäude noch mehrfach gebaut werden, und das Reparieren kostet nichts (siehe <a href="#ausblick">Ausblick</a>).</p>
+  <p class="muted">Im Gefecht steht seit dem 20.12.2026 jedes Gebäude nur einmal, Türme ausgenommen. Das Reparieren kostet noch nichts (siehe <a href="#ausblick">Ausblick</a>).</p>
 </section>
 
 <section id="bedarf">
