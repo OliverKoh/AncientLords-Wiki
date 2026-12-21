@@ -65,11 +65,22 @@
   <h2>Ablauf eines Angriffs <span class="badge fixed">Im Spiel</span></h2>
   <p>Jeder Angriff hat drei Phasen. Die Animation ist so getaktet, dass der Schlag genau dann sichtbar trifft, wenn er im Spiel ausgewertet wird.</p>
   <ol>
-    <li><strong>Heranlaufen:</strong> Ist das Ziel außer Reichweite, läuft der Angreifer heran. Reichweite wird von Körperkante zu Körperkante gemessen, nicht von Mitte zu Mitte.</li>
+    <li><strong>Heranlaufen:</strong> Ist das Ziel außer Reichweite, läuft der Angreifer heran. Reichweite wird von Körperkante zu Körperkante gemessen, nicht von Mitte zu Mitte. Sie hängt an der Waffe: Speer, Kette und Sense reichen weiter als ein Schwert. Weil sich die Völker die Grundklassen teilen, kann jedes Volk seiner Klasse eine eigene Reichweite geben (Kettenrichter 3 m statt 1,8 m). Das Heldenfenster zeigt sie bei den Kampfwerten hinter dem Schaden.</li>
     <li><strong>Ausholen:</strong> In Reichweite dreht er sich zum Ziel und holt aus. Er steht dabei still. Am Ende des Ausholens fällt der Treffer (Nahkampf) oder das Geschoss fliegt los (Fernkampf). Ist das Ziel inzwischen um mehr als einen halben Meter aus der Reichweite gelaufen, geht der Schlag ins Leere.</li>
     <li><strong>Erholen:</strong> Danach braucht er eine Erholzeit bis zum nächsten Angriff. Ausholzeit plus Erholzeit ergeben das Angriffsintervall; das Ausholen nimmt dabei 40 % ein.</li>
   </ol>
-  <p>Stirbt das Ziel während des Ausholens oder wechselt der Angreifer sein Ziel, bricht der Angriff ab und kostet keine Erholzeit. Treffen sich zwei Kämpfer im selben Moment tödlich, fallen beide.</p>
+  <p>Stirbt das Ziel während des Ausholens, wechselt der Angreifer sein Ziel oder wird er betäubt, niedergeschlagen, verängstigt oder entwaffnet, bricht der Angriff ab und kostet keine Erholzeit. Treffen sich zwei Kämpfer im selben Moment tödlich, fallen beide.</p>
+</section>
+
+<section id="wirkzeiten">
+  <h2>Zauberzeit, Zielzeit und Kanalisieren <span class="badge fixed">Im Spiel</span></h2>
+  <p>Fähigkeiten wirken nicht mehr sofort (Oliver, 21.12.2026). Je Fähigkeit stehen im Balancing eine <strong>Zauberzeit</strong> (Zauber) oder <strong>Zielzeit</strong> (gezielte Schüsse), eine <strong>Reichweite</strong> und ob sie <strong>kanalisiert</strong> wird. Das Kurzportrait zeigt die Vorbereitung als Balken über dem Rahmen: Zaubern blau, Zielen gold, ein Kanal türkis und leerend; ein Abbruch steht kurz in Rot mit Grund.</p>
+  <ul>
+    <li><strong>Vorbelegung:</strong> Zauber mit Mana brauchen 1 s (bis 15 Mana), 1,5 s (bis 40 Mana) oder 2 s. Kopfschuss, Eisschuss, Morgenpfeil und Kristallnadel haben eine Zielzeit. Fähigkeiten ohne Mana sowie Schutz- und Bannzauber wie Magieschild oder Reinigung wirken sofort. Jeder Wert lässt sich im Balancing einzeln setzen.</li>
+    <li><strong>Abbruch:</strong> Betäuben, Niederschlagen und Angst brechen jede Vorbereitung ab, Stumm zusätzlich jeden Zauber, Entwaffnen jeden Schuss. Läuft das Ziel aus der Reichweite oder fällt es, bricht die Fähigkeit ebenfalls ab. Mana und Abklingzeit sind dann verbraucht.</li>
+    <li><strong>Hemmung:</strong> Jeder Treffer mit Schaden verlängert eine laufende Vorbereitung um 0,2 s, zusammen höchstens um 1 s. Wer zaubert oder zielt, will also nicht getroffen werden; Tanks und Schurken, die ohne Vorbereitung kämpfen, trifft das nicht.</li>
+    <li><strong>Kanalisieren:</strong> Pfeilhagel, Feuerregen, Eisregen, Pfeilregen und Dauerfeuer werden kanalisiert. Solange der Kanal läuft, steht der Held, greift nicht an und wirkt nichts anderes. Betäuben, Niederschlagen, Angst oder Stumm beenden ihn sofort und lassen die Wirkungsfläche verschwinden.</li>
+  </ul>
 </section>
 
 <section id="treffer">
@@ -91,7 +102,7 @@
 
 <section id="fernkampf">
   <h2>Fernkampf und Sichtlinie <span class="badge fixed">Im Spiel</span></h2>
-  <p>Fernkämpfer schießen nur mit <strong>freier Sichtlinie</strong>. Gebäude, Höhlen und Felsen versperren sie. Steht etwas im Weg, läuft der Schütze um das Hindernis herum, bis er freies Schussfeld hat. Pfeile fliegen sichtbar und treffen nach ihrer Flugzeit. Die Bogenreichweite beträgt 12 m.</p>
+  <p>Fernkämpfer schießen nur mit <strong>freier Sichtlinie</strong>. Gebäude, Höhlen und Felsen versperren sie. Steht etwas im Weg, läuft der Schütze um das Hindernis herum, bis er freies Schussfeld hat. Pfeile fliegen sichtbar und treffen nach ihrer Flugzeit. Die Bogenreichweite beträgt 12 m, je nach Klasse und Volk auch mehr (Falknerin 13 m).</p>
 </section>
 
 <section id="gebaeude">
